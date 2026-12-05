@@ -15,3 +15,9 @@
 4つの具体的な場面を一度に生成し、各カードはSVGの独立した表示領域を参照します。PNGの画素・文字・構図には変更を加えません。`sheet-NN.svg#card-N` はその語の場面だけを表示します。文字は英語です。アプリ内拡大でも同じ場面を表示します。画像URLの利用には通信が必要です。
 
 本文は `cards.json`、7列形式は `cards.csv`、画像の対応は `image-catalog.json`。生成画像からの表示領域の構築は `tools/build_toeic9_images.py`、追加処理は `tools/toeic9_pack_runtime.js`、アプリへの組み込みは `tools/install_toeic9_runtime.py`。検証は `tests/test_toeic9_pack.py` です。
+
+## 例文を画像の場面に合わせる更新
+
+145枚の画像を目視し、134枚の例文と和訳を同じ人物・物・動作・場所に調整しました。例：household は家族が公共料金を確認する場面、quality はウールのセーター、redeem はクーポンと飲み物です。全例文は10語以内で、①の指定された意味と画像の画素は維持します。
+
+すでに登録したカードはアプリ再読み込みで、元の例文・和訳・配布画像に一致するものだけ更新します。再追加は不要です。自分の編集・写真、タグ・学習履歴は保持します。更新記録は [英語の対応表](../scene-examples.json)、生成手順は `tools/build_english_scene_examples.py` です。

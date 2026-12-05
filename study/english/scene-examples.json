@@ -1,0 +1,3532 @@
+{
+  "version": 1,
+  "reviewed": "2026-12-05",
+  "reviewedCards": 271,
+  "changedCards": 183,
+  "scope": "英語のみ。公開済みの各画像を目視し、その場面に合わせて例文と和訳を確認。画像と重要な意味は変更しない。",
+  "cards": [
+    {
+      "source": "root",
+      "index": 1,
+      "word": "place A into B",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-001.png",
+      "previous": [
+        "Please place the signed form into the envelope.",
+        "署名済みの用紙を封筒に入れてください。"
+      ],
+      "example": "Please place the signed form into the envelope.",
+      "translation": "署名済みの用紙を封筒に入れてください。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 2,
+      "word": "take A out of B",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-002.png",
+      "previous": [
+        "She took a folder out of her bag.",
+        "彼女はかばんからフォルダーを取り出した。"
+      ],
+      "example": "He is taking a folder out of his bag.",
+      "translation": "彼はかばんからフォルダーを取り出しています。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 3,
+      "word": "sill",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-003.png",
+      "previous": [
+        "A plant is sitting on the window sill.",
+        "窓台に鉢植えが置いてある。"
+      ],
+      "example": "A plant is sitting on the window sill.",
+      "translation": "窓台に鉢植えが置いてある。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 4,
+      "word": "wheelbarrow",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-004.png",
+      "previous": [
+        "The gardener is pushing a wheelbarrow full of soil.",
+        "庭師が土を満載した一輪車を押している。"
+      ],
+      "example": "The gardener is pushing a wheelbarrow full of soil.",
+      "translation": "庭師が土を満載した一輪車を押している。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 5,
+      "word": "leave",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-005.png",
+      "previous": [
+        "She is on leave until Monday.",
+        "彼女は月曜まで休暇を取っている。"
+      ],
+      "example": "She is on leave and relaxing at the beach.",
+      "translation": "彼女は休暇中で、浜辺でくつろいでいます。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 6,
+      "word": "in a way",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-006.png",
+      "previous": [
+        "The delay was helpful in a way.",
+        "その遅れはある意味で役に立った。"
+      ],
+      "example": "In a way, the delay gives me more preparation time.",
+      "translation": "ある意味で、遅延のおかげで準備の時間が増えます。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 7,
+      "word": "run along a street",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-007.png",
+      "previous": [
+        "The tram tracks run along the main street.",
+        "路面電車の線路が大通りに沿って延びている。"
+      ],
+      "example": "The tram tracks run along the main street.",
+      "translation": "路面電車の線路が大通りに沿って延びている。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 8,
+      "word": "across from each other",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-008.png",
+      "previous": [
+        "The two applicants sat across from each other.",
+        "応募者の二人は向かい合って座った。"
+      ],
+      "example": "The two applicants sat across from each other.",
+      "translation": "応募者の二人は向かい合って座った。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 9,
+      "word": "run in the family",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-009.png",
+      "previous": [
+        "Musical talent runs in the family.",
+        "その家族には音楽の才能が代々受け継がれている。"
+      ],
+      "example": "Musical talent runs in the family.",
+      "translation": "その家族には音楽の才能が代々受け継がれている。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 10,
+      "word": "be piled (up) / be stacked (up)",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-010.png",
+      "previous": [
+        "The chairs are stacked up against the wall.",
+        "椅子が壁際に積み重ねられている。"
+      ],
+      "example": "The chairs are stacked up against the wall.",
+      "translation": "椅子が壁際に積み重ねられている。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 11,
+      "word": "be put into piles / be put into stacks",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-011.png",
+      "previous": [
+        "The forms were put into piles by date.",
+        "用紙は日付ごとに分けて積まれた。"
+      ],
+      "example": "The forms were put into piles by date.",
+      "translation": "用紙は日付ごとに分けて積まれた。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 12,
+      "word": "be arranged in piles / be arranged in stacks",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-012.png",
+      "previous": [
+        "The towels are arranged in neat stacks.",
+        "タオルはきちんと山に分けて積んである。"
+      ],
+      "example": "The towels are arranged in neat stacks.",
+      "translation": "タオルはきちんと山に分けて積んである。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 13,
+      "word": "a pile of ~ / piles of ~ / a stack of ~ / stacks of ~",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-013.png",
+      "previous": [
+        "A stack of invoices is on my desk.",
+        "請求書が私の机に山積みになっている。"
+      ],
+      "example": "A stack of invoices is on my desk.",
+      "translation": "請求書が私の机に山積みになっている。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 14,
+      "word": "reach for ~",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-014.png",
+      "previous": [
+        "The customer reached for her wallet.",
+        "客は財布を取ろうと手を伸ばした。"
+      ],
+      "example": "The customer is reaching for a cereal box.",
+      "translation": "客はシリアルの箱を取ろうと手を伸ばしています。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 15,
+      "word": "briefcase",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-015.png",
+      "previous": [
+        "He left his briefcase on the train.",
+        "彼は電車に書類かばんを置き忘れた。"
+      ],
+      "example": "His briefcase holds documents and folders.",
+      "translation": "彼の書類かばんには書類とフォルダーが入っています。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 16,
+      "word": "have fun",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-016.png",
+      "previous": [
+        "We had fun at the company picnic.",
+        "会社のピクニックは楽しかった。"
+      ],
+      "example": "We had fun at the company picnic.",
+      "translation": "会社のピクニックは楽しかった。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 17,
+      "word": "I'll look it up (for you).",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-017.png",
+      "previous": [
+        "I'll look it up for you.",
+        "あなたのために調べてみますね。"
+      ],
+      "example": "I'll look it up for you.",
+      "translation": "あなたのために調べてみますね。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 18,
+      "word": "Would you like some help doing ~?",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-018.png",
+      "previous": [
+        "Would you like some help moving these boxes?",
+        "この箱を運ぶのを手伝いましょうか？"
+      ],
+      "example": "Would you like some help moving these boxes?",
+      "translation": "この箱を運ぶのを手伝いましょうか？",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 19,
+      "word": "Shall I ~?",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-019.png",
+      "previous": [
+        "Shall I reserve a table for four?",
+        "私が4人分の席を予約しましょうか？"
+      ],
+      "example": "Shall I reserve a table for us?",
+      "translation": "私たちの席を予約しましょうか？",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 20,
+      "word": "Shall we ~?",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-020.png",
+      "previous": [
+        "Shall we meet in the lobby at nine?",
+        "9時にロビーで待ち合わせませんか？"
+      ],
+      "example": "Shall we take a break at the cafe?",
+      "translation": "カフェで休憩しませんか？",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 21,
+      "word": "Why don't I ~?",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-021.png",
+      "previous": [
+        "Why don't I call the supplier for you?",
+        "代わりに私が仕入れ先に電話しましょうか？"
+      ],
+      "example": "Why don't I call the supplier for you?",
+      "translation": "代わりに私が仕入れ先に電話しましょうか？",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 22,
+      "word": "Do you want me to ~? / Would you like me to ~?",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-022.png",
+      "previous": [
+        "Would you like me to print another copy?",
+        "もう1部印刷しましょうか？"
+      ],
+      "example": "Would you like me to print another copy?",
+      "translation": "もう1部印刷しましょうか？",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 23,
+      "word": "almost do",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-023.png",
+      "previous": [
+        "I almost sent the invoice to the wrong client.",
+        "もう少しで別の取引先に請求書を送るところだった。"
+      ],
+      "example": "I almost sent the email to the wrong client.",
+      "translation": "もう少しで別の取引先にメールを送るところでした。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 24,
+      "word": "go to work",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-024.png",
+      "previous": [
+        "I go to work by train.",
+        "私は電車で通勤している。"
+      ],
+      "example": "I go to work by train.",
+      "translation": "私は電車で通勤している。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 25,
+      "word": "report to work",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-025.png",
+      "previous": [
+        "Please report to work at eight tomorrow.",
+        "明日は8時に出勤してください。"
+      ],
+      "example": "Please report to work at eight tomorrow.",
+      "translation": "明日は8時に出勤してください。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 26,
+      "word": "report to ~",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-026.png",
+      "previous": [
+        "I report to the sales manager.",
+        "私は営業部長の直属の部下です。"
+      ],
+      "example": "I report to the sales manager.",
+      "translation": "私は営業部長の直属の部下です。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 27,
+      "word": "ahead of schedule",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-027.png",
+      "previous": [
+        "The crew finished the repairs ahead of schedule.",
+        "作業員たちは予定より早く修理を終えた。"
+      ],
+      "example": "The crew finished the repairs ahead of schedule.",
+      "translation": "作業員たちは予定より早く修理を終えた。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 28,
+      "word": "behind schedule",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-028.png",
+      "previous": [
+        "The project is two weeks behind schedule.",
+        "プロジェクトは予定より2週間遅れている。"
+      ],
+      "example": "We are behind schedule on the construction project.",
+      "translation": "建設工事は予定より遅れています。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 29,
+      "word": "restore",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-029.png",
+      "previous": [
+        "Experts restored the painting to its original condition.",
+        "専門家がその絵を元の状態に修復した。"
+      ],
+      "example": "She is restoring the painting to its original condition.",
+      "translation": "彼女はその絵を元の状態に修復しています。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 30,
+      "word": "renovate",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-030.png",
+      "previous": [
+        "The owners plan to renovate the aging hotel.",
+        "所有者は老朽化したホテルを改修する予定だ。"
+      ],
+      "example": "The owners plan to renovate the aging hotel.",
+      "translation": "所有者は老朽化したホテルを改修する予定だ。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 31,
+      "word": "remodel",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-031.png",
+      "previous": [
+        "We remodeled the office to create two meeting rooms.",
+        "会議室を2室設けるためにオフィスの間取りを変えた。"
+      ],
+      "example": "We remodeled the office to create two meeting rooms.",
+      "translation": "会議室を2室設けるためにオフィスの間取りを変えた。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 32,
+      "word": "refurbish",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-032.png",
+      "previous": [
+        "A technician refurbished the used printer.",
+        "技術者が中古のプリンターを整備した。"
+      ],
+      "example": "A technician refurbished the used printer.",
+      "translation": "技術者が中古のプリンターを整備した。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 33,
+      "word": "redecorate",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-033.png",
+      "previous": [
+        "They redecorated the lobby with lighter colors.",
+        "ロビーを明るい色調に模様替えした。"
+      ],
+      "example": "They are redecorating the living room with lighter colors.",
+      "translation": "彼らは居間を明るい色調に模様替えしています。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 34,
+      "word": "restore a historic building",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-034.png",
+      "previous": [
+        "The city raised funds to restore a historic building.",
+        "市は歴史的建造物を修復する資金を集めた。"
+      ],
+      "example": "Workers are restoring a historic building.",
+      "translation": "作業員たちは歴史的建造物を修復しています。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 35,
+      "word": "restore service",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-035.png",
+      "previous": [
+        "Engineers restored service after the outage.",
+        "技術者が障害発生後にサービスを復旧させた。"
+      ],
+      "example": "Technicians are restoring internet service after an outage.",
+      "translation": "技術者たちは通信障害後のインターネット接続を復旧させています。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 36,
+      "word": "renovate an office",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-036.png",
+      "previous": [
+        "We hired a local firm to renovate our office.",
+        "オフィスの改修を地元の会社に依頼した。"
+      ],
+      "example": "Workers are renovating the office.",
+      "translation": "作業員たちはオフィスを改修しています。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 37,
+      "word": "undergo renovations",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-037.png",
+      "previous": [
+        "The west wing will undergo renovations this winter.",
+        "この冬、西棟で改修工事が行われる。"
+      ],
+      "example": "The hotel is undergoing renovations.",
+      "translation": "そのホテルは改修工事中です。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 38,
+      "word": "remodel a kitchen",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-038.png",
+      "previous": [
+        "We remodeled the kitchen last month.",
+        "私たちは先月キッチンを改装しました。"
+      ],
+      "example": "A worker is remodeling the kitchen.",
+      "translation": "作業員がキッチンを改装しています。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 39,
+      "word": "refurbished equipment",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-039.png",
+      "previous": [
+        "The lab bought refurbished equipment to reduce costs.",
+        "研究室は費用を抑えるために整備済みの機器を購入した。"
+      ],
+      "example": "The technician is testing refurbished laboratory equipment.",
+      "translation": "技術者が整備済みの実験機器を検査しています。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 40,
+      "word": "newly refurbished rooms",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-040.png",
+      "previous": [
+        "Our newly refurbished rooms overlook the harbor.",
+        "当ホテルの改装したばかりの客室からは港が見えます。"
+      ],
+      "example": "Our newly refurbished rooms have comfortable beds.",
+      "translation": "当ホテルの改装したばかりの客室には快適なベッドがあります。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 41,
+      "word": "redecorate an interior",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-041.png",
+      "previous": [
+        "They hired a designer to redecorate the interior.",
+        "彼らは内装を模様替えするためにデザイナーを雇いました。"
+      ],
+      "example": "A designer is redecorating the cafe interior.",
+      "translation": "デザイナーがカフェの内装を模様替えしています。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 42,
+      "word": "A would know that.",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-042.png",
+      "previous": [
+        "Nina would know that.",
+        "それならニナが知っているでしょう。"
+      ],
+      "example": "Nina would know how many chairs we ordered.",
+      "translation": "注文した椅子の数なら、ニナが知っているでしょう。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 43,
+      "word": "You'd better ask A.",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-043.png",
+      "previous": [
+        "You'd better ask Ken before you cancel the order.",
+        "注文を取り消す前にケンに聞いたほうがいいですよ。"
+      ],
+      "example": "You'd better ask Ken before you cancel the order.",
+      "translation": "注文を取り消す前にケンに聞いたほうがいいですよ。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 44,
+      "word": "You should check with A.",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-044.png",
+      "previous": [
+        "You should check with the manager about the refund.",
+        "返金については店長に確認したほうがいいですよ。"
+      ],
+      "example": "You should check with the manager about the refund.",
+      "translation": "返金については店長に確認したほうがいいですよ。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 45,
+      "word": "A might know.",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-045.png",
+      "previous": [
+        "Mia might know.",
+        "ミアが知っているかもしれません。"
+      ],
+      "example": "Mia might know where the keys are.",
+      "translation": "鍵の場所はミアが知っているかもしれません。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 46,
+      "word": "if you'd like",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-046.png",
+      "previous": [
+        "I can send a paper copy if you'd like.",
+        "ご希望でしたら紙のコピーをお送りします。"
+      ],
+      "example": "I can give you a paper copy if you'd like.",
+      "translation": "ご希望でしたら紙のコピーをお渡しできます。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 47,
+      "word": "issue",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-047.png",
+      "previous": [
+        "We need to resolve this issue today.",
+        "私たちは今日この問題を解決する必要があります。"
+      ],
+      "example": "We need to resolve this equipment issue.",
+      "translation": "この機器の問題を解決する必要があります。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 48,
+      "word": "logistics",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-048.png",
+      "previous": [
+        "Our logistics team tracks every shipment.",
+        "物流チームがすべての出荷品の配送状況を追跡しています。"
+      ],
+      "example": "The logistics team plans delivery routes from the warehouse.",
+      "translation": "物流チームは倉庫からの配送ルートを計画しています。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 49,
+      "word": "Either one is fine.",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-049.png",
+      "previous": [
+        "Either one is fine.",
+        "どちらでも大丈夫です。"
+      ],
+      "example": "Tea or coffee? Either one is fine.",
+      "translation": "紅茶かコーヒーですか？どちらでも大丈夫です。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 50,
+      "word": "I have no preference.",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-050.png",
+      "previous": [
+        "I have no preference.",
+        "特に希望はありません。"
+      ],
+      "example": "Italian or sushi? I have no preference.",
+      "translation": "イタリア料理か寿司ですか？特に希望はありません。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 51,
+      "word": "Either works for me.",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-051.png",
+      "previous": [
+        "Either works for me.",
+        "私はどちらでも都合がいいです。"
+      ],
+      "example": "Ten or eleven? Either works for me.",
+      "translation": "10時か11時ですか？私はどちらでも都合がいいです。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 52,
+      "word": "It doesn't matter to me.",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-052.png",
+      "previous": [
+        "It doesn't matter to me.",
+        "私はどちらでも構いません。"
+      ],
+      "example": "Paper or digital? It doesn't matter to me.",
+      "translation": "紙かデジタルですか？私はどちらでも構いません。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 53,
+      "word": "Either is fine with me.",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-053.png",
+      "previous": [
+        "Either is fine with me.",
+        "私はどちらでも大丈夫です。"
+      ],
+      "example": "Either is fine with me; both seats are available.",
+      "translation": "どちらでも大丈夫です。両方の席が空いています。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 54,
+      "word": "Can you ~? / Will you ~?",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-054.png",
+      "previous": [
+        "Can you bring the samples to the meeting?",
+        "会議にサンプルを持ってきてくれる？"
+      ],
+      "example": "Can you bring the samples to the meeting?",
+      "translation": "会議にサンプルを持ってきてくれる？",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 55,
+      "word": "Could you ~? / Would you ~?",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-055.png",
+      "previous": [
+        "Could you email me the revised estimate?",
+        "修正した見積書をメールで送っていただけますか？"
+      ],
+      "example": "Could you email me the revised estimate?",
+      "translation": "修正した見積書をメールで送っていただけますか？",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 56,
+      "word": "I was wondering if you could [would] ~.",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-056.png",
+      "previous": [
+        "I was wondering if you could cover my shift.",
+        "私のシフトを代わっていただけないかと思いまして。"
+      ],
+      "example": "I was wondering if you could cover my Friday shift.",
+      "translation": "金曜日の私のシフトを代わっていただけないかと思いまして。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 57,
+      "word": "I'd appreciate it if you could [would] ~. / I'd be grateful if you could [would] ~.",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-057.png",
+      "previous": [
+        "I'd appreciate it if you could confirm the delivery date.",
+        "納品日を確認していただけるとありがたいです。"
+      ],
+      "example": "I'd appreciate it if you could confirm the delivery date.",
+      "translation": "納品日を確認していただけるとありがたいです。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 58,
+      "word": "Do you mind doing ~? / Would you mind doing ~?",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-058.png",
+      "previous": [
+        "Would you mind closing the window?",
+        "窓を閉めていただけますか？"
+      ],
+      "example": "Would you mind closing the window?",
+      "translation": "窓を閉めていただけますか？",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 59,
+      "word": "I'm not in charge of that this year.",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-059.png",
+      "previous": [
+        "I'm not in charge of that this year.",
+        "今年は私がその担当ではありません。"
+      ],
+      "example": "I'm not in charge of that this year. Ask Leo.",
+      "translation": "今年は私がその担当ではありません。レオに聞いてください。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 60,
+      "word": "O is arranging that.",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-060.png",
+      "previous": [
+        "Maya is arranging that.",
+        "マヤがそれを手配しています。"
+      ],
+      "example": "Maya is arranging the airport shuttle.",
+      "translation": "マヤが空港送迎の車を手配しています。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 61,
+      "word": "O's in charge of that. / O's responsible for that. / O is working on it.",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-061.png",
+      "previous": [
+        "Omar's in charge of that.",
+        "オマルがその担当です。"
+      ],
+      "example": "Omar's in charge of the staff training.",
+      "translation": "オマルが社員研修の担当です。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 62,
+      "word": "let O do",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-062.png",
+      "previous": [
+        "The supervisor let us leave early.",
+        "上司は私たちが早めに帰ることを許してくれた。"
+      ],
+      "example": "The supervisor let us leave early.",
+      "translation": "上司は私たちが早めに帰ることを許してくれた。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 63,
+      "word": "position",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-063.png",
+      "previous": [
+        "We have an open position in sales.",
+        "営業部で1名募集しています。"
+      ],
+      "example": "We have an open position in sales.",
+      "translation": "営業部で1名募集しています。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 64,
+      "word": "down the hall",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-064.png",
+      "previous": [
+        "The copy room is down the hall on the left.",
+        "コピー室は廊下を進んだ左手にあります。"
+      ],
+      "example": "The copy room is down the hall on the left.",
+      "translation": "コピー室は廊下を進んだ左手にあります。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 65,
+      "word": "shredding machine",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-065.png",
+      "previous": [
+        "Feed the documents into the shredding machine.",
+        "書類をシュレッダーに入れてください。"
+      ],
+      "example": "Feed the documents into the shredding machine.",
+      "translation": "書類をシュレッダーに入れてください。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 66,
+      "word": "go get ~",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-066.png",
+      "previous": [
+        "I'll go get the samples.",
+        "サンプルを取ってきます。"
+      ],
+      "example": "I'll go get the samples.",
+      "translation": "サンプルを取ってきます。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 67,
+      "word": "for a change",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-067.png",
+      "previous": [
+        "Let's eat outside for a change.",
+        "今日は気分転換に外で食べましょう。"
+      ],
+      "example": "Let's eat outside for a change.",
+      "translation": "今日は気分転換に外で食べましょう。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 68,
+      "word": "put out",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-068.png",
+      "previous": [
+        "The company puts out a newsletter every month.",
+        "その会社は毎月ニュースレターを発行している。"
+      ],
+      "example": "The company puts out a newsletter every month.",
+      "translation": "その会社は毎月ニュースレターを発行している。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 69,
+      "word": "as often as needed",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-069.png",
+      "previous": [
+        "You can replay the recording as often as needed.",
+        "録音は必要なだけ何度でも再生できます。"
+      ],
+      "example": "You can replay the recording as often as needed.",
+      "translation": "録音は必要なだけ何度でも再生できます。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 70,
+      "word": "training session",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-070.png",
+      "previous": [
+        "The training session starts at nine.",
+        "研修は9時に始まります。"
+      ],
+      "example": "The training session teaches workers to use barcode scanners.",
+      "translation": "その研修では作業員にバーコードスキャナーの使い方を教えています。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 71,
+      "word": "have a job for ~",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-071.png",
+      "previous": [
+        "I have a job for you.",
+        "あなたに頼みたい仕事があります。"
+      ],
+      "example": "I have a job for you: count these boxes.",
+      "translation": "頼みたい仕事があります。この箱を数えてください。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 72,
+      "word": "seat",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-072.png",
+      "previous": [
+        "Please take a seat near the window.",
+        "窓の近くの席にお掛けください。"
+      ],
+      "example": "Please take a seat in the conference room.",
+      "translation": "会議室の席にお掛けください。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 73,
+      "word": "find out ~",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-073.png",
+      "previous": [
+        "I'll find out when the next train leaves.",
+        "次の電車が何時に出るか調べます。"
+      ],
+      "example": "I'll find out when the next train leaves.",
+      "translation": "次の電車が何時に出るか調べます。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 74,
+      "word": "I'd rather + 主語 + 過去形",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-074.png",
+      "previous": [
+        "I'd rather you sent the proposal today.",
+        "できれば今日中に提案書を送ってほしいです。"
+      ],
+      "example": "I'd rather you sent the proposal today.",
+      "translation": "できれば今日中に提案書を送ってほしいです。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 75,
+      "word": "I'd rather you didn't.",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-075.png",
+      "previous": [
+        "I'd rather you didn't.",
+        "できればそうしないでほしいです。"
+      ],
+      "example": "Share this draft? I'd rather you didn't.",
+      "translation": "この草案を共有するのですか？できればそうしないでほしいです。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 76,
+      "word": "Go ahead and ~.",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-076.png",
+      "previous": [
+        "Go ahead and take a seat.",
+        "どうぞお掛けください。"
+      ],
+      "example": "Go ahead and take a seat.",
+      "translation": "どうぞお掛けください。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 77,
+      "word": "the same A as B",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-077.png",
+      "previous": [
+        "We use the same supplier as our Osaka branch.",
+        "大阪支店と同じ仕入れ先を利用しています。"
+      ],
+      "example": "We use the same supplier as our Osaka branch.",
+      "translation": "大阪支店と同じ仕入れ先を利用しています。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 78,
+      "word": "as for ~",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-078.png",
+      "previous": [
+        "As for the venue, we have two options.",
+        "会場については候補が二つあります。"
+      ],
+      "example": "As for the venue, we have two options.",
+      "translation": "会場については候補が二つあります。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 79,
+      "word": "get in touch with ~",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-079.png",
+      "previous": [
+        "Please get in touch with our sales team.",
+        "弊社の営業部にご連絡ください。"
+      ],
+      "example": "Please get in touch with our sales team.",
+      "translation": "弊社の営業部にご連絡ください。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 80,
+      "word": "make changes to ~",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-080.png",
+      "previous": [
+        "We made changes to the floor plan.",
+        "私たちは平面図を変更しました。"
+      ],
+      "example": "We made changes to the floor plan.",
+      "translation": "私たちは平面図を変更しました。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 81,
+      "word": "Please be aware that ~.",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-081.png",
+      "previous": [
+        "Please be aware that the last bus leaves at six.",
+        "最終バスが6時に出発することにご留意ください。"
+      ],
+      "example": "Please be aware that the last bus leaves at six.",
+      "translation": "最終バスが6時に出発することにご留意ください。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 82,
+      "word": "Please be advised that ~.",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-082.png",
+      "previous": [
+        "Please be advised that the east entrance is closed.",
+        "東口を閉鎖していることをお知らせします。"
+      ],
+      "example": "Please be advised that the east entrance is closed.",
+      "translation": "東口を閉鎖していることをお知らせします。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 83,
+      "word": "I must warn you that ~.",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-083.png",
+      "previous": [
+        "I must warn you that the stairs are slippery.",
+        "階段が滑りやすいのでご注意ください。"
+      ],
+      "example": "I must warn you that the stairs are slippery.",
+      "translation": "階段が滑りやすいのでご注意ください。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 84,
+      "word": "You are kindly reminded that ~.",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-084.png",
+      "previous": [
+        "You are kindly reminded that registration closes tomorrow.",
+        "念のため、申し込みは明日締め切りとなることをお知らせします。"
+      ],
+      "example": "You are kindly reminded that registration closes tomorrow.",
+      "translation": "念のため、申し込みは明日締め切りとなることをお知らせします。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 85,
+      "word": "Keep in mind that ~.",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-085.png",
+      "previous": [
+        "Keep in mind that the price excludes delivery.",
+        "表示価格には配送料が含まれないことを覚えておいてください。"
+      ],
+      "example": "Keep in mind that the price excludes delivery.",
+      "translation": "表示価格には配送料が含まれないことを覚えておいてください。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 86,
+      "word": "be on the phone",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-086.png",
+      "previous": [
+        "Ms. Lee is on the phone with a client.",
+        "リーさんは取引先と電話中です。"
+      ],
+      "example": "Ms. Lee is on the phone with a client.",
+      "translation": "リーさんは取引先と電話中です。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 87,
+      "word": "hold on",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-087.png",
+      "previous": [
+        "Could you hold on while I check your reservation?",
+        "ご予約を確認する間、電話を切らずにお待ちいただけますか？"
+      ],
+      "example": "Could you hold on while I check your reservation?",
+      "translation": "ご予約を確認する間、電話を切らずにお待ちいただけますか？",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 88,
+      "word": "be on hold",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-088.png",
+      "previous": [
+        "I was on hold for ten minutes.",
+        "私は電話を保留にされたまま10分待った。"
+      ],
+      "example": "I was on hold for ten minutes.",
+      "translation": "私は電話を保留にされたまま10分待った。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 89,
+      "word": "put 人 on hold",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-089.png",
+      "previous": [
+        "May I put you on hold for a moment?",
+        "少々お電話を保留にしてもよろしいですか？"
+      ],
+      "example": "May I put you on hold for a moment?",
+      "translation": "少々お電話を保留にしてもよろしいですか？",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 90,
+      "word": "be on good terms with ~",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-090.png",
+      "previous": [
+        "We're on good terms with our former landlord.",
+        "私たちは以前の大家さんと良い関係を保っている。"
+      ],
+      "example": "He is on good terms with his apartment manager.",
+      "translation": "彼はアパートの管理人と良い関係を保っています。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 91,
+      "word": "on one's way to ~",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-091.png",
+      "previous": [
+        "I'll call you on my way to work.",
+        "仕事に行く途中で電話します。"
+      ],
+      "example": "He receives samples on his way to the office.",
+      "translation": "彼はオフィスへ向かう途中でサンプルを受け取ります。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 92,
+      "word": "go on -ing",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-092.png",
+      "previous": [
+        "The crew went on working after sunset.",
+        "作業員たちは日没後も作業を続けた。"
+      ],
+      "example": "The crew went on working after sunset.",
+      "translation": "作業員たちは日没後も作業を続けた。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 93,
+      "word": "pass on ~",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-093.png",
+      "previous": [
+        "Could you pass on this message to the driver?",
+        "運転手にこの伝言を伝えていただけますか？"
+      ],
+      "example": "Could you pass on this message to the driver?",
+      "translation": "運転手にこの伝言を伝えていただけますか？",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 94,
+      "word": "directory",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-094.png",
+      "previous": [
+        "Your number is listed in the company directory.",
+        "あなたの電話番号は会社の名簿に載っています。"
+      ],
+      "example": "The lobby directory lists department names and room numbers.",
+      "translation": "ロビーの案内板には部署名と部屋番号が載っています。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 95,
+      "word": "human resources department",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-095.png",
+      "previous": [
+        "Please submit your form to the human resources department.",
+        "用紙を人事部に提出してください。"
+      ],
+      "example": "Please submit your form to the human resources department.",
+      "translation": "用紙を人事部に提出してください。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 96,
+      "word": "take 人 to 場所",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-096.png",
+      "previous": [
+        "I'll take you to the conference room.",
+        "会議室までご案内します。"
+      ],
+      "example": "She will take him to the meeting room.",
+      "translation": "彼女が彼を会議室まで案内します。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 97,
+      "word": "write down",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-097.png",
+      "previous": [
+        "Could you write down your order number?",
+        "注文番号を書き留めていただけますか？"
+      ],
+      "example": "Could you write down your order number?",
+      "translation": "注文番号を書き留めていただけますか？",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 98,
+      "word": "direct 人 to 場所",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-098.png",
+      "previous": [
+        "Could you direct me to the nearest station?",
+        "最寄り駅への行き方を教えていただけますか？"
+      ],
+      "example": "Could you direct me to the nearest station?",
+      "translation": "最寄り駅への行き方を教えていただけますか？",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 99,
+      "word": "praise 人 for ~",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-099.png",
+      "previous": [
+        "The manager praised Emi for her careful work.",
+        "部長はエミの丁寧な仕事ぶりを褒めた。"
+      ],
+      "example": "The manager praised Emi for her careful work.",
+      "translation": "部長はエミの丁寧な仕事ぶりを褒めた。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 100,
+      "word": "admire 人 for ~",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-100.png",
+      "previous": [
+        "I admire our team leader for her patience.",
+        "私はチームリーダーの辛抱強さを尊敬している。"
+      ],
+      "example": "I admire our team leader for her patience.",
+      "translation": "私はチームリーダーの辛抱強さを尊敬している。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 101,
+      "word": "be grateful to 人 for ~",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-101.png",
+      "previous": [
+        "We're grateful to the volunteers for their support.",
+        "ボランティアの皆さんのご支援に感謝しています。"
+      ],
+      "example": "We're grateful to the volunteers for their support.",
+      "translation": "ボランティアの皆さんのご支援に感謝しています。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 102,
+      "word": "apologize to 人 for ~",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-102.png",
+      "previous": [
+        "The airline apologized to passengers for the delay.",
+        "航空会社は遅延について乗客に謝罪した。"
+      ],
+      "example": "The airline apologized to passengers for the delay.",
+      "translation": "航空会社は遅延について乗客に謝罪した。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 103,
+      "word": "blame 人 for ~",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-103.png",
+      "previous": [
+        "The client blamed the supplier for the missing parts.",
+        "取引先は部品が足りないのは仕入れ先の責任だとした。"
+      ],
+      "example": "The client blamed the supplier for the missing parts.",
+      "translation": "取引先は部品が足りないのは仕入れ先の責任だとした。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 104,
+      "word": "punish 人 for ~",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-104.png",
+      "previous": [
+        "The company punished the employee for falsifying records.",
+        "会社は記録を改ざんした従業員を処分した。"
+      ],
+      "example": "The company punished the employee for falsifying records.",
+      "translation": "会社は記録を改ざんした従業員を処分した。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 105,
+      "word": "fine 人 for ~",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-105.png",
+      "previous": [
+        "The city fined the contractor for illegal dumping.",
+        "市は不法投棄をした業者に罰金を科した。"
+      ],
+      "example": "The city fined the contractor for illegal dumping.",
+      "translation": "市は不法投棄をした業者に罰金を科した。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 106,
+      "word": "be local to ~",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-106.png",
+      "previous": [
+        "Our guide is local to the area.",
+        "私たちのガイドは地元の人です。"
+      ],
+      "example": "Our guide is local to the area.",
+      "translation": "私たちのガイドは地元の人です。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 107,
+      "word": "make a delivery",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-107.png",
+      "previous": [
+        "The driver is making a delivery at the back entrance.",
+        "運転手が裏口で荷物を届けています。"
+      ],
+      "example": "The driver is making a delivery at the back entrance.",
+      "translation": "運転手が裏口で荷物を届けています。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 108,
+      "word": "go over ~",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-108.png",
+      "previous": [
+        "Let's go over the figures before the meeting.",
+        "会議の前に数字を一通り確認しましょう。"
+      ],
+      "example": "Let's go over the figures before the meeting.",
+      "translation": "会議の前に数字を一通り確認しましょう。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 109,
+      "word": "roll out",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-109.png",
+      "previous": [
+        "The bank will roll out a new app next month.",
+        "銀行は来月、新しいアプリの提供を始めます。"
+      ],
+      "example": "The bank will roll out a new app next month.",
+      "translation": "銀行は来月、新しいアプリの提供を始めます。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 110,
+      "word": "implement",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-110.png",
+      "previous": [
+        "We will implement the plan next month.",
+        "私たちは来月その計画を実行します。"
+      ],
+      "example": "We are implementing the office recycling plan.",
+      "translation": "私たちはオフィスのリサイクル計画を実行しています。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 111,
+      "word": "schedule",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-111.png",
+      "previous": [
+        "Please check the schedule before booking.",
+        "予約する前に予定表を確認してください。"
+      ],
+      "example": "Check the weekly schedule for meetings and training.",
+      "translation": "週の予定表で会議と研修の予定を確認してください。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 112,
+      "word": "move on",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-112.png",
+      "previous": [
+        "Let's move on to the next item on the agenda.",
+        "次の議題に移りましょう。"
+      ],
+      "example": "Let's move on to the next item on the agenda.",
+      "translation": "次の議題に移りましょう。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 113,
+      "word": "one at a time",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-113.png",
+      "previous": [
+        "Please enter the booth one at a time.",
+        "ブースには1人ずつお入りください。"
+      ],
+      "example": "Please enter the booth one at a time.",
+      "translation": "ブースには1人ずつお入りください。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 114,
+      "word": "get to ~",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-114.png",
+      "previous": [
+        "I'll get to your request after lunch.",
+        "昼食後にご依頼の件に取りかかります。"
+      ],
+      "example": "I'll get to your service request now.",
+      "translation": "ご依頼の件に今から取りかかります。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 115,
+      "word": "upcoming",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-115.png",
+      "previous": [
+        "Have you registered for the upcoming trade show?",
+        "今度の見本市にはもう申し込みましたか？"
+      ],
+      "example": "We are preparing for the upcoming trade show.",
+      "translation": "私たちは今度の見本市に向けて準備しています。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 116,
+      "word": "report on ~",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-116.png",
+      "previous": [
+        "She'll report on the survey results at the meeting.",
+        "彼女は会議で調査結果を報告します。"
+      ],
+      "example": "He is reporting on the survey results.",
+      "translation": "彼は調査結果を報告しています。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 117,
+      "word": "shorten",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-117.png",
+      "previous": [
+        "The new route will shorten the trip by ten minutes.",
+        "新しい経路を使うと所要時間が10分短くなります。"
+      ],
+      "example": "The new route will shorten the trip by ten minutes.",
+      "translation": "新しい経路を使うと所要時間が10分短くなります。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 118,
+      "word": "flood",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-118.png",
+      "previous": [
+        "Heavy rain flooded the basement.",
+        "大雨で地下室が浸水した。"
+      ],
+      "example": "Heavy rain flooded the basement.",
+      "translation": "大雨で地下室が浸水した。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 119,
+      "word": "flooding",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-119.png",
+      "previous": [
+        "Flooding forced the store to close.",
+        "浸水のため店は休業を余儀なくされた。"
+      ],
+      "example": "Flooding forced the store to close.",
+      "translation": "浸水のため店は休業を余儀なくされた。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 120,
+      "word": "plumbing",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-120.png",
+      "previous": [
+        "The building's plumbing needs to be replaced.",
+        "その建物の給排水設備は交換が必要です。"
+      ],
+      "example": "A plumber is repairing the building's plumbing.",
+      "translation": "配管工が建物の給排水設備を修理しています。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 121,
+      "word": "clog",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-121.png",
+      "previous": [
+        "Grease can clog the pipes.",
+        "油脂が配管を詰まらせることがあります。"
+      ],
+      "example": "Grease can clog the pipes.",
+      "translation": "油脂が配管を詰まらせることがあります。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 122,
+      "word": "be clogged",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-122.png",
+      "previous": [
+        "The drain is clogged with food scraps.",
+        "排水口に生ごみが詰まっています。"
+      ],
+      "example": "The drain is clogged with food scraps.",
+      "translation": "排水口に生ごみが詰まっています。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 123,
+      "word": "sink drain",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-123.png",
+      "previous": [
+        "Water is backing up through the sink drain.",
+        "流し台の排水口から水が逆流しています。"
+      ],
+      "example": "Water is flowing into the sink drain.",
+      "translation": "水が流し台の排水口に流れ込んでいます。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 124,
+      "word": "drain",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-124.png",
+      "previous": [
+        "Water is flowing into the drain.",
+        "水が排水口に流れ込んでいます。"
+      ],
+      "example": "Water is flowing into the drain.",
+      "translation": "水が排水口に流れ込んでいます。",
+      "changed": false
+    },
+    {
+      "source": "root",
+      "index": 125,
+      "word": "sewer",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-125.png",
+      "previous": [
+        "The building is connected to the city sewer.",
+        "その建物は市の下水道につながっています。"
+      ],
+      "example": "The city sewer carries wastewater to the treatment plant.",
+      "translation": "市の下水道は汚水を処理場へ運びます。",
+      "changed": true
+    },
+    {
+      "source": "root",
+      "index": 126,
+      "word": "sewer pipe",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/toeic-126.png",
+      "previous": [
+        "The crew replaced a cracked sewer pipe.",
+        "作業員たちはひびの入った下水管を交換した。"
+      ],
+      "example": "The crew replaced a cracked sewer pipe.",
+      "translation": "作業員たちはひびの入った下水管を交換した。",
+      "changed": false
+    },
+    {
+      "source": "official",
+      "index": 1,
+      "word": "drawing",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-01.svg#card-1",
+      "previous": [
+        "The drawing will take place after lunch.",
+        "抽選は昼食後に行われます。"
+      ],
+      "example": "The host is picking a winner in the drawing.",
+      "translation": "司会者が抽選で当選者を選んでいます。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 2,
+      "word": "raffle",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-01.svg#card-2",
+      "previous": [
+        "We bought tickets for the charity raffle.",
+        "私たちは慈善福引きの券を買いました。"
+      ],
+      "example": "She is buying tickets for the charity raffle.",
+      "translation": "彼女は慈善福引きの券を買っています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 3,
+      "word": "load",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-01.svg#card-3",
+      "previous": [
+        "This machine washes a large load of laundry.",
+        "この機械は大量の洗濯物一回分を洗えます。"
+      ],
+      "example": "She is putting one load of laundry into the washer.",
+      "translation": "彼女は洗濯物一回分を洗濯機に入れています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 4,
+      "word": "household",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-01.svg#card-4",
+      "previous": [
+        "Each household will receive a recycling guide.",
+        "各世帯にリサイクルの案内が届きます。"
+      ],
+      "example": "This household is reviewing its utility bills.",
+      "translation": "この世帯は公共料金の請求書を確認しています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 5,
+      "word": "detergent",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-02.svg#card-1",
+      "previous": [
+        "Add detergent before starting the washing machine.",
+        "洗濯機を動かす前に洗剤を入れてください。"
+      ],
+      "example": "She measures detergent before starting the washing machine.",
+      "translation": "彼女は洗濯機を動かす前に洗剤を量ります。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 6,
+      "word": "drop off",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-02.svg#card-2",
+      "previous": [
+        "Please drop off your package at reception.",
+        "荷物を受付で引き渡してください。"
+      ],
+      "example": "Please drop off your package at reception.",
+      "translation": "荷物を受付で引き渡してください。",
+      "changed": false
+    },
+    {
+      "source": "official",
+      "index": 7,
+      "word": "quality",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-02.svg#card-3",
+      "previous": [
+        "We sell quality furniture at reasonable prices.",
+        "当店は上質の家具を手頃な価格で販売しています。"
+      ],
+      "example": "This shop sells quality wool sweaters.",
+      "translation": "この店は上質のウールのセーターを販売しています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 8,
+      "word": "extra-bright",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-02.svg#card-4",
+      "previous": [
+        "These extra-bright lights illuminate the parking area.",
+        "この特別に明るい照明が駐車場を照らします。"
+      ],
+      "example": "An extra-bright lantern lights up the campsite.",
+      "translation": "特別に明るいランタンがキャンプ場を照らしています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 9,
+      "word": "ground light",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-03.svg#card-1",
+      "previous": [
+        "A ground light illuminates the garden path.",
+        "地上灯が庭の小道を照らしています。"
+      ],
+      "example": "A ground light illuminates the garden path.",
+      "translation": "地上灯が庭の小道を照らしています。",
+      "changed": false
+    },
+    {
+      "source": "official",
+      "index": 10,
+      "word": "over-door light",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-03.svg#card-2",
+      "previous": [
+        "The over-door light illuminates the entrance.",
+        "扉の上の照明が入口を照らしています。"
+      ],
+      "example": "The over-door light illuminates the entrance.",
+      "translation": "扉の上の照明が入口を照らしています。",
+      "changed": false
+    },
+    {
+      "source": "official",
+      "index": 11,
+      "word": "working day",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-03.svg#card-3",
+      "previous": [
+        "Delivery takes three working days.",
+        "配達には3営業日かかります。"
+      ],
+      "example": "The cafe is open on working days.",
+      "translation": "そのカフェは営業日に開いています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 12,
+      "word": "chain",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-03.svg#card-4",
+      "previous": [
+        "A chain of delays affected several flights.",
+        "一続きの遅延が複数の便に影響しました。"
+      ],
+      "example": "They made a long chain from colored paper.",
+      "translation": "彼らは色紙で長い輪つなぎを作りました。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 13,
+      "word": "road-paving",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-04.svg#card-1",
+      "previous": [
+        "Road-paving work will begin on Monday.",
+        "道路舗装の工事は月曜日に始まります。"
+      ],
+      "example": "Road-paving work is in progress on this street.",
+      "translation": "この通りでは道路舗装の工事が進められています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 14,
+      "word": "start on ～",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-04.svg#card-2",
+      "previous": [
+        "We will start on the repairs tomorrow.",
+        "私たちは明日、修理に着手します。"
+      ],
+      "example": "She is starting on a new project plan.",
+      "translation": "彼女は新しい計画書の作成に着手しています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 15,
+      "word": "checked baggage",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-04.svg#card-3",
+      "previous": [
+        "Your checked baggage will arrive on carousel three.",
+        "預け入れ手荷物は3番のターンテーブルに届きます。"
+      ],
+      "example": "He is handing over his checked baggage at check-in.",
+      "translation": "彼はチェックインで預け入れ手荷物を引き渡しています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 16,
+      "word": "railway",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-04.svg#card-4",
+      "previous": [
+        "The railway operates additional trains on weekends.",
+        "その鉄道会社は週末に増発列車を運行します。"
+      ],
+      "example": "The railway operates the train at this platform.",
+      "translation": "その鉄道会社がこのホームの列車を運行しています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 17,
+      "word": "invite A to do",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-05.svg#card-1",
+      "previous": [
+        "We invite customers to complete this short survey.",
+        "お客様にこの短いアンケートへの回答をお勧めします。"
+      ],
+      "example": "She invited her friend to hike the mountain trail.",
+      "translation": "彼女は友人に山道を歩こうと誘いました。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 18,
+      "word": "rider",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-05.svg#card-2",
+      "previous": [
+        "Each rider must show a valid ticket.",
+        "乗客はそれぞれ有効な切符を提示しなければなりません。"
+      ],
+      "example": "A bus rider is looking out of the window.",
+      "translation": "バスの乗客が窓の外を見ています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 19,
+      "word": "round-trip ticket",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-05.svg#card-3",
+      "previous": [
+        "I need a round-trip ticket to Boston.",
+        "ボストン行きの往復切符が必要です。"
+      ],
+      "example": "He is buying a round-trip ticket at the station.",
+      "translation": "彼は駅で往復切符を買っています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 20,
+      "word": "rewards program",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-05.svg#card-4",
+      "previous": [
+        "Join our rewards program to earn points.",
+        "ポイントをためるには当店の特典プログラムに加入してください。"
+      ],
+      "example": "Join our rewards program to earn points.",
+      "translation": "ポイントをためるには当店の特典プログラムに加入してください。",
+      "changed": false
+    },
+    {
+      "source": "official",
+      "index": 21,
+      "word": "household goods",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-06.svg#card-1",
+      "previous": [
+        "The movers carefully packed our household goods.",
+        "運送作業員は私たちの家財道具を丁寧に梱包しました。"
+      ],
+      "example": "They are arranging their household goods in their new home.",
+      "translation": "彼らは新居に家財道具を配置しています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 22,
+      "word": "backup",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-06.svg#card-2",
+      "previous": [
+        "Keep a backup copy of the contract.",
+        "契約書の予備の写しを保管してください。"
+      ],
+      "example": "She packed backup batteries for the camping trip.",
+      "translation": "彼女はキャンプ旅行のために予備の電池を用意しました。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 23,
+      "word": "generator",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-06.svg#card-3",
+      "previous": [
+        "The generator supplies electricity during power outages.",
+        "発電機は停電中に電力を供給します。"
+      ],
+      "example": "The generator supplies electricity to the house.",
+      "translation": "発電機がその家に電力を供給しています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 24,
+      "word": "accommodate",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-06.svg#card-4",
+      "previous": [
+        "We can accommodate your request for earlier delivery.",
+        "早めの配達というご要望に対応できます。"
+      ],
+      "example": "The cafe accommodated her request for a different table.",
+      "translation": "そのカフェは別のテーブルを希望する彼女の要望に応じました。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 25,
+      "word": "mover",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-07.svg#card-1",
+      "previous": [
+        "The mover carried the sofa upstairs.",
+        "運送作業員はソファを階上に運びました。"
+      ],
+      "example": "The mover is carrying a box from the truck.",
+      "translation": "運送作業員がトラックから箱を運んでいます。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 26,
+      "word": "quote",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-07.svg#card-2",
+      "previous": [
+        "Please send a quote for the repair.",
+        "修理の見積もりを送ってください。"
+      ],
+      "example": "He is showing her a quote for the repair.",
+      "translation": "彼は彼女に修理の見積もりを見せています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 27,
+      "word": "as to ～",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-07.svg#card-3",
+      "previous": [
+        "We need details as to the delivery date.",
+        "配達日に関する詳細が必要です。"
+      ],
+      "example": "As to price, it's reasonable.",
+      "translation": "価格に関しては、妥当です。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 28,
+      "word": "culture desk",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-07.svg#card-4",
+      "previous": [
+        "She works at the newspaper's culture desk.",
+        "彼女はその新聞社の文化部で働いています。"
+      ],
+      "example": "The newspaper's culture desk covers art and theater.",
+      "translation": "その新聞社の文化部は美術や演劇を担当しています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 29,
+      "word": "make A a reality",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-08.svg#card-1",
+      "previous": [
+        "Your support will make this project a reality.",
+        "皆様の支援でこの計画を実現できます。"
+      ],
+      "example": "The team made its app project a reality.",
+      "translation": "チームはアプリの計画を実現しました。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 30,
+      "word": "respond that ...",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-08.svg#card-2",
+      "previous": [
+        "She responded that the room was available.",
+        "彼女は部屋が利用可能であると答えました。"
+      ],
+      "example": "He responded that the plan was possible.",
+      "translation": "彼はその計画は実行可能であると答えました。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 31,
+      "word": "observation",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-08.svg#card-3",
+      "previous": [
+        "Please share your observations about the new process.",
+        "新しい工程について観察して得た所見を共有してください。"
+      ],
+      "example": "She recorded her observations of the bird.",
+      "translation": "彼女はその鳥を観察して得た所見を書き留めました。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 32,
+      "word": "dedication",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-08.svg#card-4",
+      "previous": [
+        "We appreciate your dedication to customer service.",
+        "顧客サービスへの皆様の献身に感謝します。"
+      ],
+      "example": "The nurse shows dedication to caring for her patients.",
+      "translation": "その看護師は患者の世話に献身的に取り組んでいます。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 33,
+      "word": "contribution",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-09.svg#card-1",
+      "previous": [
+        "Your contribution will help fund the new library.",
+        "あなたの寄付が新しい図書館の資金になります。"
+      ],
+      "example": "Her contribution helps the local food bank.",
+      "translation": "彼女の寄付は地元のフードバンクを支えています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 34,
+      "word": "after-school",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-09.svg#card-2",
+      "previous": [
+        "The center offers after-school activities for children.",
+        "その施設は子ども向けの放課後の活動を提供しています。"
+      ],
+      "example": "Students join after-school sports and music clubs.",
+      "translation": "生徒たちは放課後の運動部や音楽の部活動に参加します。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 35,
+      "word": "culinary",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-09.svg#card-3",
+      "previous": [
+        "She enrolled in a culinary training program.",
+        "彼女は料理の研修プログラムに登録しました。"
+      ],
+      "example": "She is learning culinary skills at a cooking school.",
+      "translation": "彼女は料理学校で調理の技術を学んでいます。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 36,
+      "word": "evolve into ～",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-09.svg#card-4",
+      "previous": [
+        "The small bakery evolved into a national chain.",
+        "その小さなパン店は全国的なチェーンへと発展しました。"
+      ],
+      "example": "Their college project evolved into a successful startup.",
+      "translation": "彼らの大学での取り組みは成功した新興企業へと発展しました。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 37,
+      "word": "rewarding",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-10.svg#card-1",
+      "previous": [
+        "Teaching these students is a rewarding experience.",
+        "この生徒たちを教えることはやりがいのある経験です。"
+      ],
+      "example": "She finds caring for children rewarding.",
+      "translation": "彼女は子どもの世話にやりがいを感じています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 38,
+      "word": "team effort",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-10.svg#card-2",
+      "previous": [
+        "Opening the new store was a team effort.",
+        "新店舗の開店は一丸となって成し遂げた仕事でした。"
+      ],
+      "example": "Building the house requires a team effort.",
+      "translation": "その家を建てるには協力して作業することが必要です。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 39,
+      "word": "name A B",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-10.svg#card-3",
+      "previous": [
+        "The company named Maya its new president.",
+        "会社はマヤを新社長に選びました。"
+      ],
+      "example": "The coach named her team captain.",
+      "translation": "コーチは彼女をチームの主将に選びました。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 40,
+      "word": "internationally",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-10.svg#card-4",
+      "previous": [
+        "The company markets its products internationally.",
+        "その会社は製品を国際的に販売しています。"
+      ],
+      "example": "He travels internationally to meet business clients.",
+      "translation": "彼は取引先に会うために国際的に出張しています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 41,
+      "word": "join A for B",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-11.svg#card-1",
+      "previous": [
+        "Please join us for dinner after the seminar.",
+        "セミナー後、私たちと夕食をご一緒ください。"
+      ],
+      "example": "She joined him for dinner at a restaurant.",
+      "translation": "彼女はレストランで彼と夕食を共にしました。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 42,
+      "word": "corporate-wide",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-11.svg#card-2",
+      "previous": [
+        "A corporate-wide meeting will explain the new policy.",
+        "全社規模の会議で新しい方針を説明します。"
+      ],
+      "example": "The company announced a corporate-wide initiative at the meeting.",
+      "translation": "会社は会議で全社規模の取り組みを発表しました。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 43,
+      "word": "local time",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-11.svg#card-3",
+      "previous": [
+        "The flight arrives at noon local time.",
+        "その便は現地時間の正午に到着します。"
+      ],
+      "example": "The clock shows 3:45 p.m. local time in Florence.",
+      "translation": "時計はフィレンツェの現地時間で午後3時45分を示しています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 44,
+      "word": "board member",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-11.svg#card-4",
+      "previous": [
+        "Each board member received the financial report.",
+        "各取締役に財務報告書が渡されました。"
+      ],
+      "example": "A board member discusses the company's plans at a meeting.",
+      "translation": "取締役が会議で会社の計画を話し合っています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 45,
+      "word": "speak",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-12.svg#card-1",
+      "previous": [
+        "Our director will speak at the annual meeting.",
+        "当社の取締役が年次総会でスピーチをします。"
+      ],
+      "example": "She is speaking at the annual community forum.",
+      "translation": "彼女は年次の地域フォーラムでスピーチをしています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 46,
+      "word": "be followed by ～",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-12.svg#card-2",
+      "previous": [
+        "The presentation will be followed by a buffet.",
+        "発表の後にビュッフェ形式の食事が続きます。"
+      ],
+      "example": "A visitor is followed by two friends on the steps.",
+      "translation": "訪問者が階段を進み、その後に友人二人が続いています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 47,
+      "word": "buffet",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-12.svg#card-3",
+      "previous": [
+        "A buffet will be served after the presentation.",
+        "発表後にビュッフェ形式の食事が提供されます。"
+      ],
+      "example": "Guests are choosing dishes from the buffet.",
+      "translation": "客たちはビュッフェ形式の食事から料理を選んでいます。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 48,
+      "word": "forward A to B",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-12.svg#card-4",
+      "previous": [
+        "Please forward this message to the accounting department.",
+        "このメッセージを経理部に転送してください。"
+      ],
+      "example": "Please forward this email to my manager.",
+      "translation": "このメールを私の上司に転送してください。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 49,
+      "word": "follow-up",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-13.svg#card-1",
+      "previous": [
+        "Please schedule a follow-up visit next week.",
+        "来週、確認のための再訪問を予定してください。"
+      ],
+      "example": "She makes a follow-up call about her proposal.",
+      "translation": "彼女は提案について確認の電話をかけます。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 50,
+      "word": "go out",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-13.svg#card-2",
+      "previous": [
+        "The lights went out during the storm.",
+        "嵐の間に明かりが消えました。"
+      ],
+      "example": "The light goes out when he flips the switch.",
+      "translation": "彼がスイッチを切り替えると明かりが消えます。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 51,
+      "word": "incomplete",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-13.svg#card-3",
+      "previous": [
+        "We cannot process an incomplete application.",
+        "不完全な申請書は処理できません。"
+      ],
+      "example": "The research report is incomplete.",
+      "translation": "その調査報告書は未完成です。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 52,
+      "word": "dispatch",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-13.svg#card-4",
+      "previous": [
+        "The prompt dispatch of technicians restored our service.",
+        "技術者の迅速な派遣でサービスが復旧しました。"
+      ],
+      "example": "The manager arranged the dispatch of technicians to the site.",
+      "translation": "責任者は現場への技術者の派遣を手配しました。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 53,
+      "word": "follow up on ～",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-14.svg#card-1",
+      "previous": [
+        "I will follow up on your request tomorrow.",
+        "明日、ご要望の進捗を追加確認します。"
+      ],
+      "example": "She will follow up on the vendor's response.",
+      "translation": "彼女は業者の返答について追加確認します。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 54,
+      "word": "question",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-14.svg#card-2",
+      "previous": [
+        "Several employees questioned the proposed schedule.",
+        "数人の従業員が提案された予定に異議を唱えました。"
+      ],
+      "example": "She questions the proposed business plan.",
+      "translation": "彼女は提案された事業計画に異議を唱えています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 55,
+      "word": "locate",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-14.svg#card-3",
+      "previous": [
+        "We finally located the missing shipment.",
+        "私たちはついに行方不明の積み荷の場所を見つけました。"
+      ],
+      "example": "He located the hotel on his phone's map.",
+      "translation": "彼はスマートフォンの地図でホテルの場所を見つけました。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 56,
+      "word": "transfer",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-14.svg#card-4",
+      "previous": [
+        "Please transfer the payment to our bank account.",
+        "代金を当社の銀行口座に送金してください。"
+      ],
+      "example": "He transfers money to his friend's bank account.",
+      "translation": "彼は友人の銀行口座に送金します。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 57,
+      "word": "operate",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-15.svg#card-1",
+      "previous": [
+        "The shop operates seven days a week.",
+        "その店は週7日営業しています。"
+      ],
+      "example": "The cafe operates during the day.",
+      "translation": "そのカフェは日中に営業しています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 58,
+      "word": "be in business",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-15.svg#card-2",
+      "previous": [
+        "The bakery has been in business for years.",
+        "そのパン店は何年も商売をしています。"
+      ],
+      "example": "He has been in business since opening his cafe.",
+      "translation": "彼はカフェを開いて以来、商売をしています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 59,
+      "word": "make a name for oneself",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-15.svg#card-3",
+      "previous": [
+        "She made a name for herself in design.",
+        "彼女はデザインの分野で名を上げました。"
+      ],
+      "example": "She made a name for herself as an actress.",
+      "translation": "彼女は女優として名を上げました。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 60,
+      "word": "make one's mark",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-15.svg#card-4",
+      "previous": [
+        "He made his mark in the restaurant industry.",
+        "彼は飲食業界で成功して名を残しました。"
+      ],
+      "example": "He made his mark as a bestselling author.",
+      "translation": "彼はベストセラー作家として成功し、名を残しました。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 61,
+      "word": "carry",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-16.svg#card-1",
+      "previous": [
+        "Our store carries a wide range of detergents.",
+        "当店では幅広い洗剤を取り扱っています。"
+      ],
+      "example": "The store carries locally made jam.",
+      "translation": "その店は地元で作られたジャムを取り扱っています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 62,
+      "word": "baked goods",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-16.svg#card-2",
+      "previous": [
+        "The cafe sells fresh baked goods daily.",
+        "そのカフェは毎日、新鮮なパンや焼き菓子を販売しています。"
+      ],
+      "example": "The baker sells fresh baked goods to a customer.",
+      "translation": "パン職人が客に焼きたてのパンや焼き菓子を販売しています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 63,
+      "word": "a host of ～",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-16.svg#card-3",
+      "previous": [
+        "The festival offers a host of family activities.",
+        "その祭りでは多数の家族向けの活動が楽しめます。"
+      ],
+      "example": "A host of clubs are taking part in the fair.",
+      "translation": "多数のクラブがその催しに参加しています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 64,
+      "word": "close to home",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-16.svg#card-4",
+      "previous": [
+        "The housing issue feels close to home.",
+        "その住宅問題は身近に感じられます。"
+      ],
+      "example": "Gardening issues feel close to home; I grow flowers.",
+      "translation": "園芸の問題は身近に感じます。私も花を育てています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 65,
+      "word": "sentiment",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-17.svg#card-1",
+      "previous": [
+        "The survey reflects customer sentiment about our service.",
+        "その調査は当社のサービスについての顧客の意見を反映しています。"
+      ],
+      "example": "She shares her sentiments about the movie over coffee.",
+      "translation": "彼女はコーヒーを飲みながら映画の感想を話しています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 66,
+      "word": "inquire whether ...",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-17.svg#card-2",
+      "previous": [
+        "She inquired whether delivery was included.",
+        "彼女は配達が含まれるかどうか尋ねました。"
+      ],
+      "example": "He inquired whether any hotel rooms were available.",
+      "translation": "彼はホテルに空室があるかどうか尋ねました。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 67,
+      "word": "review",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-17.svg#card-3",
+      "previous": [
+        "The contract is under review by our lawyers.",
+        "その契約書は当社の弁護士による精査中です。"
+      ],
+      "example": "The contract is under review.",
+      "translation": "その契約書は精査中です。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 68,
+      "word": "extensive",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-17.svg#card-4",
+      "previous": [
+        "The new policy requires extensive changes.",
+        "新しい方針には広範囲にわたる変更が必要です。"
+      ],
+      "example": "She is conducting an extensive study of climate change.",
+      "translation": "彼女は気候変動について広範囲にわたる研究をしています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 69,
+      "word": "solicit",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-18.svg#card-1",
+      "previous": [
+        "We are soliciting feedback from recent customers.",
+        "私たちは最近の顧客に感想を求めています。"
+      ],
+      "example": "He solicits support for the community food drive.",
+      "translation": "彼は地域の食品寄付活動への支援を求めています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 70,
+      "word": "make a point of doing",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-18.svg#card-2",
+      "previous": [
+        "I make a point of checking every invoice.",
+        "私は必ずすべての請求書を確認するようにしています。"
+      ],
+      "example": "She makes a point of running every morning.",
+      "translation": "彼女は必ず毎朝走るようにしています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 71,
+      "word": "banking",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-18.svg#card-3",
+      "previous": [
+        "She has ten years of experience in banking.",
+        "彼女には銀行業での10年の経験があります。"
+      ],
+      "example": "She works in banking and helps customers with deposits.",
+      "translation": "彼女は銀行業に従事し、客の預金手続きを手伝っています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 72,
+      "word": "organize",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-18.svg#card-4",
+      "previous": [
+        "We organized a workshop for new employees.",
+        "私たちは新入社員向けの講習会を催しました。"
+      ],
+      "example": "They are organizing a charity run for the community.",
+      "translation": "彼らは地域のためのチャリティーランを企画しています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 73,
+      "word": "so far",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-19.svg#card-1",
+      "previous": [
+        "So far, we have received twenty applications.",
+        "今までのところ、20件の応募を受け付けています。"
+      ],
+      "example": "So far, she has completed three project tasks.",
+      "translation": "今までのところ、彼女は計画の作業を三つ終えています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 74,
+      "word": "take a moment to do",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-19.svg#card-2",
+      "previous": [
+        "Please take a moment to review these details.",
+        "時間を取ってこの詳細をご確認ください。"
+      ],
+      "example": "He takes a moment to rest with a hot drink.",
+      "translation": "彼は温かい飲み物を手に、少し時間を取って休みます。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 75,
+      "word": "lengthen",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-19.svg#card-3",
+      "previous": [
+        "We may lengthen the application period.",
+        "申込期間を延長するかもしれません。"
+      ],
+      "example": "They lengthened the project period by one week.",
+      "translation": "彼らは計画の実施期間を1週間延長しました。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 76,
+      "word": "year-round",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-19.svg#card-4",
+      "previous": [
+        "The museum welcomes visitors year-round.",
+        "その博物館は一年中、来館者を迎えています。"
+      ],
+      "example": "The garden center welcomes customers year-round.",
+      "translation": "その園芸店は一年中、客を迎えています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 77,
+      "word": "webinar",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-20.svg#card-1",
+      "previous": [
+        "Register online for our free webinar.",
+        "無料オンラインセミナーにオンラインで登録してください。"
+      ],
+      "example": "She is attending a webinar about marketing strategies.",
+      "translation": "彼女はマーケティング戦略のオンラインセミナーに参加しています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 78,
+      "word": "stay up to date on ～",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-20.svg#card-2",
+      "previous": [
+        "Stay up to date on our latest products.",
+        "当社の最新製品の情報を把握しておいてください。"
+      ],
+      "example": "He reads articles to stay up to date on technology.",
+      "translation": "彼は技術の最新情報を把握するために記事を読みます。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 79,
+      "word": "do business with ～",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-20.svg#card-3",
+      "previous": [
+        "We do business with several local distributors.",
+        "当社は複数の地元の卸売業者と取引しています。"
+      ],
+      "example": "We do business with this supplier.",
+      "translation": "当社はこの仕入先と取引しています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 80,
+      "word": "distributor",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-20.svg#card-4",
+      "previous": [
+        "The distributor supplies goods to local stores.",
+        "その卸売業者は地元の店に商品を供給しています。"
+      ],
+      "example": "The distributor supplies goods to local stores.",
+      "translation": "その卸売業者は地元の店に商品を供給しています。",
+      "changed": false
+    },
+    {
+      "source": "official",
+      "index": 81,
+      "word": "as little as ～",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-21.svg#card-1",
+      "previous": [
+        "Delivery costs as little as two dollars.",
+        "配達料金はわずか2ドルからです。"
+      ],
+      "example": "A slice of cake costs as little as two dollars.",
+      "translation": "ケーキ一切れは、わずか2ドルです。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 82,
+      "word": "name-brand",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-21.svg#card-2",
+      "previous": [
+        "We offer name-brand products at discount prices.",
+        "当店は有名ブランドの商品を割引価格で提供しています。"
+      ],
+      "example": "He is examining a pair of name-brand shoes.",
+      "translation": "彼は有名ブランドの靴を一足、手に取って見ています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 83,
+      "word": "last",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-21.svg#card-3",
+      "previous": [
+        "These supplies should last until Friday.",
+        "この備品は金曜日まで足りるはずです。"
+      ],
+      "example": "This pot of stew should last until Friday.",
+      "translation": "この鍋いっぱいのシチューは金曜日まで足りるはずです。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 84,
+      "word": "dry goods",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-21.svg#card-4",
+      "previous": [
+        "The shop sells fabrics and other dry goods.",
+        "その店では織物などの日用雑貨を販売しています。"
+      ],
+      "example": "The shop sells towels, bedding, and other dry goods.",
+      "translation": "その店はタオルや寝具などの日用雑貨を販売しています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 85,
+      "word": "deluxe",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-22.svg#card-1",
+      "previous": [
+        "We booked a deluxe room for our trip.",
+        "旅行のため豪華な客室を予約しました。"
+      ],
+      "example": "She is relaxing in a deluxe hotel suite.",
+      "translation": "彼女は豪華なホテルのスイートルームでくつろいでいます。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 86,
+      "word": "as long as ...",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-22.svg#card-2",
+      "previous": [
+        "You may return it as long as it works.",
+        "動作するものでありさえすれば返品できます。"
+      ],
+      "example": "We can keep running as long as you feel okay.",
+      "translation": "あなたの体調がよい限り、私たちは走り続けられます。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 87,
+      "word": "power outage",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-22.svg#card-3",
+      "previous": [
+        "The power outage affected the entire neighborhood.",
+        "その停電は近隣全体に影響しました。"
+      ],
+      "example": "The family uses candles during a power outage.",
+      "translation": "その家族は停電中にろうそくを使っています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 88,
+      "word": "gesture",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-22.svg#card-4",
+      "previous": [
+        "The refund was a gesture of goodwill.",
+        "その返金は善意の意思表示でした。"
+      ],
+      "example": "Her raised hand is a gesture requesting permission to speak.",
+      "translation": "彼女が手を挙げているのは、発言の許可を求める意思表示です。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 89,
+      "word": "power source",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-23.svg#card-1",
+      "previous": [
+        "Solar panels provide a clean power source.",
+        "太陽光パネルはクリーンなエネルギー源となります。"
+      ],
+      "example": "Solar panels provide a clean power source.",
+      "translation": "太陽光パネルはクリーンなエネルギー源となります。",
+      "changed": false
+    },
+    {
+      "source": "official",
+      "index": 90,
+      "word": "power usage",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-23.svg#card-2",
+      "previous": [
+        "This device monitors your home's power usage.",
+        "この装置はご自宅の電力使用量を監視します。"
+      ],
+      "example": "This device monitors your home's power usage.",
+      "translation": "この装置はご自宅の電力使用量を監視します。",
+      "changed": false
+    },
+    {
+      "source": "official",
+      "index": 91,
+      "word": "residential customer",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-23.svg#card-3",
+      "previous": [
+        "Residential customers can apply for a lower rate.",
+        "住宅顧客はより低い料金を申請できます。"
+      ],
+      "example": "The adviser explains electricity plans to a residential customer.",
+      "translation": "担当者は一般家庭の顧客に電気料金のプランを説明しています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 92,
+      "word": "functionality",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-23.svg#card-4",
+      "previous": [
+        "The update improves the software's functionality.",
+        "更新によってソフトウェアの機能性が向上します。"
+      ],
+      "example": "The software's functionality includes video calls and file sharing.",
+      "translation": "そのソフトウェアの機能にはビデオ通話とファイル共有が含まれます。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 93,
+      "word": "billing statement",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-24.svg#card-1",
+      "previous": [
+        "Please check the charges on your billing statement.",
+        "請求明細書の請求額を確認してください。"
+      ],
+      "example": "Please check the charges on your billing statement.",
+      "translation": "請求明細書の請求額を確認してください。",
+      "changed": false
+    },
+    {
+      "source": "official",
+      "index": 94,
+      "word": "place A in B",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-24.svg#card-2",
+      "previous": [
+        "The agency placed her in a marketing position.",
+        "紹介会社は彼女をマーケティングの職に就かせました。"
+      ],
+      "example": "The agency placed her in a new office job.",
+      "translation": "紹介会社は彼女を新しい事務の職に就かせました。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 95,
+      "word": "landscape",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-24.svg#card-3",
+      "previous": [
+        "They landscaped the area around the office.",
+        "彼らはオフィス周辺を造園して景観を整備しました。"
+      ],
+      "example": "Workers are landscaping the grounds around the office.",
+      "translation": "作業員たちはオフィス周辺の敷地を造園しています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 96,
+      "word": "in the past",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-24.svg#card-4",
+      "previous": [
+        "We have worked with this supplier in the past.",
+        "私たちはこれまでにこの仕入先と仕事をしたことがあります。"
+      ],
+      "example": "She studied abroad in the past.",
+      "translation": "彼女は過去に留学しました。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 97,
+      "word": "show A around B",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-25.svg#card-1",
+      "previous": [
+        "I will show you around our new office.",
+        "新しいオフィスをご案内します。"
+      ],
+      "example": "She is showing a visitor around the office.",
+      "translation": "彼女は訪問者にオフィスを案内しています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 98,
+      "word": "coach",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-25.svg#card-2",
+      "previous": [
+        "She coaches new employees on customer service.",
+        "彼女は新入社員に接客を指導しています。"
+      ],
+      "example": "He coaches the player on positioning and team tactics.",
+      "translation": "彼は選手に位置取りやチームの戦術を指導しています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 99,
+      "word": "track record",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-25.svg#card-3",
+      "previous": [
+        "The firm has an excellent track record.",
+        "その会社には優れた実績があります。"
+      ],
+      "example": "The firm's track record includes over fifty successful projects.",
+      "translation": "その会社には50件を超える計画を成功させた実績があります。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 100,
+      "word": "be looking to do",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-25.svg#card-4",
+      "previous": [
+        "We are looking to hire two designers.",
+        "私たちはデザイナーを2人採用するつもりです。"
+      ],
+      "example": "She is looking to visit Italy on her next trip.",
+      "translation": "彼女は次の旅行でイタリアを訪れるつもりです。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 101,
+      "word": "plus",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-26.svg#card-1",
+      "previous": [
+        "Experience with spreadsheets is a major plus.",
+        "表計算ソフトの経験は大きな利点です。"
+      ],
+      "example": "Free breakfast is a major plus of early booking.",
+      "translation": "無料の朝食は早期予約の大きな利点です。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 102,
+      "word": "good fit for ～",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-26.svg#card-2",
+      "previous": [
+        "She is a good fit for this position.",
+        "彼女はこの職にぴったり合う人です。"
+      ],
+      "example": "He is a good fit for the marketing team.",
+      "translation": "彼はマーケティングチームにぴったり合う人です。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 103,
+      "word": "placement",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-26.svg#card-3",
+      "previous": [
+        "The college offers job placement services.",
+        "その大学は職業紹介サービスを提供しています。"
+      ],
+      "example": "The agency provides job placement services.",
+      "translation": "その紹介会社は職業紹介サービスを提供しています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 104,
+      "word": "cover letter",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-26.svg#card-4",
+      "previous": [
+        "Please attach a cover letter to your application.",
+        "応募書類にカバーレターを添付してください。"
+      ],
+      "example": "He is writing a cover letter for his application.",
+      "translation": "彼は応募書類に添えるカバーレターを書いています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 105,
+      "word": "mentor",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-27.svg#card-1",
+      "previous": [
+        "Experienced staff mentor our new recruits.",
+        "経験豊富な社員が新入社員に助言します。"
+      ],
+      "example": "He mentors his younger colleague at work.",
+      "translation": "彼は職場で若い同僚に助言しています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 106,
+      "word": "guide",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-27.svg#card-2",
+      "previous": [
+        "Our trainers guide employees through the registration process.",
+        "研修担当者が従業員に登録手続きを指導します。"
+      ],
+      "example": "The chef guides her student through chopping vegetables.",
+      "translation": "シェフは生徒に野菜の切り方を指導しています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 107,
+      "word": "guidance",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-27.svg#card-3",
+      "previous": [
+        "The team completed the project under her guidance.",
+        "チームは彼女の指導の下で計画を完成させました。"
+      ],
+      "example": "The player receives guidance from her coach.",
+      "translation": "その選手はコーチから指導を受けています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 108,
+      "word": "land",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-27.svg#card-4",
+      "previous": [
+        "He landed a job at a leading firm.",
+        "彼は大手企業の仕事を獲得しました。"
+      ],
+      "example": "He is delighted to have landed a new job.",
+      "translation": "彼は新しい仕事を獲得して喜んでいます。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 109,
+      "word": "dream job",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-28.svg#card-1",
+      "previous": [
+        "She finally found her dream job.",
+        "彼女はついに理想の仕事を見つけました。"
+      ],
+      "example": "She has her dream job as a travel writer.",
+      "translation": "彼女は旅行作家という理想の仕事に就いています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 110,
+      "word": "availability",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-28.svg#card-2",
+      "previous": [
+        "Please let us know your availability next week.",
+        "来週のご都合のよい日時をお知らせください。"
+      ],
+      "example": "He confirms his availability for a meeting at three.",
+      "translation": "彼は3時の会議に都合がつくことを確認しています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 111,
+      "word": "pricing",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-28.svg#card-3",
+      "previous": [
+        "Our new pricing takes effect next month.",
+        "新しい価格設定は来月から適用されます。"
+      ],
+      "example": "She is reviewing the pricing for new clothing items.",
+      "translation": "彼女は新しい衣料品の価格設定を検討しています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 112,
+      "word": "article",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-28.svg#card-4",
+      "previous": [
+        "Each article is inspected before shipment.",
+        "品物はそれぞれ出荷前に検査されます。"
+      ],
+      "example": "He is inspecting an article from his shopping bag.",
+      "translation": "彼は買い物袋から取り出した品物を確かめています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 113,
+      "word": "behind",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-29.svg#card-1",
+      "previous": [
+        "We want to understand the reason behind this decision.",
+        "私たちはこの決定の裏にある理由を理解したいと思っています。"
+      ],
+      "example": "The boy is hiding behind the sofa.",
+      "translation": "男の子はソファの後ろに隠れています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 114,
+      "word": "across",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-29.svg#card-2",
+      "previous": [
+        "We deliver to customers across the country.",
+        "当社は全国至る所のお客様に配達しています。"
+      ],
+      "example": "Cherry blossom petals are scattered across the street.",
+      "translation": "桜の花びらが通りの至る所に散っています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 115,
+      "word": "-minded",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-29.svg#card-3",
+      "previous": [
+        "We are looking for service-minded employees.",
+        "私たちはサービスに関心を持った従業員を求めています。"
+      ],
+      "example": "This science-minded student loves reading about astronomy.",
+      "translation": "この科学に関心を持つ学生は、天文学の本を読むのが好きです。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 116,
+      "word": "compete against ～",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-29.svg#card-4",
+      "previous": [
+        "Our team will compete against established industry leaders.",
+        "当社のチームは定評ある業界の大手企業と競います。"
+      ],
+      "example": "She competes against another runner in the race.",
+      "translation": "彼女はそのレースで別の走者と競っています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 117,
+      "word": "established",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-30.svg#card-1",
+      "previous": [
+        "We chose an established supplier with excellent references.",
+        "私たちは評判のよい、定評ある仕入先を選びました。"
+      ],
+      "example": "This established classic is popular with bookstore customers.",
+      "translation": "この定評のある名作は書店の客に人気です。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 118,
+      "word": "rely on ～",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-30.svg#card-2",
+      "previous": [
+        "Many stores rely on timely deliveries.",
+        "多くの店は適時の配達に依存しています。"
+      ],
+      "example": "He relies on cloud storage to back up his files.",
+      "translation": "彼はファイルのバックアップをクラウドストレージに頼っています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 119,
+      "word": "batch",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-30.svg#card-3",
+      "previous": [
+        "We baked a fresh batch of cookies.",
+        "私たちはクッキーを新たに一回分焼きました。"
+      ],
+      "example": "She baked a fresh batch of cookies.",
+      "translation": "彼女はクッキーを新たに一回分焼きました。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 120,
+      "word": "full-scale",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-30.svg#card-4",
+      "previous": [
+        "Full-scale production will begin next month.",
+        "本格的な生産は来月始まります。"
+      ],
+      "example": "Full-scale construction is underway at the building site.",
+      "translation": "その建設現場では本格的な工事が進められています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 121,
+      "word": "offering",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-31.svg#card-1",
+      "previous": [
+        "The cafe's latest offering is a seasonal sandwich.",
+        "そのカフェの最新の売り物は季節限定のサンドイッチです。"
+      ],
+      "example": "The shop's newest offering is a set of floral mugs.",
+      "translation": "その店の最新の売り物は花柄のマグカップのセットです。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 122,
+      "word": "in-house",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-31.svg#card-2",
+      "previous": [
+        "Our in-house designers created the new logo.",
+        "社内のデザイナーが新しいロゴを作成しました。"
+      ],
+      "example": "Our in-house team is discussing the project together.",
+      "translation": "当社の社内チームが一緒にその計画を話し合っています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 123,
+      "word": "meet by video",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-31.svg#card-3",
+      "previous": [
+        "We can meet by video tomorrow morning.",
+        "私たちは明日の朝、ビデオ会議ができます。"
+      ],
+      "example": "The team meets by video to discuss the project.",
+      "translation": "チームはその計画を話し合うためにビデオ会議をします。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 124,
+      "word": "halt",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-31.svg#card-4",
+      "previous": [
+        "The storm halted construction for two days.",
+        "嵐は工事を2日間停止させました。"
+      ],
+      "example": "She presses the emergency button to halt the machine.",
+      "translation": "彼女は機械を停止させるために非常ボタンを押します。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 125,
+      "word": "send A back to B",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-32.svg#card-1",
+      "previous": [
+        "Please send the damaged chair back to us.",
+        "破損した椅子を当社に送り返してください。"
+      ],
+      "example": "She sends the package back to the online store.",
+      "translation": "彼女は荷物をオンラインショップに送り返します。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 126,
+      "word": "distribution center",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-32.svg#card-2",
+      "previous": [
+        "The packages arrived at the distribution center yesterday.",
+        "荷物は昨日、流通センターに到着しました。"
+      ],
+      "example": "Workers sort packages at the distribution center.",
+      "translation": "作業員たちは流通センターで荷物を仕分けています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 127,
+      "word": "store personnel",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-32.svg#card-3",
+      "previous": [
+        "Store personnel will assist you with returns.",
+        "店員が返品のお手伝いをします。"
+      ],
+      "example": "Store personnel help a customer choose a sweater.",
+      "translation": "店員が客のセーター選びを手伝っています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 128,
+      "word": "carry weight",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-32.svg#card-4",
+      "previous": [
+        "Her recommendations carry weight with the board.",
+        "彼女の提言は取締役会で重要性を持ちます。"
+      ],
+      "example": "Reliability carries weight in our purchasing decision.",
+      "translation": "信頼性は私たちの購入の判断で重要性を持ちます。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 129,
+      "word": "blouse",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-33.svg#card-1",
+      "previous": [
+        "This silk blouse comes in three colors.",
+        "この絹のブラウスには3色があります。"
+      ],
+      "example": "She is looking at a white blouse.",
+      "translation": "彼女は白いブラウスを見ています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 130,
+      "word": "beyond",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-33.svg#card-2",
+      "previous": [
+        "The final cost went beyond our original estimate.",
+        "最終費用は当初の見積もりを超えました。"
+      ],
+      "example": "He hiked beyond the ridge to reach the summit.",
+      "translation": "彼は尾根を越えて歩き、山頂にたどり着きました。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 131,
+      "word": "qualify to do",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-33.svg#card-3",
+      "previous": [
+        "Members qualify to receive a special discount.",
+        "会員は特別割引を受ける資格を得ます。"
+      ],
+      "example": "His certificate shows he qualifies to do the job.",
+      "translation": "彼の証明書は、その仕事をする資格があることを示しています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 132,
+      "word": "interest rate",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-33.svg#card-4",
+      "previous": [
+        "The bank lowered its interest rate last month.",
+        "その銀行は先月、金利を引き下げました。"
+      ],
+      "example": "They check the interest rate for a home loan.",
+      "translation": "彼らは住宅ローンの金利を確認しています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 133,
+      "word": "enroll in ～",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-34.svg#card-1",
+      "previous": [
+        "You can enroll in the program online.",
+        "そのプログラムにはオンラインで入会できます。"
+      ],
+      "example": "She is enrolling in a fitness club.",
+      "translation": "彼女はフィットネスクラブに入会しています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 134,
+      "word": "credit card statement",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-34.svg#card-2",
+      "previous": [
+        "Review your credit card statement for unusual charges.",
+        "不審な請求がないかクレジットカード明細書を確認してください。"
+      ],
+      "example": "Review your credit card statement for unusual charges.",
+      "translation": "不審な請求がないかクレジットカード明細書を確認してください。",
+      "changed": false
+    },
+    {
+      "source": "official",
+      "index": 135,
+      "word": "terms",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-34.svg#card-3",
+      "previous": [
+        "Please read the terms before signing.",
+        "署名する前に条件を読んでください。"
+      ],
+      "example": "Please read the terms before signing.",
+      "translation": "署名する前に条件を読んでください。",
+      "changed": false
+    },
+    {
+      "source": "official",
+      "index": 136,
+      "word": "annual percentage rate",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-34.svg#card-4",
+      "previous": [
+        "The card has a low annual percentage rate.",
+        "そのカードの年率は低く設定されています。"
+      ],
+      "example": "The loan has an annual percentage rate of 6.9%.",
+      "translation": "そのローンの年率は6.9％です。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 137,
+      "word": "transaction",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-35.svg#card-1",
+      "previous": [
+        "Each transaction appears on your monthly statement.",
+        "各取引は毎月の明細書に記載されます。"
+      ],
+      "example": "They completed a business transaction and shook hands.",
+      "translation": "彼らは商取引を成立させ、握手を交わしました。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 138,
+      "word": "checking account",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-35.svg#card-2",
+      "previous": [
+        "She opened a checking account at our bank.",
+        "彼女は当行で当座預金口座を開設しました。"
+      ],
+      "example": "He is opening a checking account at the bank.",
+      "translation": "彼は銀行で当座預金口座を開設しています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 139,
+      "word": "rolling chair",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-35.svg#card-3",
+      "previous": [
+        "Please replace the broken rolling chair.",
+        "壊れたキャスター付きの椅子を交換してください。"
+      ],
+      "example": "He uses a rolling chair to reach the shelf.",
+      "translation": "彼は棚に手を伸ばすためにキャスター付きの椅子を使っています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 140,
+      "word": "ream",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-35.svg#card-4",
+      "previous": [
+        "We ordered ten reams of printer paper.",
+        "私たちはプリンター用紙を10連注文しました。"
+      ],
+      "example": "One ream of copy paper contains five hundred sheets.",
+      "translation": "コピー用紙1連には500枚が入っています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 141,
+      "word": "charge A to B",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-36.svg#card-1",
+      "previous": [
+        "Please charge the order to my credit card.",
+        "注文代金を私のクレジットカードで支払うようにしてください。"
+      ],
+      "example": "Please charge this coffee to my credit card.",
+      "translation": "このコーヒー代は私のクレジットカードで支払うようにしてください。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 142,
+      "word": "account activity",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-36.svg#card-2",
+      "previous": [
+        "You can check your account activity online.",
+        "口座の入出金はオンラインで確認できます。"
+      ],
+      "example": "You can check your account activity online.",
+      "translation": "口座の入出金はオンラインで確認できます。",
+      "changed": false
+    },
+    {
+      "source": "official",
+      "index": 143,
+      "word": "shack",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-36.svg#card-3",
+      "previous": [
+        "The equipment is stored in a small shack.",
+        "機器は小さな小屋に保管されています。"
+      ],
+      "example": "He relaxes outside the small wooden shack.",
+      "translation": "彼は小さな木造の小屋の外でくつろいでいます。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 144,
+      "word": "corral",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-36.svg#card-4",
+      "previous": [
+        "The horses waited inside the corral.",
+        "馬たちは家畜の囲いの中で待っていました。"
+      ],
+      "example": "The farmer keeps his cattle inside the corral.",
+      "translation": "農場主は牛を家畜の囲いの中に入れています。",
+      "changed": true
+    },
+    {
+      "source": "official",
+      "index": 145,
+      "word": "redeem",
+      "image": "https://kmhrt16436-beep.github.io/vocab-app/study/english/toeic9-part7/images/sheet-37.svg#card-1",
+      "previous": [
+        "You can redeem these points for a gift.",
+        "このポイントを贈り物と引き換えられます。"
+      ],
+      "example": "She redeems a coupon for a free drink.",
+      "translation": "彼女はクーポンを無料の飲み物と引き換えます。",
+      "changed": true
+    }
+  ]
+}

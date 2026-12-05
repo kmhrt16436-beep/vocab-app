@@ -18,3 +18,7 @@ python tests/test_heat_air_images.py
 ## 熱・空気の分類タグ
 
 `python tools/apply_heat_air_tags.py` で、カタログとアプリ内の分類表を再生成します。熱142枚、空気156枚、テスト用218枚（従来の過去問重点版と同じ、過去問直結＋基礎）。先行5枚も対象です。分類表をアプリに埋め込むため、CSVからの追加時や保存済みカードの読み込み時に通信なしでタグが付きます。本文と七列CSVは変更しません。適用済みの印をカードに保持し、利用者が外したタグは再追加しません。`python tests/test_heat_air_tags.py` で分類件数と履歴保持・同期を検証します。
+
+## 英語の例文と配布イラストの対応
+
+`study/english/scene-examples.json` が、画像を目視した英語271枚の確認記録です。旧例文・和訳を保持し、183組の差し替えを管理します。`python tools/build_english_scene_examples.py` で2種類のCSV・公式問題集9のJSON・画像一覧・アプリ内の更新表を再生成します。画像そのものは書き換えません。`tools/english_scene_runtime.js` は英語フォルダと配布画像・元の文章が一致する場合だけ④⑤を更新します。`python tests/test_english_scene_examples.py` で独自編集・他教科・履歴の保持、旧CSVの重複防止、Azure/Supabaseの一度だけの更新を検証します。
