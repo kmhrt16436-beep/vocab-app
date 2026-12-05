@@ -35,6 +35,7 @@ function combineToeic9Pack(input,pack,targetFolder){
  return {state:validate(next),added,updated,kept};
 }
 async function installRequestedToeic9Pack(){
+ if(new URLSearchParams(location.search).get('pack')==='part7-score-book')return installRequestedScorePack();
  if(new URLSearchParams(location.search).get('organize')==='shinsoku-listening')return organizeShinsokuListening();
  if(new URLSearchParams(location.search).get('pack')!=='toeic9-part7'||requestedPackBusy)return;
  tab('data');
@@ -66,7 +67,7 @@ function classifyShinsokuListening(input){
  const next=JSON.parse(JSON.stringify(input)),vocabulary=new Set(next.folders.filter(f=>!f.deleted&&f.kind==='vocabulary').map(f=>f.id));let total=0,added=0;
  for(const c of next.cards){
   const official=c.tags.includes(TOEIC9_PACK_TAG)||c.tagPresets.includes(TOEIC9_PACK_ID)||[c.id,...c.mergedIds].some(id=>/^toeic9-part7-\d{3}$/.test(id))||/^https:\/\/kmhrt16436-beep\.github\.io\/vocab-app\/study\/english\/toeic9-part7\/images\//.test(c.fields[6]);
-  if(!vocabulary.has(c.folderId)||!belongsToFolder(c,DEFAULT_FOLDER)||official)continue;
+  if(!vocabulary.has(c.folderId)||!belongsToFolder(c,DEFAULT_FOLDER)||official||c.tags.includes('Part7を全部読んでスコアを稼ぐ本')||c.tagPresets.includes('part7-score-book-v1')||[c.id,...c.mergedIds].some(id=>/^part7-score-book-\d{3}$/.test(id)))continue;
   total++;if(!c.tags.includes('神速リスニング')){c.tags=validateTags([...c.tags,'神速リスニング']);added++}
  }
  return {state:next,total,added};

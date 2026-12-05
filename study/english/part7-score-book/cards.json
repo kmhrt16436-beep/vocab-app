@@ -1,0 +1,767 @@
+{
+  "version": 1,
+  "id": "part7-score-book-v1",
+  "title": "Part7を全部読んでスコアを稼ぐ本",
+  "tag": "Part7を全部読んでスコアを稼ぐ本",
+  "sourceEntries": 48,
+  "count": 47,
+  "note": "重複するHealth Department規則の表現を1枚に統合。綴りと明らかな誤訳を修正し、独自の短い例文・和訳・場面の画像を用意。第7章は見出しとして扱う。",
+  "cards": [
+    {
+      "id": "part7-score-book-001",
+      "fields": [
+        "O will be served following the ceremony.",
+        "Oは式典の後に提供される。",
+        "",
+        "関連）動）serve：提供する／前）following：～の後に",
+        "Refreshments will be served following the ceremony.",
+        "式典の後に軽食や飲み物が提供されます。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-01.svg#card-1"
+      ],
+      "sheet": 1,
+      "view": 1,
+      "scene": "At a community awards ceremony just finished, certificates and a small stage in the background; a uniformed server offers a tray of juice and small cakes to guests leaving their chairs. Caption: Refreshments after the ceremony.",
+      "chapter": null
+    },
+    {
+      "id": "part7-score-book-002",
+      "fields": [
+        "take over A's position",
+        "Aの職を引き継ぐ",
+        "",
+        "類）succeed someone：人の後任になる／take over：引き継ぐ",
+        "She will take over her manager's position next month.",
+        "彼女は来月、上司の職を引き継ぎます。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-01.svg#card-2"
+      ],
+      "sheet": 1,
+      "view": 2,
+      "scene": "A departing manager hands an office key, badge and work folder to his female successor at the manager's desk; a respectful handshake, office nameplate reads Manager. Caption: Take over the manager's position.",
+      "chapter": null
+    },
+    {
+      "id": "part7-score-book-003",
+      "fields": [
+        "O has been extremely well-received",
+        "Oは非常に好評である。",
+        "",
+        "関連）形）well-received：好評の／副）extremely：非常に",
+        "Our new service has been extremely well-received.",
+        "当社の新サービスは非常に好評です。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-01.svg#card-3"
+      ],
+      "sheet": 1,
+      "view": 3,
+      "scene": "A delighted employee watches actual customer feedback for a new delivery service on a tablet, large five-star reviews; happy customers wave thanks at the service counter. Caption: Our new service is popular.",
+      "chapter": null
+    },
+    {
+      "id": "part7-score-book-004",
+      "fields": [
+        "existing user",
+        "既存のユーザー",
+        "",
+        "関連）形）existing：既存の／名）user：利用者／対）new user：新規ユーザー",
+        "This offer is available to every existing user.",
+        "この特典は既存のユーザーなら誰でも利用できます。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-01.svg#card-4"
+      ],
+      "sheet": 1,
+      "view": 4,
+      "scene": "An adult at home opens a logged-in account on a laptop, profile says Member since 2021 and an offer banner says Existing users: special offer; user points to it. Caption: A special offer for existing users.",
+      "chapter": null
+    },
+    {
+      "id": "part7-score-book-005",
+      "fields": [
+        "upon presentation of",
+        "～の提示で／～を提示すると",
+        "",
+        "関連）名）presentation：提示／photo identification：写真付き身分証明書",
+        "Collect your parcel upon presentation of photo identification.",
+        "写真付き身分証明書の提示で荷物をお受け取りください。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-02.svg#card-1"
+      ],
+      "sheet": 2,
+      "view": 1,
+      "scene": "At a parcel pickup counter a customer clearly presents a PHOTO ID card with their own tiny generic portrait; clerk checks it before handing over a boxed parcel. Caption: Show photo ID to collect your parcel.",
+      "chapter": null
+    },
+    {
+      "id": "part7-score-book-006",
+      "fields": [
+        "the delivery notice and photo identification",
+        "不在配達通知と写真付き身分証明書",
+        "",
+        "関連）delivery notice：配達通知／photo identification：写真付き身分証明書",
+        "Bring the delivery notice and photo identification.",
+        "不在配達通知と写真付き身分証明書をお持ちください。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-02.svg#card-2"
+      ],
+      "sheet": 2,
+      "view": 2,
+      "scene": "A customer at the post-office counter holds TWO separate documents, a paper labeled Delivery Notice and a small card labeled Photo ID, while a clerk waits beside the parcel shelves. Caption: Bring both documents.",
+      "chapter": null
+    },
+    {
+      "id": "part7-score-book-007",
+      "fields": [
+        "The facilities manager must ensure",
+        "施設管理責任者は～を確実にしなければならない。",
+        "",
+        "関連）facilities manager：施設管理責任者／動）ensure：確実にする／用法）ensure that＋節",
+        "The facilities manager must ensure that equipment stays clean.",
+        "施設管理責任者は機器が清潔に保たれるようにしなければなりません。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-02.svg#card-3"
+      ],
+      "sheet": 2,
+      "view": 3,
+      "scene": "A facilities manager in a commercial kitchen checks a cleaning checklist while another employee cleans a stainless-steel work surface and equipment; manager actively inspects cleanliness. Caption: Ensure the equipment stays clean.",
+      "chapter": null
+    },
+    {
+      "id": "part7-score-book-008",
+      "fields": [
+        "that Health Department regulations are met",
+        "保健当局の規則が守られること",
+        "",
+        "関連）名）regulation：規則／動）meet：条件・基準などを満たす／Health Department：保健当局・保健所",
+        "Check that Health Department regulations are met.",
+        "保健当局の規則が守られていることを確認してください。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-02.svg#card-4"
+      ],
+      "sheet": 2,
+      "view": 4,
+      "scene": "A restaurant health inspector wearing a Health Department badge checks a PASS box on a hygiene checklist next to a clean handwashing sink and a neatly gloved cook. Caption: Meet health regulations.",
+      "chapter": null,
+      "sourceChapters": [
+        null,
+        7
+      ]
+    },
+    {
+      "id": "part7-score-book-009",
+      "fields": [
+        "for regular customers",
+        "常連客のための／常連客向けの",
+        "",
+        "関連）regular customer：常連客／類）loyal customer：長年利用する顧客",
+        "We offer free coffee for regular customers.",
+        "当店は常連客に無料のコーヒーを提供しています。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-03.svg#card-1"
+      ],
+      "sheet": 3,
+      "view": 1,
+      "scene": "A familiar cafe owner warmly gives a free coffee to a returning customer whose loyalty stamp card is full; owner recognizes the customer and smiles. Caption: Free coffee for regular customers.",
+      "chapter": null
+    },
+    {
+      "id": "part7-score-book-010",
+      "fields": [
+        "Lilly Fox was just the person",
+        "リリー・フォックスがまさに適任者だった。",
+        "",
+        "用法）just the person：まさにその人／関連）形）suitable：適任の",
+        "Lilly Fox was just the person we needed.",
+        "リリー・フォックスは、まさに私たちが必要としていた人でした。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-03.svg#card-2"
+      ],
+      "sheet": 3,
+      "view": 2,
+      "scene": "A hiring manager shakes hands with a capable woman, her resume folder prominently labeled Lilly Fox and Approved; both look pleased at the office interview desk. Caption: Lilly Fox: the right person.",
+      "chapter": null
+    },
+    {
+      "id": "part7-score-book-011",
+      "fields": [
+        "(whom) we were looking for",
+        "私たちが探していた（人）",
+        "",
+        "用法）目的格の関係代名詞whomは省略可能／look for：～を探す",
+        "She's the colleague whom we were looking for.",
+        "彼女は私たちが探していた同僚です。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-03.svg#card-3"
+      ],
+      "sheet": 3,
+      "view": 3,
+      "scene": "Two office coworkers find their sought colleague at reception; one holds a small staff directory portrait matching the arriving woman and welcomes her with recognition. Caption: The colleague we were looking for.",
+      "chapter": null
+    },
+    {
+      "id": "part7-score-book-012",
+      "fields": [
+        "to see more for less!",
+        "より少ない出費で、より多くを見て回るために",
+        "",
+        "用法）for less：より少ない金額で／関連）city pass：観光施設の共通利用券",
+        "Buy a city pass to see more for less.",
+        "少ない出費でより多くを見て回るために、観光パスを買いましょう。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-03.svg#card-4"
+      ],
+      "sheet": 3,
+      "view": 4,
+      "scene": "Two adult travelers use a City Pass at a tourist information counter, with a real city museum, observation tower and park visible through the window; sign City Pass: Save on attractions. Caption: See more for less.",
+      "chapter": null
+    },
+    {
+      "id": "part7-score-book-013",
+      "fields": [
+        "Calls should only be made",
+        "電話は～の場合に限ってかけるべきである。",
+        "",
+        "用法）onlyに続く時間帯・条件などで通話を制限する／関連）office hours：営業時間",
+        "Calls should only be made during office hours.",
+        "電話は営業時間内に限ってかけてください。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-04.svg#card-1"
+      ],
+      "sheet": 4,
+      "view": 1,
+      "scene": "An office worker calls a customer on a desk phone during daylight, large clock shows 10:00 and a clear small sign Office hours 9:00–17:00. Caption: Call only during office hours.",
+      "chapter": null
+    },
+    {
+      "id": "part7-score-book-014",
+      "fields": [
+        "aligning technology-related decisions",
+        "技術関連の決定を調整すること",
+        "",
+        "関連）動）align：方向性を合わせる／align A with B：AをBに合わせる",
+        "We are aligning technology-related decisions with our business goals.",
+        "私たちは技術関連の決定を事業目標に合わせて調整しています。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-04.svg#card-2"
+      ],
+      "sheet": 4,
+      "view": 2,
+      "scene": "A technology lead and business manager at the same desk compare a laptop customer-service app proposal with a business-goals notebook labeled Better service, choosing matching priorities together. No flowchart. Caption: Align technology with business goals.",
+      "chapter": null
+    },
+    {
+      "id": "part7-score-book-015",
+      "fields": [
+        "In order to successfully navigate",
+        "うまく対処するために",
+        "",
+        "用法）in order to do：～するために／動）navigate：難しい状況などをうまく切り抜ける",
+        "In order to successfully navigate changes, ask for guidance.",
+        "変化にうまく対処するために、指導を求めてください。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-04.svg#card-3"
+      ],
+      "sheet": 4,
+      "view": 3,
+      "scene": "A new employee asks an experienced colleague for help understanding a new workplace procedure, the mentor points to an onboarding handbook at a real office desk. Caption: Ask for guidance through changes.",
+      "chapter": null
+    },
+    {
+      "id": "part7-score-book-016",
+      "fields": [
+        "through your first couple months",
+        "最初の2か月ほどにわたって",
+        "",
+        "用法）coupleは通常2を表す／a couple of months：2か月ほど／関連）前）through：～の間ずっと",
+        "A mentor will guide you through your first couple months.",
+        "世話役が最初の2か月ほど、あなたを指導します。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-04.svg#card-4"
+      ],
+      "sheet": 4,
+      "view": 4,
+      "scene": "A mentor helps a new employee at a desk; on the wall two onboarding calendar pages labeled Month 1 and Month 2 show regular check-ins. Caption: Support through your first two months.",
+      "chapter": null
+    },
+    {
+      "id": "part7-score-book-017",
+      "fields": [
+        "to be matched with an employee buddy",
+        "世話役の従業員と組ませてもらうために",
+        "",
+        "用法）be matched with：～と組み合わされる／employee buddy：新入社員を支える同僚",
+        "I'm pleased to be matched with an employee buddy.",
+        "世話役の従業員と組ませてもらえてうれしいです。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-05.svg#card-1"
+      ],
+      "sheet": 5,
+      "view": 1,
+      "scene": "An HR coordinator introduces a new employee to a friendly peer mentor; the two shake hands beneath a Buddy Program notice in the office. Caption: Meet your employee buddy.",
+      "chapter": null
+    },
+    {
+      "id": "part7-score-book-018",
+      "fields": [
+        "at your earliest convenience",
+        "ご都合がつき次第",
+        "",
+        "用法）相手の都合に配慮しつつ早めの対応を依頼する丁寧な表現／類）when convenient：都合のよいときに",
+        "Please return the form at your earliest convenience.",
+        "ご都合がつき次第、用紙をご返送ください。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-05.svg#card-2"
+      ],
+      "sheet": 5,
+      "view": 2,
+      "scene": "A relaxed office employee uses a free moment between meetings to email a completed form, an open slot on their appointment calendar and a simple Form attachment on screen. Caption: Return the form when convenient.",
+      "chapter": null
+    },
+    {
+      "id": "part7-score-book-019",
+      "fields": [
+        "action required",
+        "対応が必要／要対応",
+        "",
+        "用法）メール件名や通知の見出しで使う／関連）動）require：要求する",
+        "Action required: please confirm your email address.",
+        "要対応：メールアドレスを確認してください。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-05.svg#card-3"
+      ],
+      "sheet": 5,
+      "view": 3,
+      "scene": "An adult sees an email notice prominently headed Action Required with a clear Confirm email button and clicks it on a laptop. No actual email address shown. Caption: Please confirm your email.",
+      "chapter": null
+    },
+    {
+      "id": "part7-score-book-020",
+      "fields": [
+        "a confectionery company",
+        "菓子メーカー／製菓会社",
+        "",
+        "関連）名）confectionery：菓子類／比較）pharmaceutical company：製薬会社",
+        "She works for a confectionery company that makes chocolates.",
+        "彼女はチョコレートを作る菓子メーカーで働いています。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-05.svg#card-4"
+      ],
+      "sheet": 5,
+      "view": 4,
+      "scene": "A woman in food-factory uniform inspects recognizable chocolates and wrapped candy on a conveyor at a chocolate company; chocolate molds and bars are obvious, no medicine or pills. Caption: A company that makes chocolates.",
+      "chapter": null
+    },
+    {
+      "id": "part7-score-book-021",
+      "fields": [
+        "Terms of the deal",
+        "契約条件／取引条件",
+        "",
+        "関連）名）terms：条件／名）deal：取引・契約",
+        "Both companies agreed to the terms of the deal.",
+        "両社は契約条件に合意しました。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-06.svg#card-1"
+      ],
+      "sheet": 6,
+      "view": 1,
+      "scene": "Representatives of two companies shake hands over a contract on a meeting table, its clearly separated section labeled Terms and conditions. Caption: Agree to the terms of the deal.",
+      "chapter": null
+    },
+    {
+      "id": "part7-score-book-022",
+      "fields": [
+        "will be disclosed at a joint press conference",
+        "共同記者会見で明らかにされる。",
+        "",
+        "関連）動）disclose：公表する／joint press conference：共同記者会見",
+        "Terms will be disclosed at a joint press conference.",
+        "契約条件は共同記者会見で明らかにされます。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-06.svg#card-2"
+      ],
+      "sheet": 6,
+      "view": 2,
+      "scene": "Two spokespersons from generic Company A and Company B stand at a joint press conference, reporters and cameras face them, screen Deal Terms, sign Joint Announcement. Caption: A joint press conference.",
+      "chapter": null
+    },
+    {
+      "id": "part7-score-book-023",
+      "fields": [
+        "Once again",
+        "重ねて（お礼やお願いを述べるとき）",
+        "",
+        "関連）once again：もう一度／用法）お礼や依頼を改めて強調するときにも使う",
+        "Once again, thank you for your generous support.",
+        "重ねて、皆様の寛大なご支援に感謝いたします。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-06.svg#card-3"
+      ],
+      "sheet": 6,
+      "view": 3,
+      "scene": "A community event organizer repeats warm thanks to donors while giving a short thank-you speech, a donation box and event volunteers nearby. Caption: Once again, thank you.",
+      "chapter": null
+    },
+    {
+      "id": "part7-score-book-024",
+      "fields": [
+        "by handing over your Cool ToGo",
+        "あなたのCool ToGoを手渡すことで",
+        "",
+        "関連）hand over：手渡す／用法）by doing：～することによって／Cool ToGoは製品名として扱う",
+        "Receive a replacement by handing over your Cool ToGo.",
+        "お持ちのCool ToGoを手渡すことで交換品を受け取れます。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-06.svg#card-4"
+      ],
+      "sheet": 6,
+      "view": 4,
+      "scene": "A customer hands a small product package labeled Cool ToGo to a service-counter clerk who offers a replacement package; leave the product type unspecified, do not invent a drink or medicine. Caption: Hand over your Cool ToGo.",
+      "chapter": null
+    },
+    {
+      "id": "part7-score-book-025",
+      "fields": [
+        "can be used on most hard hats",
+        "ほとんどの安全ヘルメットで使える。",
+        "",
+        "関連）hard hat：作業用の安全ヘルメット／用法）can be used：使用できる",
+        "This light can be used on most hard hats.",
+        "このライトはほとんどの安全ヘルメットで使えます。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-07.svg#card-1"
+      ],
+      "sheet": 7,
+      "view": 1,
+      "scene": "A worker shows a compact clip-on safety light attached securely to a hard hat, with two different helmet shapes on the workbench to demonstrate compatibility. Caption: Fits most hard hats.",
+      "chapter": null
+    },
+    {
+      "id": "part7-score-book-026",
+      "fields": [
+        "under low light conditions",
+        "照明が暗い状況下で／明かりが不足する環境で",
+        "",
+        "関連）low light：弱い照明／名）condition：状況・条件",
+        "The helmet light works well under low light conditions.",
+        "そのヘルメット用ライトは暗い状況でもよく機能します。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-07.svg#card-2"
+      ],
+      "sheet": 7,
+      "view": 2,
+      "scene": "A safety-helmeted worker in a dim industrial maintenance area uses a bright headlamp beam to clearly see a valve and tools; visible real action, darkness around the work area. Caption: Working under low light conditions.",
+      "chapter": null
+    },
+    {
+      "id": "part7-score-book-027",
+      "fields": [
+        "lay it down carefully on the surface of your hard hat",
+        "それを安全ヘルメットの表面に慎重に置く",
+        "",
+        "関連）動）lay：～を置く／lay down：～を置く／名）surface：表面",
+        "Lay the pad down carefully on your hard hat.",
+        "パッドを安全ヘルメットに慎重に置いてください。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-07.svg#card-3"
+      ],
+      "sheet": 7,
+      "view": 3,
+      "scene": "Close but contextual view of a worker carefully lowering a thin flexible pad onto the top surface of a hard hat resting on a workbench; both hands and the contact point clearly visible. Caption: Lay the pad down carefully.",
+      "chapter": null
+    },
+    {
+      "id": "part7-score-book-028",
+      "fields": [
+        "apply gentle pressure",
+        "軽く押し付ける／やさしく圧力をかける",
+        "",
+        "関連）動）apply：加える／形）gentle：軽い・穏やかな／名）pressure：圧力",
+        "Apply gentle pressure to secure the pad.",
+        "パッドを固定するために軽く押し付けてください。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-07.svg#card-4"
+      ],
+      "sheet": 7,
+      "view": 4,
+      "scene": "A worker's fingers gently press and smooth a fitted pad onto a hard hat on a bench, hands relaxed rather than forceful; show a real pressing contact point. Caption: Apply gentle pressure.",
+      "chapter": null
+    },
+    {
+      "id": "part7-score-book-029",
+      "fields": [
+        "To whom it may concern",
+        "ご担当者様",
+        "",
+        "用法）担当者の氏名が分からないときの手紙の書き出し／関連）Dear Sir or Madam：ご担当者様",
+        "To whom it may concern: please find my application.",
+        "ご担当者様、応募書類をお送りします。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-08.svg#card-1"
+      ],
+      "sheet": 8,
+      "view": 1,
+      "scene": "An applicant types a formal application letter on a laptop, a large readable first line To whom it may concern, followed by a short application paragraph; resume papers beside it. Caption: A formal letter greeting.",
+      "chapter": 7
+    },
+    {
+      "id": "part7-score-book-030",
+      "fields": [
+        "the order confirmation form",
+        "注文確認フォーム／注文確認書",
+        "",
+        "関連）名）confirmation：確認／名）order：注文",
+        "Please complete the order confirmation form.",
+        "注文確認フォームに記入してください。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-08.svg#card-2"
+      ],
+      "sheet": 8,
+      "view": 2,
+      "scene": "An office worker carefully fills a paper headed Order Confirmation Form with order number and quantity fields, a product catalog and pen on the desk. Caption: Complete the order confirmation form.",
+      "chapter": 7
+    },
+    {
+      "id": "part7-score-book-031",
+      "fields": [
+        "as you can see",
+        "ご覧のとおり／お分かりのように",
+        "",
+        "用法）目に見える資料や分かりやすい事実を示す導入表現",
+        "As you can see, sales increased this month.",
+        "ご覧のとおり、今月は売上が増えました。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-08.svg#card-3"
+      ],
+      "sheet": 8,
+      "view": 3,
+      "scene": "A presenter points at a simple rising monthly sales chart on a meeting-room screen while colleagues follow the chart. Caption: As you can see, sales increased.",
+      "chapter": 7
+    },
+    {
+      "id": "part7-score-book-032",
+      "fields": [
+        "they are in the process",
+        "彼らは～している最中である。",
+        "",
+        "用法）be in the process of doing：～している最中である／関連）名）process：過程・工程",
+        "They are in the process of updating the website.",
+        "彼らはウェブサイトを更新している最中です。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-08.svg#card-4"
+      ],
+      "sheet": 8,
+      "view": 4,
+      "scene": "Two coworkers actively update a company website at a workstation, one edits a webpage on a large screen while the other reviews the new layout, not a static completed page. Caption: Updating the website.",
+      "chapter": 7
+    },
+    {
+      "id": "part7-score-book-033",
+      "fields": [
+        "you may politely turn down",
+        "失礼にならずに断ることができる。",
+        "",
+        "関連）turn down：断る／副）politely：丁寧に",
+        "You may politely turn down the invitation.",
+        "その招待は丁寧に断っても構いません。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-09.svg#card-1"
+      ],
+      "sheet": 9,
+      "view": 1,
+      "scene": "An employee politely declines an event invitation by typing a courteous email reply, invitation card beside the laptop; small reply reads Thank you, but I cannot attend. Caption: Politely turn down an invitation.",
+      "chapter": 7
+    },
+    {
+      "id": "part7-score-book-034",
+      "fields": [
+        "successful and creative initiatives",
+        "成功を収めた創造的な取り組み",
+        "",
+        "関連）形）creative：創造的な／名）initiative：取り組み",
+        "The team celebrates its successful and creative initiatives.",
+        "チームは成功を収めた創造的な取り組みを祝っています。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-09.svg#card-2"
+      ],
+      "sheet": 9,
+      "view": 2,
+      "scene": "Office colleagues celebrate a practical successful reuse project, a prototype reusable package and improved recycling station on the table with a Project Success notice; real people and objects, no flowchart. Caption: Successful and creative initiatives.",
+      "chapter": 7
+    },
+    {
+      "id": "part7-score-book-035",
+      "fields": [
+        "the finest products",
+        "最高品質の製品",
+        "",
+        "関連）形）fine：上質の／finestはfineの最上級／名）product：製品",
+        "We select only the finest products for our store.",
+        "当店では最高品質の製品だけを選んでいます。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-09.svg#card-3"
+      ],
+      "sheet": 9,
+      "view": 3,
+      "scene": "A small-shop owner carefully inspects the glaze and craftsmanship of a beautiful ceramic mug before selecting it for display; other fine ceramics on wooden shelves. Caption: Select the finest products.",
+      "chapter": 7
+    },
+    {
+      "id": "part7-score-book-036",
+      "fields": [
+        "That being said",
+        "そうは言うものの／とはいえ",
+        "",
+        "類）however：しかしながら／用法）前の内容を認めたうえで、異なる観点を付け加える",
+        "The plan is costly. That being said, it works.",
+        "その計画には費用がかかります。とはいえ、効果はあります。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-09.svg#card-4"
+      ],
+      "sheet": 9,
+      "view": 4,
+      "scene": "Two managers discuss a working prototype at a real desk; one points to Cost: $3,000 with a concerned face while the other demonstrates the prototype working successfully, small Result: Works well note. Caption: Costly, but effective.",
+      "chapter": 7
+    },
+    {
+      "id": "part7-score-book-037",
+      "fields": [
+        "followed by a ten-digit number",
+        "その後に10桁の番号が続く",
+        "",
+        "関連）ten-digit：10桁の／be followed by：～が後に続く",
+        "The letter A is followed by a ten-digit number.",
+        "文字Aの後に10桁の番号が続いています。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-10.svg#card-1"
+      ],
+      "sheet": 10,
+      "view": 1,
+      "scene": "A shipping clerk examines a large label showing EXACTLY A1234567890, with the A visibly first and all ten digits 1234567890 after it; large clear text on a parcel, never omit or add digits. Caption: A followed by ten digits.",
+      "chapter": 7
+    },
+    {
+      "id": "part7-score-book-038",
+      "fields": [
+        "make sure to confirm",
+        "忘れずに確認する／必ず確認する",
+        "",
+        "関連）make sure to do：必ず～する／動）confirm：確認する",
+        "Make sure to confirm the delivery date.",
+        "必ず配達日を確認してください。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-10.svg#card-2"
+      ],
+      "sheet": 10,
+      "view": 2,
+      "scene": "An office employee checks a delivery date on a calendar while confirming it on the phone, finger on the date and a Confirmed checkbox on the delivery form. Caption: Confirm the delivery date.",
+      "chapter": 7
+    },
+    {
+      "id": "part7-score-book-039",
+      "fields": [
+        "Last-minute arrangements can be made",
+        "直前の手配も可能である。",
+        "",
+        "関連）last-minute：直前の／名）arrangement：手配",
+        "Last-minute arrangements can be made by calling our office.",
+        "当社の事務所に電話すれば直前の手配も可能です。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-10.svg#card-3"
+      ],
+      "sheet": 10,
+      "view": 3,
+      "scene": "An event-planning office worker takes an urgent phone booking, desk calendar clearly Today and staff preparing chairs and flowers in the background, calm and helpful rather than panicked. Caption: Last-minute arrangements are possible.",
+      "chapter": 7
+    },
+    {
+      "id": "part7-score-book-040",
+      "fields": [
+        "the qualified individual will ensure",
+        "適任者は～を確実にする。",
+        "",
+        "関連）形）qualified：要件を満たした・適任の／名）individual：人／動）ensure：確実にする",
+        "The qualified individual will ensure compliance with health regulations.",
+        "適任者は衛生規則が確実に守られるようにします。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-10.svg#card-4"
+      ],
+      "sheet": 10,
+      "view": 4,
+      "scene": "A qualified facilities supervisor with a training certificate and supervisor badge checks a Health Rules checklist in a spotless commercial kitchen, observing correct glove and handwashing practices. Caption: Ensure compliance with health rules.",
+      "chapter": 7
+    },
+    {
+      "id": "part7-score-book-041",
+      "fields": [
+        "industrial cleaning practices",
+        "産業現場の清掃の実務・方法",
+        "",
+        "関連）形）industrial：産業の／名）practice：実務・慣行",
+        "Staff learn industrial cleaning practices during safety training.",
+        "従業員は安全研修で産業現場の清掃方法を学びます。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-11.svg#card-1"
+      ],
+      "sheet": 11,
+      "view": 1,
+      "scene": "An industrial trainer demonstrates proper use of a floor-scrubbing machine and a wet-floor warning sign to two staff in a real factory, protective equipment and visible machinery establish the industrial setting. Caption: Learn industrial cleaning practices.",
+      "chapter": 7
+    },
+    {
+      "id": "part7-score-book-042",
+      "fields": [
+        "professional cleaning devices",
+        "業務用の清掃機器",
+        "",
+        "関連）形）professional：業務用の・専門的な／名）device：機器",
+        "The team uses professional cleaning devices on factory floors.",
+        "チームは工場の床で業務用の清掃機器を使っています。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-11.svg#card-2"
+      ],
+      "sheet": 11,
+      "view": 2,
+      "scene": "A cleaning team uses a large powered floor scrubber and a commercial wet vacuum on an actual factory floor; close enough to show the equipment controls and hands operating it. Caption: Professional cleaning devices.",
+      "chapter": 7
+    },
+    {
+      "id": "part7-score-book-043",
+      "fields": [
+        "along with interpersonal skills",
+        "対人スキルとともに",
+        "",
+        "関連）interpersonal skills：対人関係の能力／along with：～に加えて・～とともに",
+        "Technical knowledge, along with interpersonal skills, is essential.",
+        "専門知識は、対人スキルとともに不可欠です。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-11.svg#card-3"
+      ],
+      "sheet": 11,
+      "view": 3,
+      "scene": "A job applicant discusses a technical portfolio with an interviewer and also listens attentively to a colleague, a small skills notebook has Technical knowledge and Teamwork; realistic friendly workplace interaction. Caption: Knowledge and interpersonal skills.",
+      "chapter": 7
+    },
+    {
+      "id": "part7-score-book-044",
+      "fields": [
+        "applicants must be free of health issues",
+        "応募者は健康上の問題がない状態でなければならない。",
+        "",
+        "関連）free of：～がない／health issue：健康上の問題／用法）文脈により業務に影響する健康問題などを指す",
+        "Applicants must be free of health issues affecting safety.",
+        "応募者には安全に影響する健康上の問題があってはなりません。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-11.svg#card-4"
+      ],
+      "sheet": 11,
+      "view": 4,
+      "scene": "At an occupational health appointment, a doctor discusses a Fit for work safety-clearance form with a job applicant in work clothes, a hard hat rests on the chair; no diagnoses or private medical details. Caption: Health and workplace safety.",
+      "chapter": 7
+    },
+    {
+      "id": "part7-score-book-045",
+      "fields": [
+        "for extended periods of time",
+        "長時間にわたって",
+        "",
+        "関連）形）extended：長期の／a period of time：ある期間",
+        "Operators may stand for extended periods of time.",
+        "作業員は長時間立っている場合があります。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-12.svg#card-1"
+      ],
+      "sheet": 12,
+      "view": 1,
+      "scene": "A factory operator stands at a production workbench after a long shift, gently stretches one leg while remaining at the station, a shift sheet says Standing: 3 hours. Caption: Standing for long periods.",
+      "chapter": 7
+    },
+    {
+      "id": "part7-score-book-046",
+      "fields": [
+        "for those with frequent shopper membership cards",
+        "お得意様会員カードを持つ人向けの",
+        "",
+        "関連）frequent shopper：よく買い物をする人／membership card：会員証／those with：～を持つ人々",
+        "Discounts apply for those with frequent shopper membership cards.",
+        "お得意様会員カードをお持ちの方には割引が適用されます。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-12.svg#card-2"
+      ],
+      "sheet": 12,
+      "view": 2,
+      "scene": "A grocery shopper presents a Frequent Shopper membership card to a cashier who applies a clearly marked Member Discount on the receipt; real shopping bags and counter. Caption: A discount for cardholders.",
+      "chapter": 7
+    },
+    {
+      "id": "part7-score-book-047",
+      "fields": [
+        "on behalf of the fundraising team",
+        "資金集めチームを代表して",
+        "",
+        "関連）on behalf of：～を代表して／名）fundraising：資金集め",
+        "On behalf of the fundraising team, thank you.",
+        "資金集めチームを代表して、お礼申し上げます。",
+        "https://kmhrt16436-beep.github.io/vocab-app/study/english/part7-score-book/images/sheet-12.svg#card-3"
+      ],
+      "sheet": 12,
+      "view": 3,
+      "scene": "At a community fundraising event one spokesperson thanks a donor on behalf of a small group of volunteers behind her, a donation box and Fundraising Team banner make the group clear. Caption: Thank you from our fundraising team.",
+      "chapter": 7
+    }
+  ]
+}
