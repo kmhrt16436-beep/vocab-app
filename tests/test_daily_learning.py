@@ -9,7 +9,7 @@ with sync_playwright() as pw:
  context.route(BASE+'**',lambda r:r.fulfill(content_type='text/html',body=(ROOT/'index.html').read_text()))
  p=context.new_page();p.on('pageerror',lambda e:errors.append(str(e)));p.goto(BASE)
  assert p.locator('#todayLearned').inner_text()=='今日の学習：0語'
- assert p.locator('nav button').count()==3 and not p.get_by_role('button',name='コラム',exact=True).count()
+ assert p.locator('nav button').count()==4 and not p.get_by_role('button',name='コラム',exact=True).count()
  p.evaluate("""()=>{state=initial();state.cards=[];state.session.queue=[];state.settings.order='memory';for(let i=0;i<12;i++){const c=card(['word '+i,'意味','','','','','']);c.id='word-'+i;c.tags=['A','B'];state.cards.push(c);enqueue(c.id)}state.folders.push({id:'heat',name:'熱',kind:'general',deleted:false});const c=card(['熱伝導','答え','','','','',''],'heat');c.id='heat';state.cards.push(c);enqueue(c.id);persist();render()}""")
  # Wrong answers and their retry count as one word; answer reveal alone doesn't count.
  p.locator('.front').click();assert p.locator('#todayLearned').inner_text()=='今日の学習：0語'

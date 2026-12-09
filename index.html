@@ -114,14 +114,16 @@ select{font:inherit;max-width:100%;width:100%;min-height:48px;padding:10px;borde
 /* English-only reading pages; keep the study card's viewport unchanged. */
 /* Expand pictures inside the app so installed apps can always return to the card. */
 #imageViewer{inset:0;margin:0;width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;border:0;padding:max(12px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));background:#10231ef5;color:#fff;overflow:hidden}#imageViewer[open]{display:flex;flex-direction:column;gap:12px}#imageViewer::backdrop{background:#10231e}.image-viewer-bar{flex:none;display:flex;align-items:center;justify-content:space-between;gap:12px}.image-viewer-bar h2{min-width:0;margin:0;font-size:16px;line-height:1.4;overflow-wrap:anywhere;max-height:2.8em;overflow:hidden}.image-viewer-bar button{flex:none;min-height:48px;padding:10px 16px;background:#fffefa;color:var(--ink)}#imageViewerFrame{flex:1;min-height:0;min-width:0;display:flex;align-items:center;justify-content:center}#imageViewerPicture{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;flex:none}#imageViewerHint,#imageViewerError{flex:none;text-align:center;margin:0;font-size:12px;line-height:1.5}#imageViewerError{color:#ffd8c9}
+#history{max-width:900px;margin:0 auto}#historyMonth{min-height:44px;padding:8px 12px;max-width:100%;font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:9px}.history-summary{margin:18px 0;font-weight:600}.history-row{display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:center;padding:16px;background:var(--paper);border:1px solid var(--line);border-radius:12px;margin-bottom:8px}.history-row .badge{grid-column:1/-1}.history-note{font-size:13px;margin:18px 0}
 </style>
 </head>
 <body data-view="study">
 
-<div class="app-shell"><aside class="sidebar" aria-label="単語帳メニュー"><header><div class="brand">毎日、少しずつ。</div><h1>Flash Cards</h1><div class="folder-switch"><select id="folderSelect" aria-label="学習するフォルダ"></select><button id="manageFolders" aria-label="フォルダを管理">管理</button></div><div class="tag-switch"><select id="tagSelect" aria-label="学習するタグ"><option value="">すべてのタグ</option></select><button id="manageTags" aria-label="タグを管理">タグ</button></div><div class="stats"><strong id="todayLearned" title="今日○・×を付けた異なるカードの数です。同じカードの再出題では増えません。タグやフォルダを切り替えても全体の数を表示します。"></strong><strong id="todayCount"></strong><span id="allCount"></span></div><progress id="progress" max="1" value="0" aria-label="今日の学習の進捗"></progress><div class="sync-strip"><span id="syncSummary" role="status">この端末に保存中 · ログインすると自動同期</span><button id="openSync">同期設定</button></div></header><nav aria-label="メインメニュー"><button data-tab="study" aria-pressed="true">学習する</button><button data-tab="cards" aria-pressed="false">カード管理</button><button data-tab="data" aria-pressed="false">データ</button></nav><div class="side-shortcuts"><button id="sidebarAdd">＋ 単語を登録</button><button id="sidebarCsv">CSVを一括追加</button></div><div class="sidebar-options"><details id="reviewSettings"><summary>復習の設定</summary><div class="scheduler-panel"><label for="schedulerMode">復習の方式</label><select id="schedulerMode"><option value="adaptive">忘却曲線：記憶度に応じて間隔を調整（おすすめ）</option><option value="fixed">従来の固定間隔：忘れやすい順に出題</option></select><label for="studyOrder" style="margin-top:12px">出題順</label><select id="studyOrder"><option value="random">ランダムに出題（おすすめ）</option><option value="memory">忘れやすい順に出題</option></select><button id="shuffleStudy" type="button" style="margin-top:10px;width:100%">出題順を混ぜる</button><p id="schedulerSummary"></p></div></details><details id="reviewHelp"><summary>復習のしくみ</summary><p>忘却曲線モードでは、前回の復習からの日数と○・×の履歴から記憶度を推定します。正解を重ねた単語は間隔を伸ばし、間違えた単語は翌日に戻します。最短1日・最長60日です。</p><p>推定記憶度が約90%になる日を目安に次回を決め、今日の対象カードは、新規・復習を混ぜてランダムに出題します。「復習の設定」で忘れやすい順にも切り替えられます。新規カードもその日のキューに入ります。記憶度は目安で、実測の正答率ではありません。</p><p>×のカードは通常出題の最後に1枚につきもう一度だけ出題します。同日の再出題で○になっても、忘却曲線モードでは間隔を延ばさず翌日も復習します。残り枚数・全枚数には再出題分も含まれます。</p><p>固定間隔モードは0日 → 1日 → 3日 → 7日 → 14日 → 30日 → 60日です。○で1段階進み、×で0日段階に戻して翌日復習します。切り替えても現在の復習予定は維持し、次の判定から方式を適用します。</p><p>既存カードの次回復習日は引き継ぎます。以前の履歴がない場合は従来の間隔を初期値に使い、これからの判定で更新します。パソコンとスマホの両方でこのページを再読み込みしてご利用ください。</p></details></div></aside><main id="workspace" class="workspace">
+<div class="app-shell"><aside class="sidebar" aria-label="単語帳メニュー"><header><div class="brand">毎日、少しずつ。</div><h1>Flash Cards</h1><div class="folder-switch"><select id="folderSelect" aria-label="学習するフォルダ"></select><button id="manageFolders" aria-label="フォルダを管理">管理</button></div><div class="tag-switch"><select id="tagSelect" aria-label="学習するタグ"><option value="">すべてのタグ</option></select><button id="manageTags" aria-label="タグを管理">タグ</button></div><div class="stats"><strong id="todayLearned" title="今日○・×を付けた異なるカードの数です。同じカードの再出題では増えません。タグやフォルダを切り替えても全体の数を表示します。"></strong><strong id="todayCount"></strong><span id="allCount"></span></div><progress id="progress" max="1" value="0" aria-label="今日の学習の進捗"></progress><div class="sync-strip"><span id="syncSummary" role="status">この端末に保存中 · ログインすると自動同期</span><button id="openSync">同期設定</button></div></header><nav aria-label="メインメニュー"><button data-tab="study" aria-pressed="true">学習する</button><button data-tab="history" aria-pressed="false">学習履歴</button><button data-tab="cards" aria-pressed="false">カード管理</button><button data-tab="data" aria-pressed="false">データ</button></nav><div class="side-shortcuts"><button id="sidebarAdd">＋ 単語を登録</button><button id="sidebarCsv">CSVを一括追加</button></div><div class="sidebar-options"><details id="reviewSettings"><summary>復習の設定</summary><div class="scheduler-panel"><label for="schedulerMode">復習の方式</label><select id="schedulerMode"><option value="adaptive">忘却曲線：記憶度に応じて間隔を調整（おすすめ）</option><option value="fixed">従来の固定間隔：忘れやすい順に出題</option></select><label for="studyOrder" style="margin-top:12px">出題順</label><select id="studyOrder"><option value="random">ランダムに出題（おすすめ）</option><option value="memory">忘れやすい順に出題</option></select><button id="shuffleStudy" type="button" style="margin-top:10px;width:100%">出題順を混ぜる</button><p id="schedulerSummary"></p></div></details><details id="reviewHelp"><summary>復習のしくみ</summary><p>忘却曲線モードでは、前回の復習からの日数と○・×の履歴から記憶度を推定します。正解を重ねた単語は間隔を伸ばし、間違えた単語は翌日に戻します。最短1日・最長60日です。</p><p>推定記憶度が約90%になる日を目安に次回を決め、今日の対象カードは、新規・復習を混ぜてランダムに出題します。「復習の設定」で忘れやすい順にも切り替えられます。新規カードもその日のキューに入ります。記憶度は目安で、実測の正答率ではありません。</p><p>×のカードは通常出題の最後に1枚につきもう一度だけ出題します。同日の再出題で○になっても、忘却曲線モードでは間隔を延ばさず翌日も復習します。残り枚数・全枚数には再出題分も含まれます。</p><p>固定間隔モードは0日 → 1日 → 3日 → 7日 → 14日 → 30日 → 60日です。○で1段階進み、×で0日段階に戻して翌日復習します。切り替えても現在の復習予定は維持し、次の判定から方式を適用します。</p><p>既存カードの次回復習日は引き継ぎます。以前の履歴がない場合は従来の間隔を初期値に使い、これからの判定で更新します。パソコンとスマホの両方でこのページを再読み込みしてご利用ください。</p></details></div></aside><main id="workspace" class="workspace">
 <div id="storageNotice" class="notice" role="alert" hidden></div>
 
 <section id="study"><div class="toolbar"><span class="eyebrow">TODAY'S PRACTICE</span><span id="sessionType" class="badge"></span></div><div id="studyContent"></div></section>
+<section id="history" hidden aria-label="日ごとの学習履歴"><div class="toolbar"><h2>学習履歴</h2></div><label for="historyMonth">表示する月</label><select id="historyMonth"></select><p id="historySummary" class="history-summary" role="status"></p><div id="historyDays"></div><p class="muted history-note">同じ単語は1日1語。別の日に復習すると、その日も1語です。英語は「語」、ほかの教科は「枚」で表示します。</p><p class="muted history-note">機能追加前の履歴は、最終学習日や残っている進捗から復元できた分です。「復元分を含む」の日は実際より少ない場合があります。表示のない日の件数は分かりません。</p></section>
 <section id="cards" hidden><div class="toolbar"><h2>カード管理</h2><button id="addCard" class="primary">＋ 追加</button></div><div id="editor" class="panel" hidden><h3 id="editorTitle">カードを追加</h3><form id="cardForm"><label for="cardFolder">保存先フォルダ</label><select id="cardFolder"></select><label for="cardTags">タグ（複数可）</label><input id="cardTags" list="tagSuggestions" placeholder="例：過去問, 重点復習"><p class="muted">カンマ・読点で区切ります。同じカードの復習履歴は、どのタグで開いても共通です。</p><div id="sharedFoldersNote" class="muted"></div><div id="formFields"></div><div class="actions"><button type="button" id="cancelEdit">キャンセル</button><button type="submit" id="saveCardButton" class="primary">保存する</button></div></form></div><label for="search">単語・意味で検索</label><input id="search" type="search" placeholder="例：submit ／ 提出"><details id="bulkTags" class="panel"><summary>表示中のカードにタグを付ける</summary><p>このフォルダ・タグ・検索条件で表示しているカードが対象です。コピーは作りません。</p><label for="bulkTagInput">追加するタグ</label><input id="bulkTagInput" list="tagSuggestions" placeholder="例：過去問, 苦手"><button id="applyBulkTags">表示中のカードに追加</button><p id="bulkTagStatus" role="status"></p></details><div id="cardList"></div></section>
 <section id="data" hidden><div id="scorePackPanel" class="panel" hidden><h2>Part7を全部読んでスコアを稼ぐ本 · 47枚</h2><p>英語内に同名タグで追加します。重複する表現は1枚にまとめ、既存カードの内容・画像・復習履歴を引き継ぎます。</p><p id="scorePackStatus" role="status"></p><button id="scorePackStudy" class="primary" hidden>このタグを学習する</button><button id="scorePackBackup">追加前のデータをJSONで保存</button></div><div id="shinsokuPanel" class="panel" hidden><h2>神速リスニングのタグ付け</h2><p>英語フォルダの「公式問題集9」以外のカードをまとめます。</p><p id="shinsokuStatus" role="status"></p><button id="shinsokuStudy" class="primary" hidden>「神速リスニング」を学習する</button></div><div id="toeic9PackPanel" class="panel" hidden><h2>公式問題集9 · 画像付き145語</h2><p>今回の記録した意味を①として優先し、「公式問題集9」タグで追加します。既存の英語カードのタグは変更しません。対応する同じ語があれば履歴を引き継ぎます。</p><p id="toeic9PackStatus" role="status"></p><button id="toeic9PackStudy" class="primary" hidden>「公式問題集9」を学習する</button><button id="toeic9PackBackup">追加前のデータをJSONで保存</button></div><div id="mobileSettingsHost"></div><div class="panel" id="installPanel"><h2>アプリとして使う</h2><p id="pwaStatus" role="status"></p><p id="pwaInstallGuide" class="muted">ホーム画面のアイコンから、アドレスバーのない専用画面で起動できます。インストールは無料です。</p><button id="installApp" class="primary" hidden>アプリをインストール</button><p id="pwaOfflineStatus" class="muted">一度オンラインで開いて準備が完了すれば、保存済みのカードはオフラインでも学習できます。直接追加した画像は端末内から表示できます。配布済み英語イラストは表示して保存された直近32枚まで利用できます。その他のURL画像・同期・メールログインには通信が必要です。</p><p id="pwaUpdateNotice" hidden>新しいバージョンがあります。学習の区切りで更新できます。</p><button id="updateApp" hidden>更新して再読み込み</button></div><div class="panel" id="folderPanel"><h2>学習フォルダ</h2><p class="muted">教科ごとにカードを分けられます。今あるカードは「英語」に引き継いでいます。</p><form id="folderForm"><label for="folderName">新しいフォルダ名</label><input id="folderName" maxlength="60" required placeholder="例：世界史・生物・資格試験"><label for="folderKind">カードの種類</label><select id="folderKind"><option value="general">その他の学習（問題・答え）</option><option value="vocabulary">英単語（英語・日本語訳）</option></select><button type="submit" class="primary" style="margin-top:12px">フォルダを作る</button></form><div id="folderList"></div><p class="muted">フォルダを削除した場合、中のカードは最初のフォルダへ移動します。カードと復習履歴は残ります。</p></div><datalist id="tagSuggestions"></datalist><div class="panel" id="tagPanel"><h2>タグとカードの共有</h2><p>熱・空気の総復習セットは自動分類します。「熱分野」142枚、「空気分野」156枚、「テスト用」218枚（過去問直結＋解法の基礎）。テスト用は分野タグと重複します。問題・答え・復習履歴はそのままです。</p><p>1枚に複数のタグを付けられます。たとえば「熱」「過去問」「重点復習」のどこから開いても、答えた結果と次回復習日は共通です。通常の出題は1枚につき1回、×だけは最後にもう一度です。</p><p>既存の同じ内容のカードは自動で1枚にまとめます。元のフォルダ名をタグに残し、元のどのフォルダからも学習できます。履歴は直近の復習を優先して引き継ぎます。答え・補足が違うカードは分けて残します。</p><div id="tagList"></div><button id="downloadTagBackup">タグ対応前のデータをJSONで保存</button><p id="tagBackupStatus" class="muted" role="status"></p><p class="muted">カードの編集、CSV取り込み、またはカード管理の「表示中のカードにタグを付ける」から追加できます。タグを外してもカードと復習履歴は残ります。</p></div><div class="panel" id="cloudPanel">
 <h2>メールでログイン・端末間同期</h2>
@@ -398,7 +400,7 @@ function initial(){return {version:4,folders:[defaultFolder()],settings:{schedul
 ['available','形）利用できる、入手できる','形）手が空いている、都合がつく','類）obtainable：入手可能な\n派）availability：利用可能性\n対）unavailable：利用できない','The meeting room is available at two.','その会議室は2時に利用できます。','🚪 予定表の2時の欄が空いている会議室。'],
 ['issue','名）問題、課題','名）発行物、号\n動）発行する、支給する','類）problem：問題\n派）issuance：発行\n関連）resolve an issue：問題を解決する','We need to resolve this issue today.','私たちは今日この問題を解決する必要があります。','🧩 チームが会議で問題の解決策を話し合っている。'],
 ['purchase','動）購入する','名）購入、購入品','類）buy：買う\n派）purchaser：購入者\n対）sell：売る','You can purchase tickets online.','オンラインでチケットを購入できます。','🎟️ スマートフォンでチケットを購入している。']
-].map(fields=>{fields[3]=annotateRelatedWords(fields[3]);return card(fields)}),session:{date:today(),queue:[],done:0,doneByFolder:{},reviewCounts:{}}}}
+].map(fields=>{fields[3]=annotateRelatedWords(fields[3]);return card(fields)}),session:{date:today(),queue:[],done:0,doneByFolder:{},reviewCounts:{}},learningHistory:emptyLearningHistory()}}
 function validDate(v){if(typeof v!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(v))return false;const d=new Date(v+'T12:00:00');return !isNaN(d)&&dateKey(d)===v}
 function validateStringSet(value,label){
  if(value===undefined)return [];
@@ -475,6 +477,68 @@ function mergeMembers(left,right,base){
  return [...new Set([...l,...r])].filter(x=>b.has(x)?l.has(x)&&r.has(x):l.has(x)||r.has(x)).sort();
 }
 
+// BEGIN LEARNING_HISTORY
+// Daily sets are grow-only: one card per calendar day, shared across devices and tags.
+function emptyLearningHistory(){return {version:1,startedOn:today(),days:{}}}
+function normalizeLearningHistory(raw,cards=[]){
+ if(raw===undefined)return emptyLearningHistory();
+ if(!raw||raw.version!==1||!validDate(raw.startedOn)||!raw.days||typeof raw.days!=='object'||Array.isArray(raw.days))throw Error('学習履歴の形式が不正です。');
+ const aliases=new Map();for(const c of cards)for(const id of [c.id,...(c.mergedIds||[])])aliases.set(id,c.id);
+ const days={};
+ for(const date of Object.keys(raw.days).sort()){
+  const row=raw.days[date];if(!validDate(date)||!row||typeof row.partial!=='boolean')throw Error('日別の学習履歴が不正です。');
+  const words=validateStringSet(row.words,'英語の学習履歴').map(id=>aliases.get(id)||id),other=validateStringSet(row.other,'カードの学習履歴').map(id=>aliases.get(id)||id),wordIds=new Set(words);
+  days[date]={words:[...wordIds].sort(),other:[...new Set(other)].filter(id=>!wordIds.has(id)).sort(),partial:row.partial};
+ }
+ return {version:1,startedOn:raw.startedOn,days};
+}
+function historyAdd(history,date,c,kind,partial=true){
+ if(!validDate(date))return;
+ const row=history.days[date]||(history.days[date]={words:[],other:[],partial}),key=kind==='vocabulary'?'words':'other';
+ if(!row.words.includes(c.id)&&!row.other.includes(c.id)){row[key].push(c.id);row[key].sort()}
+}
+function collectLearningHistory(input){
+ const history=normalizeLearningHistory(input.learningHistory,input.cards),kinds=new Map(input.folders.map(f=>[f.id,f.kind]));
+ for(const c of input.cards){
+  // Estimated scheduler dates are not evidence that a study session happened.
+  if(c.memory.lastReviewed&&!c.memory.estimated)historyAdd(history,c.memory.lastReviewed,c,kinds.get(c.folderId));
+  if((input.session.reviewCounts?.[c.id]||0)>0)historyAdd(history,input.session.date,c,kinds.get(c.folderId));
+ }
+ return normalizeLearningHistory(history,input.cards);
+}
+function recordLearningHistory(input,c){
+ const history=collectLearningHistory(input),date=today(),kind=input.folders.find(f=>f.id===c.folderId)?.kind;
+ historyAdd(history,date,c,kind,date<=history.startedOn);input.learningHistory=normalizeLearningHistory(history,input.cards);
+}
+function mergeLearningHistories(cards,...sources){
+ const histories=sources.filter(Boolean).map(h=>normalizeLearningHistory(h,cards));
+ if(!histories.length)return emptyLearningHistory();
+ const startedOn=histories.map(h=>h.startedOn).sort()[0],days={};
+ for(const date of [...new Set(histories.flatMap(h=>Object.keys(h.days)))].sort()){
+  const rows=histories.map(h=>h.days[date]).filter(Boolean);
+  days[date]={words:rows.flatMap(r=>r.words),other:rows.flatMap(r=>r.other),partial:rows.every(r=>r.partial)};
+ }
+ return normalizeLearningHistory({version:1,startedOn,days},cards);
+}
+let selectedHistoryMonth='';
+function learningCountText(words,other){return (words||!other?words+'語':'')+(words&&other?'・':'')+(other?other+'枚':'')}
+function renderLearningHistory(){
+ if(activeTab!=='history')return;
+ const history=collectLearningHistory(state),current=today().slice(0,7),months=[...new Set([current,...Object.keys(history.days).map(d=>d.slice(0,7))])].sort().reverse();
+ if(!months.includes(selectedHistoryMonth))selectedHistoryMonth=current;
+ const select=$('historyMonth');select.replaceChildren();for(const month of months){const option=el('option','',month.replace('-','年')+'月');option.value=month;select.append(option)}select.value=selectedHistoryMonth;
+ const rows=Object.entries(history.days).filter(([date])=>date.startsWith(selectedHistoryMonth)).sort(([a],[b])=>b.localeCompare(a)),list=$('historyDays');list.replaceChildren();
+ let words=0,other=0;for(const [date,row] of rows){
+  words+=row.words.length;other+=row.other.length;
+  const article=el('article','history-row'),time=el('time','',date.replace(/-/g,'/'));time.dateTime=date;const count=el('strong','',learningCountText(row.words.length,row.other.length));
+  article.append(time,count);if(row.partial)article.append(el('span','badge','復元分を含む（少なくとも）'));list.append(article);
+ }
+ $('historySummary').textContent=`この月の記録：${learningCountText(words,other)}（延べ）・${rows.length}日`;
+ if(!rows.length)list.append(el('p','muted','この月の学習記録はまだありません。'));
+}
+$('historyMonth').onchange=e=>{selectedHistoryMonth=e.target.value;renderLearningHistory()};
+
+// END LEARNING_HISTORY
 function validate(raw){
  if(!raw||![1,2,3,4].includes(raw.version)||!Array.isArray(raw.cards)||!raw.session||(raw.version>=3&&!Array.isArray(raw.folders)))throw Error('対応するJSON形式ではありません。');
  const folderIds=new Set(),folders=(raw.folders===undefined?[defaultFolder()]:raw.folders);
@@ -493,7 +557,7 @@ function validate(raw){
  if(raw.settings!==undefined&&(!raw.settings||!['adaptive','fixed'].includes(raw.settings.scheduler)||(raw.settings.order!==undefined&&!['random','memory'].includes(raw.settings.order))))throw Error('復習方式が不正です。');
  const reviewCounts=validateCounts(q.reviewCounts,'カード別の進捗');
  const result=coalesceCards({version:4,folders:normalizedFolders,settings:{scheduler:raw.settings?.scheduler||'adaptive',order:raw.settings?.order||'random'},cards,session:{date:q.date,queue,done:q.done,doneByFolder,reviewCounts}});
- for(const c of result.cards)applyStudyTagPreset(c);return result;
+ for(const c of result.cards)applyStudyTagPreset(c);result.learningHistory=collectLearningHistory({...result,learningHistory:raw.learningHistory});return result;
 }
 // R(t)=0.9^(t/S)。Sは推定記憶度が90%になる日数（個人内の目安）。
 const RETENTION_TARGET=0.9,MAX_REVIEW_DAYS=60;
@@ -567,8 +631,8 @@ function renderScheduler(){
 let activeFolder=DEFAULT_FOLDER,activeTag='';try{activeFolder=localStorage.getItem(FOLDER_VIEW_KEY)||DEFAULT_FOLDER;activeTag=localStorage.getItem(TAG_VIEW_KEY)||''}catch(e){}
 let state,storageBlocked=false,revealed=false,editing=null,activeTab='study',toastTimer;
 try{const saved=localStorage.getItem(KEY);state=saved?readStoredState(saved,KEY):initial()}catch(e){state=initial();storageBlocked=true;$('storageNotice').hidden=false;$('storageNotice').textContent='保存データを読み込めませんでした。元データを保護するため自動保存を停止しています。JSONから復元するか、現在の内容をJSONで保存してください。 '+e.message}
-function persist(){if(storageBlocked)return;try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){$('storageNotice').hidden=false;$('storageNotice').textContent='自動保存できません。この画面では学習できますが、閉じる前にJSONをエクスポートしてください。'}}
-function syncDay(){if(state.session.date!==today()){state.session={date:today(),queue:state.cards.filter(c=>c.due<=today()).map(c=>({id:c.id,retry:false})),done:0,doneByFolder:{},reviewCounts:{}};revealed=false;orderStudyQueue();persist();return true}return false}
+function persist(){if(storageBlocked)return;state.learningHistory=collectLearningHistory(state);try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){$('storageNotice').hidden=false;$('storageNotice').textContent='自動保存できません。この画面では学習できますが、閉じる前にJSONをエクスポートしてください。'}}
+function syncDay(){if(state.session.date!==today()){state.learningHistory=collectLearningHistory(state);state.session={date:today(),queue:state.cards.filter(c=>c.due<=today()).map(c=>({id:c.id,retry:false})),done:0,doneByFolder:{},reviewCounts:{}};revealed=false;orderStudyQueue();persist();return true}return false}
 function addDue(){const ids=new Set(state.session.queue.map(q=>q.id));state.cards.filter(c=>c.due<=today()&&!ids.has(c.id)).forEach(c=>enqueue(c.id))}
 function enqueue(id){const q=state.session.queue;const index=q.findIndex(x=>x.retry);q.splice(index<0?q.length:index,0,{id,retry:false});orderStudyQueue(true)}
 function toast(msg){$('toast').textContent=msg;$('toast').hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').hidden=true,3200)}
@@ -599,27 +663,19 @@ $('manageFolders').onclick=()=>{tab('data');$('folderPanel').scrollIntoView({blo
 $('folderForm').onsubmit=e=>{e.preventDefault();const name=$('folderName').value.trim();if(!name||name.length>60)return;const folder={id:uid(),name,kind:$('folderKind').value,deleted:false};state.folders.push(folder);activeFolder=folder.id;persist();$('folderForm').reset();selectFolder(folder.id);toast('フォルダを作成しました。')};
 $('cardFolder').onchange=updateEditorLabels;$('csvFolder').onchange=()=>{updateCsvLabels()};
 // Count each card once across today's tags and shared folders, including legacy progress.
-function todayLearningTotals(){
- const day=today(),counts=state.session.date===day?state.session.reviewCounts:{};
- let words=0,other=0;
- for(const c of state.cards){
-  if(!(counts[c.id]>0||c.memory.lastReviewed===day))continue;
-  if(folderInfo(c.folderId).kind==='vocabulary')words++;else other++;
- }
- return {words,other};
-}
+function todayLearningTotals(){const row=collectLearningHistory(state).days[today()];return {words:row?.words.length||0,other:row?.other.length||0}}
 function stats(){const learned=todayLearningTotals();$('todayLearned').textContent='今日の学習：'+(learned.words||!learned.other?learned.words+'語':'')+(learned.words&&learned.other?'・':'')+(learned.other?learned.other+'枚':'');const ids=new Set(selectedCards().map(c=>c.id)),remaining=state.session.queue.filter(q=>ids.has(q.id)).length,done=activeTag?selectedCards().reduce((n,c)=>n+(state.session.reviewCounts[c.id]||0),0):activeFolder===ALL_FOLDERS?state.session.done:(state.session.doneByFolder?.[activeFolder]||0),total=remaining+done;$('todayCount').textContent=`今日の復習：残り${remaining}枚／全${total}枚`;$('allCount').textContent=`全カード数：${state.cards.length}枚`;$('progress').max=total||1;$('progress').value=total?done:0}
-function render(){syncDay();renderFolders();renderTags();stats();renderScheduler();renderStudy();if(activeTab==='cards')renderList()}
+function render(){syncDay();renderFolders();renderTags();stats();renderScheduler();renderStudy();renderLearningHistory();if(activeTab==='cards')renderList()}
 function renderStudy(){reconcileImageViewer();const root=$('studyContent');root.replaceChildren();const item=studyItem(),studyLabels=labelsFor(state.cards.find(c=>c.id===item?.id)?.folderId||activeFolder);$('sessionType').textContent=item?.retry?'最後のもう一度':item?'意味を思い出してからタップ':'';if(!item){const box=el('div','card empty');box.append(el('div','empty-symbol','🌿'),el('h2','',selectedCards().length?'このフォルダの学習は完了です':'最初のカードを追加しましょう'),el('p','muted',selectedCards().length?'おつかれさまでした。少しずつ、記憶を積み重ねていきましょう。':'「カード管理」または「データ」から追加できます。'));const next=selectedCards().map(c=>c.due).sort()[0];if(next)box.append(el('p','badge',`次の復習日：${next}`));root.append(box);return}const c=state.cards.find(c=>c.id===item.id);if(!revealed){const front=el('button','card front');front.type='button';front.setAttribute('aria-label',c.fields[0]+'：タップして裏面を表示');front.append(el('span','eyebrow',folderInfo(c.folderId).kind==='general'?'QUESTION':'ENGLISH'),el('span','word',c.fields[0]),el('span','hint',item.retry?'最後のもう一度：タップして答えを見る ↗':'タップして答えを見る ↗'));front.onclick=()=>{if(syncDay()){render();return}revealed=true;renderStudy()};root.append(front);return}const hasPicture=isCardImage(c.fields[6].trim()),back=el('div','card back-card'+(hasPicture?' has-picture':'')),heading=el('div','card-heading'),layout=el('div','answer-layout'),textSide=el('div','answer-text');back.dataset.cardId=c.id;heading.append(el('h2','back-word',c.fields[0]));const memory=el('p','memory-info',memoryText(c)+(item.retry?' · 最後のもう一度':''));if(hasPicture)textSide.append(memory);else heading.append(memory);layout.append(textSide);back.append(heading,layout);for(let i=1;i<7;i++){if(hasPicture&&i>=2&&i<=5&&!c.fields[i].trim())continue;const field=el('div',i===6?'field illustration-field':'field');field.append(el('span','field-label',studyLabels[i]));if(i===6&&isCardImage(c.fields[i].trim())){const img=el('img','illustration');img.alt=c.fields[0]+' のイラスト';img.referrerPolicy='no-referrer';showCardImage(img,c.fields[i].trim());img.tabIndex=0;img.setAttribute('role','button');img.setAttribute('aria-haspopup','dialog');img.setAttribute('aria-controls','imageViewer');img.setAttribute('aria-label',c.fields[0]+' の画像を拡大');img.title='タップして画像を拡大';img.style.cursor='zoom-in';img.onclick=()=>openImageViewer(img,c);img.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();img.click()}};img.onerror=()=>{img.replaceWith(el('p','value','画像を表示できません。URLと通信状況を確認してください。'))};field.append(img)}else field.append(el('div',i===1?'value important':'value',c.fields[i]||'—'));if(i===6)layout.append(field);else textSide.append(field)}const actions=el('div','actions grade');const no=el('button','negative','言えなかった／一部だけ（×）');const yes=el('button','primary','全部言えた（○）');no.onclick=()=>grade(false);yes.onclick=()=>grade(true);actions.append(no,yes);root.append(back,actions)}
 function grade(ok){
   if(syncDay()){render();return}if(!revealed||!studyItem())return;
-  const item=studyItem();state.session.queue.splice(state.session.queue.indexOf(item),1);const c=state.cards.find(c=>c.id===item.id),days=updateMemory(c,ok,item.retry);
+  const item=studyItem();state.session.queue.splice(state.session.queue.indexOf(item),1);const c=state.cards.find(c=>c.id===item.id);recordLearningHistory(state,c);const days=updateMemory(c,ok,item.retry);
   state.session.done++;state.session.doneByFolder??={};for(const id of cardFolderIds(c))state.session.doneByFolder[id]=(state.session.doneByFolder[id]||0)+1;state.session.reviewCounts??={};state.session.reviewCounts[c.id]=(state.session.reviewCounts[c.id]||0)+1;if(!ok&&!item.retry)state.session.queue.push({id:c.id,retry:true});
   revealed=false;orderStudyQueue();persist();render();toast(ok?`次回の復習：${days}日後（${c.due}）`:item.retry?'明日もう一度復習しましょう。':'最後にもう一度出題します。次回の復習は明日です。');window.scrollTo({top:0,behavior:'smooth'});
 }
 $('studyOrder').onchange=e=>{state.settings.order=e.target.value;revealed=false;orderStudyQueue();persist();render();toast('出題順を変更しました。')};$('shuffleStudy').onclick=reshuffleStudy;
 $('schedulerMode').onchange=e=>{state.settings.scheduler=e.target.value;revealed=false;orderStudyQueue();persist();render();toast('次の判定から復習方式を適用します。')};
-function tab(name){if(!['study','cards','data'].includes(name))name='study';activeTab=name;document.body.dataset.view=name;$('workspace').scrollTop=0;window.scrollTo({top:0,behavior:'instant'});document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.tab===name)));['study','cards','data'].forEach(id=>$(id).hidden=id!==name);render()}
+function tab(name){if(!['study','history','cards','data'].includes(name))name='study';activeTab=name;document.body.dataset.view=name;$('workspace').scrollTop=0;window.scrollTo({top:0,behavior:'instant'});document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.tab===name)));['study','history','cards','data'].forEach(id=>$(id).hidden=id!==name);render()}
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>tab(b.dataset.tab));
 labels.forEach((label,i)=>{const l=el('label','',label+(i<2?'（必須）':''));l.htmlFor='f'+i;const f=el(i===0?'input':'textarea');f.id='f'+i;f.name='f'+i;f.required=i<2;if(i>0)f.rows=2;if(i===6)f.placeholder='絵文字＋情景の一文、または画像のURL';$('formFields').append(l,f)});
 const relatedPosHelp=el('p','muted','品詞は関係の後に付けます（例：派）名）submission：提出）。名・動・形・副・前・接・代を使えます。熟語・フレーズには品詞を付けません。配布済み英語カードの確認済みの単語には自動で補います。それ以外は品詞も入力してください。');relatedPosHelp.id='relatedPosHelp';$('f3').setAttribute('aria-describedby','relatedPosHelp');$('f3').after(relatedPosHelp);
@@ -763,7 +819,7 @@ let activeStorageKey=KEY, pendingCloudLink=null;
 const CLOUD_SAVE_DELAY=10000,CLOUD_POLL_INTERVAL=60000;
 function scheduleCloudSave(){if(cloudTimer)return;cloudTimer=setTimeout(()=>{cloudTimer=null;syncCloud()},CLOUD_SAVE_DELAY)}
 persist=function(){
-  if(storageBlocked)return;
+  if(storageBlocked)return;state.learningHistory=collectLearningHistory(state);
   try{localStorage.setItem(activeStorageKey,JSON.stringify(state))}catch(e){$('storageNotice').hidden=false;$('storageNotice').textContent='端末へ保存できません。閉じる前にJSONをエクスポートしてください。'}
   if(cloudReady){rememberCloud();if(!cloudBase||syncString(state)!==cloudBase){cloudMessage('未同期の変更を自動保存しています。');scheduleCloudSave()}}
   queueMicrotask(refreshStudyIllustrations);
@@ -840,7 +896,7 @@ async function readCloud(preferCached=false){
   if(!rows.length)return null;
   if(!Number.isSafeInteger(rows[0].revision)||rows[0].revision<1)throw Error('クラウドの版番号が不正です。');
   const epoch=cloudEpoch,owner=cloudLocalKey(cloudAuth.user.id),payload=await importCardImages(rows[0].payload,owner);if(epoch!==cloudEpoch)throw Error('接続状態が変更されました。');
-  return {revision:rows[0].revision,needsUpgrade:rows[0].payload?.version!==4||studyTagPresetPending(rows[0].payload)||relatedWordPosPending(rows[0].payload)||englishSceneExamplesPending(rows[0].payload),payload:readStoredState(JSON.stringify(payload),owner)};
+  return {revision:rows[0].revision,needsUpgrade:rows[0].payload?.version!==4||!rows[0].payload?.learningHistory||studyTagPresetPending(rows[0].payload)||relatedWordPosPending(rows[0].payload)||englishSceneExamplesPending(rows[0].payload),payload:readStoredState(JSON.stringify(payload),owner)};
 }
 async function writeCloud(revision,snapshot){
   const epoch=cloudEpoch,owner=imageOwner(),payload=await exportCardImages(JSON.parse(snapshot),owner);if(epoch!==cloudEpoch||owner!==imageOwner())throw Error('接続状態が変更されました。');
@@ -913,7 +969,7 @@ function mergeStudyData(localInput,remoteInput,baseInput=null){
   const done=Math.max(local.session.done,remote.session.done,(base?.session.done||0)+delta),reviewCounts={};
   for(const c of cards){const l=local.session.reviewCounts[c.id]||0,r=remote.session.reviewCounts[c.id]||0,b=base?.session.reviewCounts[c.id]||0;const n=Math.max(l,r,b+(base&&c.memory.lastReviewed===today()?Math.max(0,c.memory.reviews-(bm.get(c.id)?.memory.reviews||0)):0));if(n)reviewCounts[c.id]=n}
   const settings=base&&!sameValue(local.settings,base.settings)&&sameValue(remote.settings,base.settings)?local.settings:remote.settings;
-  return normalizedSync({version:4,folders,settings,cards,session:{date:today(),queue,done,doneByFolder,reviewCounts}});
+  return normalizedSync({version:4,folders,settings,cards,session:{date:today(),queue,done,doneByFolder,reviewCounts},learningHistory:mergeLearningHistories(cards,local.learningHistory,remote.learningHistory,base?.learningHistory)});
 }
 function legacyCloudMetaKey(){return KEY+':autosync:'+cloudConfig.url+':'+cloudAuth.user.id}
 function cloudMetaKey(){return cloudDataUrl?KEY+':autosync:'+cloudDataUrl+':'+cloudConfig.url+':'+cloudAuth.user.id:legacyCloudMetaKey()}
@@ -935,7 +991,7 @@ function applySyncedState(next){
   const keep=activeTab==='study'&&oldCard&&newCard&&sameValue(oldCard.fields,newCard.fields)&&sameValue(reviewPart(oldCard),reviewPart(newCard))&&selectedCards().some(c=>c.id===oldFirst.id)&&state.session.queue.some(q=>q.id===oldFirst.id&&q.retry===oldFirst.retry);
   if(keep){state.session.queue=[state.session.queue.find(q=>q.id===oldFirst.id),...state.session.queue.filter(q=>q.id!==oldFirst.id)];revealed=wasRevealed}else revealed=false;
   // カード編集フォームの未保存の入力は消さず、同期後のカードへ保存できるようにする。
-  renderFolders();renderTags();stats();renderScheduler();renderStudy();if(activeTab==='cards')renderList();
+  renderFolders();renderTags();stats();renderScheduler();renderStudy();renderLearningHistory();if(activeTab==='cards')renderList();
   refreshStudyIllustrations();
 }
 // Public illustration corrections only: card text, IDs, folders and review history stay intact.
