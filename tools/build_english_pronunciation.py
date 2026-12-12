@@ -26,13 +26,13 @@ for line in source.read_text().splitlines():
  value=ipa(phones)
  if value and value not in lex.setdefault(key,[]):lex[key].append(value)
 # Terms absent from CMUdict, contraction forms and pedagogical citation choices.
-overrides={'webinar':['ˈwɛbɪnɑːɹ'],'togo':['tə ˈɡoʊ'],"i'll":['aɪl'],"you'd":['juːd'],"i'd":['aɪd'],"o's":['〈O〉z'],'-ing':['ɪŋ'],'-minded':['ˈmaɪndɪd'],'buffet':['bəˈfeɪ'],'transfer':['trænsˈfɝː'],'close':['kloʊs','kloʊz'],'a':['ə','eɪ'],'the':['ðə','ðiː'],'to':['tə','tuː'],'of':['əv'],'and':['ənd'],'for':['fɚ'],'your':['jɚ','jʊɹ'],'our':['aʊɚ'],'as':['əz','æz'],'some':['səm'],'that':['ðæt','ðət'],'have':['hæv','həv'],'has':['hæz','həz'],'can':['kæn','kən']}
+overrides={'webinar':['ˈwɛbɪnɑːɹ'],'togo':['tə ˈɡoʊ'],"i'll":['aɪl'],"you'd":['juːd'],"i'd":['aɪd'],"o's":['〈O〉z'],'-ing':['ɪŋ'],'-minded':['ˈmaɪndɪd'],'buffet':['bəˈfeɪ'],'transfer':['ˈtrænsfɝː','trænsˈfɝː'],'close':['kloʊs','kloʊz'],'a':['ə','eɪ'],'the':['ðə','ðiː'],'to':['tə','tuː'],'of':['əv'],'and':['ənd'],'for':['fɚ'],'your':['jɚ','jʊɹ'],'our':['aʊɚ'],'as':['əz','æz'],'some':['səm'],'that':['ðæt','ðət'],'have':['hæv','həv'],'has':['hæz','həz'],'can':['kæn','kən']}
 overrides.update({
- 'wheelbarrow':['ˈwiːlbæɹoʊ'],'briefcase':['ˈbɹiːfkeɪs'],'restore':['ɹɪˈstɔːɹ'],
+ 'wheelbarrow':['ˈwiːlˌbɛɹoʊ'],'briefcase':['ˈbɹiːfkeɪs'],'restore':['ɹɪˈstɔːɹ'],
  'refurbish':['ɹɪˈfɝːbɪʃ'],'redecorate':['ˌɹiːˈdɛkəɹeɪt'],'remodel':['ɹɪˈmɑːdəl'],
  'directory':['dəˈɹɛktɚi','daɪˈɹɛktɚi'],'schedule':['ˈskɛdʒuːl'],'backup':['ˈbækʌp'],
  'generator':['ˈdʒɛnəɹeɪtɚ'],'culinary':['ˈkʌləneri','ˈkjuːləneri'],'locate':['ˈloʊkeɪt'],
- 'operate':['ˈɑːpəɹeɪt'],'review':['ɹɪˈvjuː'],'corral':['kəˈɹæl']})
+ 'accommodate':['əˈkɑːmədeɪt'],'operate':['ˈɑːpəɹeɪt'],'review':['ɹɪˈvjuː'],'corral':['kəˈɹæl']})
 lex.update(overrides)
 rows=list(csv.reader((ROOT/'TOEIC_images.csv').read_text(encoding='utf-8-sig').splitlines()))
 for pack in ['toeic9-part7','part7-score-book']:rows += [c['fields'] for c in json.loads((ROOT/f'study/english/{pack}/cards.json').read_text())['cards']]

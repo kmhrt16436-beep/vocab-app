@@ -2,1591 +2,1909 @@
   {
     "front": "place A into B",
     "meaning": "AをBに入れる",
-    "ipa": "pleɪs 〈A〉 ˈɪntu 〈B〉"
+    "ipa": "pleis 〈A〉 ˈintu 〈B〉",
+    "sourceIpa": "pleɪs 〈A〉 ˈɪntu 〈B〉"
   },
   {
     "front": "take A out of B",
     "meaning": "BからAを取り出す",
-    "ipa": "teɪk 〈A〉 aʊt əv 〈B〉"
+    "ipa": "teik 〈A〉 aut əv 〈B〉",
+    "sourceIpa": "teɪk 〈A〉 aʊt əv 〈B〉"
   },
   {
     "front": "sill",
     "meaning": "名）窓台",
-    "ipa": "sɪl"
+    "ipa": "sil",
+    "sourceIpa": "sɪl"
   },
   {
     "front": "wheelbarrow",
     "meaning": "名）手押しの一輪車",
-    "ipa": "ˈwiːlbæɹoʊ"
+    "ipa": "ˈwiːlˌberou",
+    "sourceIpa": "ˈwiːlˌbɛɹoʊ"
   },
   {
     "front": "leave",
     "meaning": "名）休暇",
-    "ipa": "liːv"
+    "ipa": "liːv",
+    "sourceIpa": "liːv"
   },
   {
     "front": "in a way",
     "meaning": "ある意味では",
-    "ipa": "ɪn ə weɪ"
+    "ipa": "in ə wei",
+    "sourceIpa": "ɪn ə weɪ"
   },
   {
     "front": "run along a street",
     "meaning": "道に沿って延びている",
-    "ipa": "ɹʌn əˈlɔːŋ ə stɹiːt"
+    "ipa": "rʌn əˈlɔːŋ ə striːt",
+    "sourceIpa": "ɹʌn əˈlɔːŋ ə stɹiːt"
   },
   {
     "front": "across from each other",
     "meaning": "互いに向かい合って",
-    "ipa": "əˈkɹɔːs fɹʌm iːtʃ ˈʌðɚ"
+    "ipa": "əˈkrɔːs frʌm iːʧ ˈʌðər",
+    "sourceIpa": "əˈkɹɔːs fɹʌm iːtʃ ˈʌðɚ"
   },
   {
     "front": "run in the family",
     "meaning": "性質や才能が家系に伝わる",
-    "ipa": "ɹʌn ɪn ðə ˈfæməli"
+    "ipa": "rʌn in ðə ˈfæməli",
+    "sourceIpa": "ɹʌn ɪn ðə ˈfæməli"
   },
   {
     "front": "be piled (up) / be stacked (up)",
     "meaning": "積み重ねられている",
-    "ipa": "biː paɪld (ʌp) ｜ biː stækt (ʌp)"
+    "ipa": "biː paild (ʌp) ｜ biː stækt (ʌp)",
+    "sourceIpa": "biː paɪld (ʌp) ｜ biː stækt (ʌp)"
   },
   {
     "front": "be put into piles / be put into stacks",
     "meaning": "いくつかの山に分けて積まれる",
-    "ipa": "biː pʊt ˈɪntu paɪlz ｜ biː pʊt ˈɪntu stæks"
+    "ipa": "biː put ˈintu pailz ｜ biː put ˈintu stæks",
+    "sourceIpa": "biː pʊt ˈɪntu paɪlz ｜ biː pʊt ˈɪntu stæks"
   },
   {
     "front": "be arranged in piles / be arranged in stacks",
     "meaning": "いくつかの山に分けて積み並べられている",
-    "ipa": "biː ɚˈeɪndʒd ɪn paɪlz ｜ biː ɚˈeɪndʒd ɪn stæks"
+    "ipa": "biː ərˈeinʤd in pailz ｜ biː ərˈeinʤd in stæks",
+    "sourceIpa": "biː ɚˈeɪndʒd ɪn paɪlz ｜ biː ɚˈeɪndʒd ɪn stæks"
   },
   {
     "front": "a pile of ~ / piles of ~ / a stack of ~ / stacks of ~",
     "meaning": "ひと山の～",
-    "ipa": "ə paɪl əv … ｜ paɪlz əv … ｜ ə stæk əv … ｜ stæks əv …"
+    "ipa": "ə pail əv … ｜ pailz əv … ｜ ə stæk əv … ｜ stæks əv …",
+    "sourceIpa": "ə paɪl əv … ｜ paɪlz əv … ｜ ə stæk əv … ｜ stæks əv …"
   },
   {
     "front": "reach for ~",
     "meaning": "～を取ろうと手を伸ばす",
-    "ipa": "ɹiːtʃ fɚ …"
+    "ipa": "riːʧ fər …",
+    "sourceIpa": "ɹiːtʃ fɚ …"
   },
   {
     "front": "briefcase",
     "meaning": "名）書類かばん",
-    "ipa": "ˈbɹiːfkeɪs"
+    "ipa": "ˈbriːfkeis",
+    "sourceIpa": "ˈbɹiːfkeɪs"
   },
   {
     "front": "have fun",
     "meaning": "楽しむ",
-    "ipa": "hæv fʌn"
+    "ipa": "hæv fʌn",
+    "sourceIpa": "hæv fʌn"
   },
   {
     "front": "I'll look it up (for you).",
     "meaning": "調べてみますね",
-    "ipa": "aɪl lʊk ɪt ʌp (fɚ juː)"
+    "ipa": "ail luk it ʌp (fər juː)",
+    "sourceIpa": "aɪl lʊk ɪt ʌp (fɚ juː)"
   },
   {
     "front": "Would you like some help doing ~?",
     "meaning": "～するのを手伝いましょうか",
-    "ipa": "wʊd juː laɪk səm hɛlp ˈduːɪŋ …"
+    "ipa": "wud juː laik səm help ˈduːiŋ …",
+    "sourceIpa": "wʊd juː laɪk səm hɛlp ˈduːɪŋ …"
   },
   {
     "front": "Shall I ~?",
     "meaning": "私が～しましょうか",
-    "ipa": "ʃæl aɪ …"
+    "ipa": "ʃæl ai …",
+    "sourceIpa": "ʃæl aɪ …"
   },
   {
     "front": "Shall we ~?",
     "meaning": "一緒に～しませんか",
-    "ipa": "ʃæl wiː …"
+    "ipa": "ʃæl wiː …",
+    "sourceIpa": "ʃæl wiː …"
   },
   {
     "front": "Why don't I ~?",
     "meaning": "私が～しましょうか",
-    "ipa": "waɪ doʊnt aɪ …"
+    "ipa": "wai dount ai …",
+    "sourceIpa": "waɪ doʊnt aɪ …"
   },
   {
     "front": "Do you want me to ~? / Would you like me to ~?",
     "meaning": "私が～しましょうか",
-    "ipa": "duː juː wɑːnt miː tə … ｜ wʊd juː laɪk miː tə …"
+    "ipa": "duː juː wɑːnt miː tə … ｜ wud juː laik miː tə …",
+    "sourceIpa": "duː juː wɑːnt miː tə … ｜ wʊd juː laɪk miː tə …"
   },
   {
     "front": "almost do",
     "meaning": "もう少しで～するところだ",
-    "ipa": "ˈɔːlˌmoʊst duː"
+    "ipa": "ˈɔːlˌmoust duː",
+    "sourceIpa": "ˈɔːlˌmoʊst duː"
   },
   {
     "front": "go to work",
     "meaning": "出勤する",
-    "ipa": "ɡoʊ tə wɝːk"
+    "ipa": "gou tə wəːrk",
+    "sourceIpa": "ɡoʊ tə wɝːk"
   },
   {
     "front": "report to work",
     "meaning": "出勤する",
-    "ipa": "ɹiˈpɔːɹt tə wɝːk"
+    "ipa": "riˈpɔːrt tə wəːrk",
+    "sourceIpa": "ɹiˈpɔːɹt tə wɝːk"
   },
   {
     "front": "report to ~",
     "meaning": "～の直属の部下である",
-    "ipa": "ɹiˈpɔːɹt tə …"
+    "ipa": "riˈpɔːrt tə …",
+    "sourceIpa": "ɹiˈpɔːɹt tə …"
   },
   {
     "front": "ahead of schedule",
     "meaning": "予定より早く",
-    "ipa": "əˈhɛd əv ˈskɛdʒuːl"
+    "ipa": "əˈhed əv ˈskeʤuːl",
+    "sourceIpa": "əˈhɛd əv ˈskɛdʒuːl"
   },
   {
     "front": "behind schedule",
     "meaning": "予定より遅れて",
-    "ipa": "bɪˈhaɪnd ˈskɛdʒuːl"
+    "ipa": "biˈhaind ˈskeʤuːl",
+    "sourceIpa": "bɪˈhaɪnd ˈskɛdʒuːl"
   },
   {
     "front": "restore",
     "meaning": "動）修復する",
-    "ipa": "ɹɪˈstɔːɹ"
+    "ipa": "riˈstɔːr",
+    "sourceIpa": "ɹɪˈstɔːɹ"
   },
   {
     "front": "renovate",
     "meaning": "動）改修する",
-    "ipa": "ˈɹɛnəˌveɪt"
+    "ipa": "ˈrenəˌveit",
+    "sourceIpa": "ˈɹɛnəˌveɪt"
   },
   {
     "front": "remodel",
     "meaning": "動）改装する",
-    "ipa": "ɹɪˈmɑːdəl"
+    "ipa": "riˈmɑːdəl",
+    "sourceIpa": "ɹɪˈmɑːdəl"
   },
   {
     "front": "refurbish",
     "meaning": "動）整備する",
-    "ipa": "ɹɪˈfɝːbɪʃ"
+    "ipa": "riˈfəːrbiʃ",
+    "sourceIpa": "ɹɪˈfɝːbɪʃ"
   },
   {
     "front": "redecorate",
     "meaning": "動）模様替えする",
-    "ipa": "ˌɹiːˈdɛkəɹeɪt"
+    "ipa": "ˌriːˈdekəreit",
+    "sourceIpa": "ˌɹiːˈdɛkəɹeɪt"
   },
   {
     "front": "restore a historic building",
     "meaning": "歴史的建造物を修復する",
-    "ipa": "ɹɪˈstɔːɹ ə hɪˈstɔːɹɪk ˈbɪldɪŋ"
+    "ipa": "riˈstɔːr ə hiˈstɔːrik ˈbildiŋ",
+    "sourceIpa": "ɹɪˈstɔːɹ ə hɪˈstɔːɹɪk ˈbɪldɪŋ"
   },
   {
     "front": "restore service",
     "meaning": "サービスを復旧する",
-    "ipa": "ɹɪˈstɔːɹ ˈsɝːvəs"
+    "ipa": "riˈstɔːr ˈsəːrvəs",
+    "sourceIpa": "ɹɪˈstɔːɹ ˈsɝːvəs"
   },
   {
     "front": "renovate an office",
     "meaning": "オフィスを改修する",
-    "ipa": "ˈɹɛnəˌveɪt æn ˈɔːfɪs"
+    "ipa": "ˈrenəˌveit æn ˈɔːfis",
+    "sourceIpa": "ˈɹɛnəˌveɪt æn ˈɔːfɪs"
   },
   {
     "front": "undergo renovations",
     "meaning": "改修工事を受ける",
-    "ipa": "ˌʌndɚˈɡoʊ ˈɹɛnəˌveɪʃənz"
+    "ipa": "ˌʌndərˈgou ˈrenəˌveiʃənz",
+    "sourceIpa": "ˌʌndɚˈɡoʊ ˈɹɛnəˌveɪʃənz"
   },
   {
     "front": "remodel a kitchen",
     "meaning": "キッチンを改装する",
-    "ipa": "ɹɪˈmɑːdəl ə ˈkɪtʃən"
+    "ipa": "riˈmɑːdəl ə ˈkiʧən",
+    "sourceIpa": "ɹɪˈmɑːdəl ə ˈkɪtʃən"
   },
   {
     "front": "refurbished equipment",
     "meaning": "整備済みの機器",
-    "ipa": "ɹiˈfɝːbɪʃt ɪˈkwɪpmənt"
+    "ipa": "riˈfəːrbiʃt iˈkwipmənt",
+    "sourceIpa": "ɹiˈfɝːbɪʃt ɪˈkwɪpmənt"
   },
   {
     "front": "newly refurbished rooms",
     "meaning": "改装されたばかりの客室",
-    "ipa": "ˈnuːli ɹiˈfɝːbɪʃt ɹuːmz"
+    "ipa": "ˈnuːli riˈfəːrbiʃt ruːmz",
+    "sourceIpa": "ˈnuːli ɹiˈfɝːbɪʃt ɹuːmz"
   },
   {
     "front": "redecorate an interior",
     "meaning": "内装を模様替えする",
-    "ipa": "ˌɹiːˈdɛkəɹeɪt æn ˌɪnˈtɪɹiɚ"
+    "ipa": "ˌriːˈdekəreit æn ˌinˈtiriər",
+    "sourceIpa": "ˌɹiːˈdɛkəɹeɪt æn ˌɪnˈtɪɹiɚ"
   },
   {
     "front": "A would know that.",
     "meaning": "それならAさんが知っているでしょう",
-    "ipa": "〈A〉 wʊd noʊ ðæt"
+    "ipa": "〈A〉 wud nou ðæt",
+    "sourceIpa": "〈A〉 wʊd noʊ ðæt"
   },
   {
     "front": "You'd better ask A.",
     "meaning": "Aさんに尋ねたほうがいいですよ",
-    "ipa": "juːd ˈbɛtɚ æsk 〈A〉"
+    "ipa": "juːd ˈbetər æsk 〈A〉",
+    "sourceIpa": "juːd ˈbɛtɚ æsk 〈A〉"
   },
   {
     "front": "You should check with A.",
     "meaning": "Aさんに確認したほうがいいですよ",
-    "ipa": "juː ʃʊd tʃɛk wɪð 〈A〉"
+    "ipa": "juː ʃud ʧek wið 〈A〉",
+    "sourceIpa": "juː ʃʊd tʃɛk wɪð 〈A〉"
   },
   {
     "front": "A might know.",
     "meaning": "Aさんが知っているかもしれません",
-    "ipa": "〈A〉 maɪt noʊ"
+    "ipa": "〈A〉 mait nou",
+    "sourceIpa": "〈A〉 maɪt noʊ"
   },
   {
     "front": "if you'd like",
     "meaning": "よろしければ",
-    "ipa": "ɪf juːd laɪk"
+    "ipa": "if juːd laik",
+    "sourceIpa": "ɪf juːd laɪk"
   },
   {
     "front": "issue",
     "meaning": "名）問題",
-    "ipa": "ˈɪʃu"
+    "ipa": "ˈiʃu",
+    "sourceIpa": "ˈɪʃu"
   },
   {
     "front": "logistics",
     "meaning": "名）物流",
-    "ipa": "ləˈdʒɪstɪks"
+    "ipa": "ləˈʤistiks",
+    "sourceIpa": "ləˈdʒɪstɪks"
   },
   {
     "front": "Either one is fine.",
     "meaning": "どちらでも大丈夫です",
-    "ipa": "ˈiːðɚ wʌn ɪz faɪn"
+    "ipa": "ˈiːðər wʌn iz fain",
+    "sourceIpa": "ˈiːðɚ wʌn ɪz faɪn"
   },
   {
     "front": "I have no preference.",
     "meaning": "特に希望はありません",
-    "ipa": "aɪ hæv noʊ ˈpɹɛfɚəns"
+    "ipa": "ai hæv nou ˈprefərəns",
+    "sourceIpa": "aɪ hæv noʊ ˈpɹɛfɚəns"
   },
   {
     "front": "Either works for me.",
     "meaning": "私はどちらでも都合がいいです",
-    "ipa": "ˈiːðɚ wɝːks fɚ miː"
+    "ipa": "ˈiːðər wəːrks fər miː",
+    "sourceIpa": "ˈiːðɚ wɝːks fɚ miː"
   },
   {
     "front": "It doesn't matter to me.",
     "meaning": "私はどちらでも構いません",
-    "ipa": "ɪt ˈdʌzənt ˈmætɚ tə miː"
+    "ipa": "it ˈdʌzənt ˈmætər tə miː",
+    "sourceIpa": "ɪt ˈdʌzənt ˈmætɚ tə miː"
   },
   {
     "front": "Either is fine with me.",
     "meaning": "私はどちらでも大丈夫です",
-    "ipa": "ˈiːðɚ ɪz faɪn wɪð miː"
+    "ipa": "ˈiːðər iz fain wið miː",
+    "sourceIpa": "ˈiːðɚ ɪz faɪn wɪð miː"
   },
   {
     "front": "Can you ~? / Will you ~?",
     "meaning": "～してくれる",
-    "ipa": "kæn juː … ｜ wɪl juː …"
+    "ipa": "kæn juː … ｜ wil juː …",
+    "sourceIpa": "kæn juː … ｜ wɪl juː …"
   },
   {
     "front": "Could you ~? / Would you ~?",
     "meaning": "～していただけますか",
-    "ipa": "kʊd juː … ｜ wʊd juː …"
+    "ipa": "kud juː … ｜ wud juː …",
+    "sourceIpa": "kʊd juː … ｜ wʊd juː …"
   },
   {
     "front": "I was wondering if you could [would] ~.",
     "meaning": "～していただけないかと思いまして",
-    "ipa": "aɪ wɑːz ˈwʌndɚɪŋ ɪf juː kʊd [wʊd] …"
+    "ipa": "ai wɑːz ˈwʌndəriŋ if juː kud [wud] …",
+    "sourceIpa": "aɪ wɑːz ˈwʌndɚɪŋ ɪf juː kʊd [wʊd] …"
   },
   {
     "front": "I'd appreciate it if you could [would] ~. / I'd be grateful if you could [would] ~.",
     "meaning": "～していただけるとありがたいです",
-    "ipa": "aɪd əˈpɹiːʃiˌeɪt ɪt ɪf juː kʊd [wʊd] … ｜ aɪd biː ˈɡɹeɪtfəl ɪf juː kʊd [wʊd] …"
+    "ipa": "aid əˈpriːʃiˌeit it if juː kud [wud] … ｜ aid biː ˈgreitfəl if juː kud [wud] …",
+    "sourceIpa": "aɪd əˈpɹiːʃiˌeɪt ɪt ɪf juː kʊd [wʊd] … ｜ aɪd biː ˈɡɹeɪtfəl ɪf juː kʊd [wʊd] …"
   },
   {
     "front": "Do you mind doing ~? / Would you mind doing ~?",
     "meaning": "～していただけますか",
-    "ipa": "duː juː maɪnd ˈduːɪŋ … ｜ wʊd juː maɪnd ˈduːɪŋ …"
+    "ipa": "duː juː maind ˈduːiŋ … ｜ wud juː maind ˈduːiŋ …",
+    "sourceIpa": "duː juː maɪnd ˈduːɪŋ … ｜ wʊd juː maɪnd ˈduːɪŋ …"
   },
   {
     "front": "I'm not in charge of that this year.",
     "meaning": "今年は私がその担当ではありません",
-    "ipa": "aɪm nɑːt ɪn tʃɑːɹdʒ əv ðæt ðɪs jɪɹ"
+    "ipa": "aim nɑːt in ʧɑːrʤ əv ðæt ðis jir",
+    "sourceIpa": "aɪm nɑːt ɪn tʃɑːɹdʒ əv ðæt ðɪs jɪɹ"
   },
   {
     "front": "O is arranging that.",
     "meaning": "Oさんがそれを手配しています",
-    "ipa": "〈O〉 ɪz ɚˈeɪndʒɪŋ ðæt"
+    "ipa": "〈O〉 iz ərˈeinʤiŋ ðæt",
+    "sourceIpa": "〈O〉 ɪz ɚˈeɪndʒɪŋ ðæt"
   },
   {
     "front": "O's in charge of that. / O's responsible for that. / O is working on it.",
     "meaning": "Oさんがその担当です（最初の2表現）",
-    "ipa": "〈O's〉 ɪn tʃɑːɹdʒ əv ðæt ｜ 〈O's〉 ɹiˈspɑːnsəbəl fɚ ðæt ｜ 〈O〉 ɪz ˈwɝːkɪŋ ɑːn ɪt"
+    "ipa": "〈O's〉 in ʧɑːrʤ əv ðæt ｜ 〈O's〉 riˈspɑːnsəbəl fər ðæt ｜ 〈O〉 iz ˈwəːrkiŋ ɑːn it",
+    "sourceIpa": "〈O's〉 ɪn tʃɑːɹdʒ əv ðæt ｜ 〈O's〉 ɹiˈspɑːnsəbəl fɚ ðæt ｜ 〈O〉 ɪz ˈwɝːkɪŋ ɑːn ɪt"
   },
   {
     "front": "let O do",
     "meaning": "Oが～するのを許す",
-    "ipa": "lɛt 〈O〉 duː"
+    "ipa": "let 〈O〉 duː",
+    "sourceIpa": "lɛt 〈O〉 duː"
   },
   {
     "front": "position",
     "meaning": "名）職",
-    "ipa": "pəˈzɪʃən"
+    "ipa": "pəˈziʃən",
+    "sourceIpa": "pəˈzɪʃən"
   },
   {
     "front": "down the hall",
     "meaning": "廊下の先に",
-    "ipa": "daʊn ðə hɔːl"
+    "ipa": "daun ðə hɔːl",
+    "sourceIpa": "daʊn ðə hɔːl"
   },
   {
     "front": "shredding machine",
     "meaning": "シュレッダー",
-    "ipa": "ˈʃɹɛdɪŋ məˈʃiːn"
+    "ipa": "ˈʃrediŋ məˈʃiːn",
+    "sourceIpa": "ˈʃɹɛdɪŋ məˈʃiːn"
   },
   {
     "front": "go get ~",
     "meaning": "～を取ってくる",
-    "ipa": "ɡoʊ ɡɛt …"
+    "ipa": "gou get …",
+    "sourceIpa": "ɡoʊ ɡɛt …"
   },
   {
     "front": "for a change",
     "meaning": "気分転換に",
-    "ipa": "fɚ ə tʃeɪndʒ"
+    "ipa": "fər ə ʧeinʤ",
+    "sourceIpa": "fɚ ə tʃeɪndʒ"
   },
   {
     "front": "put out",
     "meaning": "発行する",
-    "ipa": "pʊt aʊt"
+    "ipa": "put aut",
+    "sourceIpa": "pʊt aʊt"
   },
   {
     "front": "as often as needed",
     "meaning": "必要なだけ何度でも",
-    "ipa": "əz ˈɔːfən əz ˈniːdəd"
+    "ipa": "əz ˈɔːfən əz ˈniːdəd",
+    "sourceIpa": "əz ˈɔːfən əz ˈniːdəd"
   },
   {
     "front": "training session",
     "meaning": "研修会",
-    "ipa": "ˈtɹeɪnɪŋ ˈsɛʃən"
+    "ipa": "ˈtreiniŋ ˈseʃən",
+    "sourceIpa": "ˈtɹeɪnɪŋ ˈsɛʃən"
   },
   {
     "front": "have a job for ~",
     "meaning": "～に頼みたい仕事がある",
-    "ipa": "hæv ə dʒɑːb fɚ …"
+    "ipa": "hæv ə ʤɑːb fər …",
+    "sourceIpa": "hæv ə dʒɑːb fɚ …"
   },
   {
     "front": "seat",
     "meaning": "名）座席",
-    "ipa": "siːt"
+    "ipa": "siːt",
+    "sourceIpa": "siːt"
   },
   {
     "front": "find out ~",
     "meaning": "～を調べて知る",
-    "ipa": "faɪnd aʊt …"
+    "ipa": "faind aut …",
+    "sourceIpa": "faɪnd aʊt …"
   },
   {
     "front": "I'd rather + 主語 + 過去形",
     "meaning": "できれば人に～してほしい",
-    "ipa": "aɪd ˈɹæðɚ ＋ 〈主語〉 ＋ 〈過去形〉"
+    "ipa": "aid ˈræðər ＋ 〈主語〉 ＋ 〈過去形〉",
+    "sourceIpa": "aɪd ˈɹæðɚ ＋ 〈主語〉 ＋ 〈過去形〉"
   },
   {
     "front": "I'd rather you didn't.",
     "meaning": "できればそうしないでほしいです",
-    "ipa": "aɪd ˈɹæðɚ juː ˈdɪdənt"
+    "ipa": "aid ˈræðər juː ˈdidənt",
+    "sourceIpa": "aɪd ˈɹæðɚ juː ˈdɪdənt"
   },
   {
     "front": "Go ahead and ~.",
     "meaning": "どうぞ～してください",
-    "ipa": "ɡoʊ əˈhɛd ənd …"
+    "ipa": "gou əˈhed ənd …",
+    "sourceIpa": "ɡoʊ əˈhɛd ənd …"
   },
   {
     "front": "the same A as B",
     "meaning": "Bと同じA",
-    "ipa": "ðə seɪm 〈A〉 əz 〈B〉"
+    "ipa": "ðə seim 〈A〉 əz 〈B〉",
+    "sourceIpa": "ðə seɪm 〈A〉 əz 〈B〉"
   },
   {
     "front": "as for ~",
     "meaning": "～について言えば",
-    "ipa": "əz fɚ …"
+    "ipa": "əz fər …",
+    "sourceIpa": "əz fɚ …"
   },
   {
     "front": "get in touch with ~",
     "meaning": "～に連絡する",
-    "ipa": "ɡɛt ɪn tʌtʃ wɪð …"
+    "ipa": "get in tʌʧ wið …",
+    "sourceIpa": "ɡɛt ɪn tʌtʃ wɪð …"
   },
   {
     "front": "make changes to ~",
     "meaning": "～を変更する",
-    "ipa": "meɪk ˈtʃeɪndʒəz tə …"
+    "ipa": "meik ˈʧeinʤəz tə …",
+    "sourceIpa": "meɪk ˈtʃeɪndʒəz tə …"
   },
   {
     "front": "Please be aware that ~.",
     "meaning": "～であることにご留意ください",
-    "ipa": "pliːz biː əˈwɛɹ ðæt …"
+    "ipa": "pliːz biː əˈwer ðæt …",
+    "sourceIpa": "pliːz biː əˈwɛɹ ðæt …"
   },
   {
     "front": "Please be advised that ~.",
     "meaning": "～であることをお知らせいたします",
-    "ipa": "pliːz biː ædˈvaɪzd ðæt …"
+    "ipa": "pliːz biː ædˈvaizd ðæt …",
+    "sourceIpa": "pliːz biː ædˈvaɪzd ðæt …"
   },
   {
     "front": "I must warn you that ~.",
     "meaning": "～ということは前もって注意しておきます",
-    "ipa": "aɪ mʌst wɔːɹn juː ðæt …"
+    "ipa": "ai mʌst wɔːrn juː ðæt …",
+    "sourceIpa": "aɪ mʌst wɔːɹn juː ðæt …"
   },
   {
     "front": "You are kindly reminded that ~.",
     "meaning": "念のため～であることを改めてお知らせします",
-    "ipa": "juː ɑːɹ ˈkaɪndli ɹiˈmaɪndɪd ðæt …"
+    "ipa": "juː ɑːr ˈkaindli riˈmaindid ðæt …",
+    "sourceIpa": "juː ɑːɹ ˈkaɪndli ɹiˈmaɪndɪd ðæt …"
   },
   {
     "front": "Keep in mind that ~.",
     "meaning": "～であることを覚えておいてください",
-    "ipa": "kiːp ɪn maɪnd ðæt …"
+    "ipa": "kiːp in maind ðæt …",
+    "sourceIpa": "kiːp ɪn maɪnd ðæt …"
   },
   {
     "front": "be on the phone",
     "meaning": "電話で話している",
-    "ipa": "biː ɑːn ðə foʊn"
+    "ipa": "biː ɑːn ðə foun",
+    "sourceIpa": "biː ɑːn ðə foʊn"
   },
   {
     "front": "hold on",
     "meaning": "そのまま待つ",
-    "ipa": "hoʊld ɑːn"
+    "ipa": "hould ɑːn",
+    "sourceIpa": "hoʊld ɑːn"
   },
   {
     "front": "be on hold",
     "meaning": "電話で保留にされている",
-    "ipa": "biː ɑːn hoʊld"
+    "ipa": "biː ɑːn hould",
+    "sourceIpa": "biː ɑːn hoʊld"
   },
   {
     "front": "put 人 on hold",
     "meaning": "電話で人を保留にして待たせる",
-    "ipa": "pʊt 〈人〉 ɑːn hoʊld"
+    "ipa": "put 〈人〉 ɑːn hould",
+    "sourceIpa": "pʊt 〈人〉 ɑːn hoʊld"
   },
   {
     "front": "be on good terms with ~",
     "meaning": "～と良好な関係にある",
-    "ipa": "biː ɑːn ɡʊd tɝːmz wɪð …"
+    "ipa": "biː ɑːn gud təːrmz wið …",
+    "sourceIpa": "biː ɑːn ɡʊd tɝːmz wɪð …"
   },
   {
     "front": "on one's way to ~",
     "meaning": "～へ行く途中で",
-    "ipa": "ɑːn wʌnz weɪ tə …"
+    "ipa": "ɑːn wʌnz wei tə …",
+    "sourceIpa": "ɑːn wʌnz weɪ tə …"
   },
   {
     "front": "go on -ing",
     "meaning": "～し続ける",
-    "ipa": "ɡoʊ ɑːn ɪŋ"
+    "ipa": "gou ɑːn iŋ",
+    "sourceIpa": "ɡoʊ ɑːn ɪŋ"
   },
   {
     "front": "pass on ~",
     "meaning": "～を次の人に伝える",
-    "ipa": "pæs ɑːn …"
+    "ipa": "pæs ɑːn …",
+    "sourceIpa": "pæs ɑːn …"
   },
   {
     "front": "directory",
     "meaning": "名）案内名簿",
-    "ipa": "dəˈɹɛktɚi ｜ daɪˈɹɛktɚi"
+    "ipa": "dəˈrektəri ｜ daiˈrektəri",
+    "sourceIpa": "dəˈɹɛktɚi ｜ daɪˈɹɛktɚi"
   },
   {
     "front": "human resources department",
     "meaning": "人事部",
-    "ipa": "ˈhjuːmən ˈɹiːsɔːɹsɪz dɪˈpɑːɹtmənt"
+    "ipa": "ˈhjuːmən ˈriːsɔːrsiz diˈpɑːrtmənt",
+    "sourceIpa": "ˈhjuːmən ˈɹiːsɔːɹsɪz dɪˈpɑːɹtmənt"
   },
   {
     "front": "take 人 to 場所",
     "meaning": "人をその場所まで連れていく",
-    "ipa": "teɪk 〈人〉 tə 〈場所〉"
+    "ipa": "teik 〈人〉 tə 〈場所〉",
+    "sourceIpa": "teɪk 〈人〉 tə 〈場所〉"
   },
   {
     "front": "write down",
     "meaning": "書き留める",
-    "ipa": "ɹaɪt daʊn"
+    "ipa": "rait daun",
+    "sourceIpa": "ɹaɪt daʊn"
   },
   {
     "front": "direct 人 to 場所",
     "meaning": "人にその場所への行き方を教える",
-    "ipa": "dɚˈɛkt 〈人〉 tə 〈場所〉"
+    "ipa": "dərˈekt 〈人〉 tə 〈場所〉",
+    "sourceIpa": "dɚˈɛkt 〈人〉 tə 〈場所〉"
   },
   {
     "front": "praise 人 for ~",
     "meaning": "～のことで人を褒める",
-    "ipa": "pɹeɪz 〈人〉 fɚ …"
+    "ipa": "preiz 〈人〉 fər …",
+    "sourceIpa": "pɹeɪz 〈人〉 fɚ …"
   },
   {
     "front": "admire 人 for ~",
     "meaning": "～のことで人を尊敬する",
-    "ipa": "ædˈmaɪɹ 〈人〉 fɚ …"
+    "ipa": "ædˈmair 〈人〉 fər …",
+    "sourceIpa": "ædˈmaɪɹ 〈人〉 fɚ …"
   },
   {
     "front": "be grateful to 人 for ~",
     "meaning": "～のことで人に感謝している",
-    "ipa": "biː ˈɡɹeɪtfəl tə 〈人〉 fɚ …"
+    "ipa": "biː ˈgreitfəl tə 〈人〉 fər …",
+    "sourceIpa": "biː ˈɡɹeɪtfəl tə 〈人〉 fɚ …"
   },
   {
     "front": "apologize to 人 for ~",
     "meaning": "～のことで人に謝る",
-    "ipa": "əˈpɑːləˌdʒaɪz tə 〈人〉 fɚ …"
+    "ipa": "əˈpɑːləˌʤaiz tə 〈人〉 fər …",
+    "sourceIpa": "əˈpɑːləˌdʒaɪz tə 〈人〉 fɚ …"
   },
   {
     "front": "blame 人 for ~",
     "meaning": "～を人のせいにする",
-    "ipa": "bleɪm 〈人〉 fɚ …"
+    "ipa": "bleim 〈人〉 fər …",
+    "sourceIpa": "bleɪm 〈人〉 fɚ …"
   },
   {
     "front": "punish 人 for ~",
     "meaning": "～のことで人を罰する",
-    "ipa": "ˈpʌnɪʃ 〈人〉 fɚ …"
+    "ipa": "ˈpʌniʃ 〈人〉 fər …",
+    "sourceIpa": "ˈpʌnɪʃ 〈人〉 fɚ …"
   },
   {
     "front": "fine 人 for ~",
     "meaning": "～のことで人に罰金を科す",
-    "ipa": "faɪn 〈人〉 fɚ …"
+    "ipa": "fain 〈人〉 fər …",
+    "sourceIpa": "faɪn 〈人〉 fɚ …"
   },
   {
     "front": "be local to ~",
     "meaning": "～の地域のものである",
-    "ipa": "biː ˈloʊkəl tə …"
+    "ipa": "biː ˈloukəl tə …",
+    "sourceIpa": "biː ˈloʊkəl tə …"
   },
   {
     "front": "make a delivery",
     "meaning": "配達する",
-    "ipa": "meɪk ə dɪˈlɪvɚi"
+    "ipa": "meik ə diˈlivəri",
+    "sourceIpa": "meɪk ə dɪˈlɪvɚi"
   },
   {
     "front": "go over ~",
     "meaning": "～を詳しく確認する",
-    "ipa": "ɡoʊ ˈoʊvɚ …"
+    "ipa": "gou ˈouvər …",
+    "sourceIpa": "ɡoʊ ˈoʊvɚ …"
   },
   {
     "front": "roll out",
     "meaning": "新製品や制度を導入する",
-    "ipa": "ɹoʊl aʊt"
+    "ipa": "roul aut",
+    "sourceIpa": "ɹoʊl aʊt"
   },
   {
     "front": "implement",
     "meaning": "動）実行する",
-    "ipa": "ˈɪmplɪmɛnt"
+    "ipa": "ˈimpləment",
+    "sourceIpa": "ˈɪmpləmɛnt"
   },
   {
     "front": "schedule",
     "meaning": "名）予定表",
-    "ipa": "ˈskɛdʒuːl"
+    "ipa": "ˈskeʤuːl",
+    "sourceIpa": "ˈskɛdʒuːl"
   },
   {
     "front": "move on",
     "meaning": "次に進む",
-    "ipa": "muːv ɑːn"
+    "ipa": "muːv ɑːn",
+    "sourceIpa": "muːv ɑːn"
   },
   {
     "front": "one at a time",
     "meaning": "一度に一つずつ",
-    "ipa": "wʌn æt ə taɪm"
+    "ipa": "wʌn æt ə taim",
+    "sourceIpa": "wʌn æt ə taɪm"
   },
   {
     "front": "get to ~",
     "meaning": "～に着手する",
-    "ipa": "ɡɛt tə …"
+    "ipa": "get tə …",
+    "sourceIpa": "ɡɛt tə …"
   },
   {
     "front": "upcoming",
     "meaning": "形）近々予定されている",
-    "ipa": "ˈʌpˌkʌmɪŋ"
+    "ipa": "ˈʌpˌkʌmiŋ",
+    "sourceIpa": "ˈʌpˌkʌmɪŋ"
   },
   {
     "front": "report on ~",
     "meaning": "～に関して報告する",
-    "ipa": "ɹiˈpɔːɹt ɑːn …"
+    "ipa": "riˈpɔːrt ɑːn …",
+    "sourceIpa": "ɹiˈpɔːɹt ɑːn …"
   },
   {
     "front": "shorten",
     "meaning": "動）短縮する",
-    "ipa": "ˈʃɔːɹtən"
+    "ipa": "ˈʃɔːrtən",
+    "sourceIpa": "ˈʃɔːɹtən"
   },
   {
     "front": "flood",
     "meaning": "動）水浸しにする",
-    "ipa": "flʌd"
+    "ipa": "flʌd",
+    "sourceIpa": "flʌd"
   },
   {
     "front": "flooding",
     "meaning": "名）浸水",
-    "ipa": "ˈflʌdɪŋ"
+    "ipa": "ˈflʌdiŋ",
+    "sourceIpa": "ˈflʌdɪŋ"
   },
   {
     "front": "plumbing",
     "meaning": "名）給排水設備",
-    "ipa": "ˈplʌmɪŋ"
+    "ipa": "ˈplʌmiŋ",
+    "sourceIpa": "ˈplʌmɪŋ"
   },
   {
     "front": "clog",
     "meaning": "動）詰まらせる",
-    "ipa": "klɑːɡ"
+    "ipa": "klɑːg",
+    "sourceIpa": "klɑːɡ"
   },
   {
     "front": "be clogged",
     "meaning": "詰まっている",
-    "ipa": "biː klɔːɡd"
+    "ipa": "biː klɔːgd",
+    "sourceIpa": "biː klɔːɡd"
   },
   {
     "front": "sink drain",
     "meaning": "流し台の排水口",
-    "ipa": "sɪŋk dɹeɪn"
+    "ipa": "siŋk drein",
+    "sourceIpa": "sɪŋk dɹeɪn"
   },
   {
     "front": "drain",
     "meaning": "名）排水口",
-    "ipa": "dɹeɪn"
+    "ipa": "drein",
+    "sourceIpa": "dɹeɪn"
   },
   {
     "front": "sewer",
     "meaning": "名）下水道",
-    "ipa": "ˈsuːɚ"
+    "ipa": "ˈsuːər",
+    "sourceIpa": "ˈsuːɚ"
   },
   {
     "front": "sewer pipe",
     "meaning": "下水管",
-    "ipa": "ˈsuːɚ paɪp"
+    "ipa": "ˈsuːər paip",
+    "sourceIpa": "ˈsuːɚ paɪp"
   },
   {
     "front": "drawing",
     "meaning": "名）抽選、くじ引き",
-    "ipa": "ˈdɹɔːɪŋ"
+    "ipa": "ˈdrɔːiŋ",
+    "sourceIpa": "ˈdɹɔːɪŋ"
   },
   {
     "front": "raffle",
     "meaning": "名）くじ、福引き",
-    "ipa": "ˈɹæfəl"
+    "ipa": "ˈræfəl",
+    "sourceIpa": "ˈɹæfəl"
   },
   {
     "front": "load",
     "meaning": "名）一回分の量、荷物",
-    "ipa": "loʊd"
+    "ipa": "loud",
+    "sourceIpa": "loʊd"
   },
   {
     "front": "household",
     "meaning": "名）家族、世帯",
-    "ipa": "ˈhaʊsˌhoʊld"
+    "ipa": "ˈhausˌhould",
+    "sourceIpa": "ˈhaʊsˌhoʊld"
   },
   {
     "front": "detergent",
     "meaning": "名）洗剤",
-    "ipa": "dɪˈtɝːdʒənt"
+    "ipa": "diˈtəːrʤənt",
+    "sourceIpa": "dɪˈtɝːdʒənt"
   },
   {
     "front": "drop off",
     "meaning": "荷物などを引き渡す",
-    "ipa": "dɹɑːp ɔːf"
+    "ipa": "drɑːp ɔːf",
+    "sourceIpa": "dɹɑːp ɔːf"
   },
   {
     "front": "quality",
     "meaning": "形）上質の",
-    "ipa": "ˈkwɑːləti"
+    "ipa": "ˈkwɑːləti",
+    "sourceIpa": "ˈkwɑːləti"
   },
   {
     "front": "extra-bright",
     "meaning": "形）特別に明るい",
-    "ipa": "ˈɛkstɹə bɹaɪt"
+    "ipa": "ˈekstrə brait",
+    "sourceIpa": "ˈɛkstɹə bɹaɪt"
   },
   {
     "front": "ground light",
     "meaning": "地上灯",
-    "ipa": "ɡɹaʊnd laɪt"
+    "ipa": "graund lait",
+    "sourceIpa": "ɡɹaʊnd laɪt"
   },
   {
     "front": "over-door light",
     "meaning": "扉の上の照明",
-    "ipa": "ˈoʊvɚ dɔːɹ laɪt"
+    "ipa": "ˈouvər dɔːr lait",
+    "sourceIpa": "ˈoʊvɚ dɔːɹ laɪt"
   },
   {
     "front": "working day",
     "meaning": "営業日",
-    "ipa": "ˈwɝːkɪŋ deɪ"
+    "ipa": "ˈwəːrkiŋ dei",
+    "sourceIpa": "ˈwɝːkɪŋ deɪ"
   },
   {
     "front": "chain",
     "meaning": "名）一続き",
-    "ipa": "tʃeɪn"
+    "ipa": "ʧein",
+    "sourceIpa": "tʃeɪn"
   },
   {
     "front": "road-paving",
     "meaning": "形）道路舗装の",
-    "ipa": "ɹoʊd ˈpeɪvɪŋ"
+    "ipa": "roud ˈpeiviŋ",
+    "sourceIpa": "ɹoʊd ˈpeɪvɪŋ"
   },
   {
     "front": "start on ～",
     "meaning": "～に着手する",
-    "ipa": "stɑːɹt ɑːn …"
+    "ipa": "stɑːrt ɑːn …",
+    "sourceIpa": "stɑːɹt ɑːn …"
   },
   {
     "front": "checked baggage",
     "meaning": "預け入れ手荷物",
-    "ipa": "tʃɛkt ˈbæɡədʒ"
+    "ipa": "ʧekt ˈbægəʤ",
+    "sourceIpa": "tʃɛkt ˈbæɡədʒ"
   },
   {
     "front": "railway",
     "meaning": "名）鉄道、鉄道会社",
-    "ipa": "ˈɹeɪlˌweɪ"
+    "ipa": "ˈreilˌwei",
+    "sourceIpa": "ˈɹeɪlˌweɪ"
   },
   {
     "front": "invite A to do",
     "meaning": "Aに～するよう勧める",
-    "ipa": "ˌɪnˈvaɪt 〈A〉 tə duː"
+    "ipa": "ˌinˈvait 〈A〉 tə duː",
+    "sourceIpa": "ˌɪnˈvaɪt 〈A〉 tə duː"
   },
   {
     "front": "rider",
     "meaning": "名）乗客",
-    "ipa": "ˈɹaɪdɚ"
+    "ipa": "ˈraidər",
+    "sourceIpa": "ˈɹaɪdɚ"
   },
   {
     "front": "round-trip ticket",
     "meaning": "往復切符",
-    "ipa": "ɹaʊnd tɹɪp ˈtɪkət"
+    "ipa": "raund trip ˈtikət",
+    "sourceIpa": "ɹaʊnd tɹɪp ˈtɪkət"
   },
   {
     "front": "rewards program",
     "meaning": "特典プログラム",
-    "ipa": "ɹɪˈwɔːɹdz ˈpɹoʊˌɡɹæm"
+    "ipa": "riˈwɔːrdz ˈprouˌgræm",
+    "sourceIpa": "ɹɪˈwɔːɹdz ˈpɹoʊˌɡɹæm"
   },
   {
     "front": "household goods",
     "meaning": "家財道具",
-    "ipa": "ˈhaʊsˌhoʊld ɡʊdz"
+    "ipa": "ˈhausˌhould gudz",
+    "sourceIpa": "ˈhaʊsˌhoʊld ɡʊdz"
   },
   {
     "front": "backup",
     "meaning": "名）予備／形）予備の",
-    "ipa": "ˈbækʌp"
+    "ipa": "ˈbækʌp",
+    "sourceIpa": "ˈbækʌp"
   },
   {
     "front": "generator",
     "meaning": "名）発電機",
-    "ipa": "ˈdʒɛnəɹeɪtɚ"
+    "ipa": "ˈʤenəreitər",
+    "sourceIpa": "ˈdʒɛnəɹeɪtɚ"
   },
   {
     "front": "accommodate",
     "meaning": "動）要求などに応じる",
-    "ipa": "əˈkɑːməˌdeɪt"
+    "ipa": "əˈkɑːmədeit",
+    "sourceIpa": "əˈkɑːmədeɪt"
   },
   {
     "front": "mover",
     "meaning": "名）運送作業員",
-    "ipa": "ˈmuːvɚ"
+    "ipa": "ˈmuːvər",
+    "sourceIpa": "ˈmuːvɚ"
   },
   {
     "front": "quote",
     "meaning": "名）見積もり",
-    "ipa": "kwoʊt"
+    "ipa": "kwout",
+    "sourceIpa": "kwoʊt"
   },
   {
     "front": "as to ～",
     "meaning": "～について言えば、～に関しては",
-    "ipa": "əz tə …"
+    "ipa": "əz tə …",
+    "sourceIpa": "əz tə …"
   },
   {
     "front": "culture desk",
     "meaning": "新聞社などの文化部",
-    "ipa": "ˈkʌltʃɚ dɛsk"
+    "ipa": "ˈkʌlʧər desk",
+    "sourceIpa": "ˈkʌltʃɚ dɛsk"
   },
   {
     "front": "make A a reality",
     "meaning": "Aを実現する",
-    "ipa": "meɪk 〈A〉 ə ˌɹiːˈæləˌtiː"
+    "ipa": "meik 〈A〉 ə ˌriːˈæləˌtiː",
+    "sourceIpa": "meɪk 〈A〉 ə ˌɹiːˈæləˌtiː"
   },
   {
     "front": "respond that ...",
     "meaning": "…であると答える",
-    "ipa": "ɹɪˈspɑːnd ðæt …"
+    "ipa": "riˈspɑːnd ðæt …",
+    "sourceIpa": "ɹɪˈspɑːnd ðæt …"
   },
   {
     "front": "observation",
     "meaning": "名）観察して得た所見・情報",
-    "ipa": "ˌɑːbzɚˈveɪʃən"
+    "ipa": "ˌɑːbzərˈveiʃən",
+    "sourceIpa": "ˌɑːbzɚˈveɪʃən"
   },
   {
     "front": "dedication",
     "meaning": "名）献身",
-    "ipa": "ˌdɛdəˈkeɪʃən"
+    "ipa": "ˌdedəˈkeiʃən",
+    "sourceIpa": "ˌdɛdəˈkeɪʃən"
   },
   {
     "front": "contribution",
     "meaning": "名）支援、寄付",
-    "ipa": "ˌkɑːntɹəˈbjuːʃən"
+    "ipa": "ˌkɑːntrəˈbjuːʃən",
+    "sourceIpa": "ˌkɑːntɹəˈbjuːʃən"
   },
   {
     "front": "after-school",
     "meaning": "形）放課後の",
-    "ipa": "ˈæftɚ skuːl"
+    "ipa": "ˈæftər skuːl",
+    "sourceIpa": "ˈæftɚ skuːl"
   },
   {
     "front": "culinary",
     "meaning": "形）料理の",
-    "ipa": "ˈkʌləneri ｜ ˈkjuːləneri"
+    "ipa": "ˈkʌləneri ｜ ˈkjuːləneri",
+    "sourceIpa": "ˈkʌləneri ｜ ˈkjuːləneri"
   },
   {
     "front": "evolve into ～",
     "meaning": "～へと発展する",
-    "ipa": "ɪˈvɑːlv ˈɪntu …"
+    "ipa": "iˈvɑːlv ˈintu …",
+    "sourceIpa": "ɪˈvɑːlv ˈɪntu …"
   },
   {
     "front": "rewarding",
     "meaning": "形）やりがいのある",
-    "ipa": "ɹɪˈwɔːɹdɪŋ ｜ ɹiˈwɔːɹdɪŋ"
+    "ipa": "riˈwɔːrdiŋ ｜ riˈwɔːrdiŋ",
+    "sourceIpa": "ɹɪˈwɔːɹdɪŋ ｜ ɹiˈwɔːɹdɪŋ"
   },
   {
     "front": "team effort",
     "meaning": "一丸となっての努力、協力して行う仕事",
-    "ipa": "tiːm ˈɛfɚt"
+    "ipa": "tiːm ˈefərt",
+    "sourceIpa": "tiːm ˈɛfɚt"
   },
   {
     "front": "name A B",
     "meaning": "AをBに選ぶ",
-    "ipa": "neɪm 〈A〉 〈B〉"
+    "ipa": "neim 〈A〉 〈B〉",
+    "sourceIpa": "neɪm 〈A〉 〈B〉"
   },
   {
     "front": "internationally",
     "meaning": "副）国際的に",
-    "ipa": "ˌɪntɚˈnæʃənəli ｜ ˌɪntɚˈnæʃnəli ｜ ˌɪnɚˈnæʃənəli ｜ ˌɪnɚˈnæʃnəli"
+    "ipa": "ˌintərˈnæʃənəli ｜ ˌintərˈnæʃnəli ｜ ˌinərˈnæʃənəli ｜ ˌinərˈnæʃnəli",
+    "sourceIpa": "ˌɪntɚˈnæʃənəli ｜ ˌɪntɚˈnæʃnəli ｜ ˌɪnɚˈnæʃənəli ｜ ˌɪnɚˈnæʃnəli"
   },
   {
     "front": "join A for B",
     "meaning": "AとBを共にする",
-    "ipa": "dʒɔɪn 〈A〉 fɚ 〈B〉"
+    "ipa": "ʤɔin 〈A〉 fər 〈B〉",
+    "sourceIpa": "dʒɔɪn 〈A〉 fɚ 〈B〉"
   },
   {
     "front": "corporate-wide",
     "meaning": "形）全社規模の",
-    "ipa": "ˈkɔːɹpɚət waɪd"
+    "ipa": "ˈkɔːrpərət waid",
+    "sourceIpa": "ˈkɔːɹpɚət waɪd"
   },
   {
     "front": "local time",
     "meaning": "現地時間",
-    "ipa": "ˈloʊkəl taɪm"
+    "ipa": "ˈloukəl taim",
+    "sourceIpa": "ˈloʊkəl taɪm"
   },
   {
     "front": "board member",
     "meaning": "取締役",
-    "ipa": "bɔːɹd ˈmɛmbɚ"
+    "ipa": "bɔːrd ˈmembər",
+    "sourceIpa": "bɔːɹd ˈmɛmbɚ"
   },
   {
     "front": "speak",
     "meaning": "動）スピーチをする",
-    "ipa": "spiːk"
+    "ipa": "spiːk",
+    "sourceIpa": "spiːk"
   },
   {
     "front": "be followed by ～",
     "meaning": "～が後に続く",
-    "ipa": "biː ˈfɑːloʊd baɪ …"
+    "ipa": "biː ˈfɑːloud bai …",
+    "sourceIpa": "biː ˈfɑːloʊd baɪ …"
   },
   {
     "front": "buffet",
     "meaning": "名）ビュッフェ形式の食事",
-    "ipa": "bəˈfeɪ"
+    "ipa": "bəˈfei",
+    "sourceIpa": "bəˈfeɪ"
   },
   {
     "front": "forward A to B",
     "meaning": "AをBに転送する",
-    "ipa": "ˈfɔːɹwɚd 〈A〉 tə 〈B〉"
+    "ipa": "ˈfɔːrwərd 〈A〉 tə 〈B〉",
+    "sourceIpa": "ˈfɔːɹwɚd 〈A〉 tə 〈B〉"
   },
   {
     "front": "follow-up",
     "meaning": "名）追跡・確認／形）追跡・確認の",
-    "ipa": "ˈfɑːloʊ ʌp"
+    "ipa": "ˈfɑːlou ʌp",
+    "sourceIpa": "ˈfɑːloʊ ʌp"
   },
   {
     "front": "go out",
     "meaning": "明かりなどが消える",
-    "ipa": "ɡoʊ aʊt"
+    "ipa": "gou aut",
+    "sourceIpa": "ɡoʊ aʊt"
   },
   {
     "front": "incomplete",
     "meaning": "形）不完全な",
-    "ipa": "ˌɪnkəmˈpliːt"
+    "ipa": "ˌinkəmˈpliːt",
+    "sourceIpa": "ˌɪnkəmˈpliːt"
   },
   {
     "front": "dispatch",
     "meaning": "名）派遣",
-    "ipa": "dɪˈspætʃ"
+    "ipa": "diˈspæʧ",
+    "sourceIpa": "dɪˈspætʃ"
   },
   {
     "front": "follow up on ～",
     "meaning": "～を追跡する、～を追求する",
-    "ipa": "ˈfɑːloʊ ʌp ɑːn …"
+    "ipa": "ˈfɑːlou ʌp ɑːn …",
+    "sourceIpa": "ˈfɑːloʊ ʌp ɑːn …"
   },
   {
     "front": "question",
     "meaning": "動）～に異議を唱える、～を疑問視する",
-    "ipa": "ˈkwɛstʃən ｜ ˈkwɛʃən"
+    "ipa": "ˈkwesʧən ｜ ˈkweʃən",
+    "sourceIpa": "ˈkwɛstʃən ｜ ˈkwɛʃən"
   },
   {
     "front": "locate",
     "meaning": "動）～の場所を見つける",
-    "ipa": "ˈloʊkeɪt"
+    "ipa": "ˈloukeit",
+    "sourceIpa": "ˈloʊkeɪt"
   },
   {
     "front": "transfer",
     "meaning": "動）～を送金する",
-    "ipa": "trænsˈfɝː"
+    "ipa": "ˈtrænsfəːr",
+    "sourceIpa": "ˈtrænsfɝː"
   },
   {
     "front": "operate",
     "meaning": "動）営業する",
-    "ipa": "ˈɑːpəɹeɪt"
+    "ipa": "ˈɑːpəreit",
+    "sourceIpa": "ˈɑːpəɹeɪt"
   },
   {
     "front": "be in business",
     "meaning": "商売をしている",
-    "ipa": "biː ɪn ˈbɪznəs"
+    "ipa": "biː in ˈbiznəs",
+    "sourceIpa": "biː ɪn ˈbɪznəs"
   },
   {
     "front": "make a name for oneself",
     "meaning": "名を上げる、有名になる",
-    "ipa": "meɪk ə neɪm fɚ ˌwʌnˈsɛlf"
+    "ipa": "meik ə neim fər ˌwʌnˈself",
+    "sourceIpa": "meɪk ə neɪm fɚ ˌwʌnˈsɛlf"
   },
   {
     "front": "make one's mark",
     "meaning": "成功する、有名になる",
-    "ipa": "meɪk wʌnz mɑːɹk"
+    "ipa": "meik wʌnz mɑːrk",
+    "sourceIpa": "meɪk wʌnz mɑːɹk"
   },
   {
     "front": "carry",
     "meaning": "動）商品を取り扱う",
-    "ipa": "ˈkæɹi ｜ ˈkɛɹi"
+    "ipa": "ˈkæri ｜ ˈkeri",
+    "sourceIpa": "ˈkæɹi ｜ ˈkɛɹi"
   },
   {
     "front": "baked goods",
     "meaning": "パン、焼き菓子類",
-    "ipa": "beɪkt ɡʊdz"
+    "ipa": "beikt gudz",
+    "sourceIpa": "beɪkt ɡʊdz"
   },
   {
     "front": "a host of ～",
     "meaning": "多くの～",
-    "ipa": "ə hoʊst əv …"
+    "ipa": "ə houst əv …",
+    "sourceIpa": "ə hoʊst əv …"
   },
   {
     "front": "close to home",
     "meaning": "身近な",
-    "ipa": "kloʊs tə hoʊm"
+    "ipa": "klous tə houm",
+    "sourceIpa": "kloʊs tə hoʊm"
   },
   {
     "front": "sentiment",
     "meaning": "名）意見、感想",
-    "ipa": "ˈsɛntəmənt ｜ ˈsɛnəmənt"
+    "ipa": "ˈsentəmənt ｜ ˈsenəmənt",
+    "sourceIpa": "ˈsɛntəmənt ｜ ˈsɛnəmənt"
   },
   {
     "front": "inquire whether ...",
     "meaning": "…かどうか尋ねる",
-    "ipa": "ˌɪnˈkwaɪɹ ˈwɛðɚ …"
+    "ipa": "ˌinˈkwair ˈweðər …",
+    "sourceIpa": "ˌɪnˈkwaɪɹ ˈwɛðɚ …"
   },
   {
     "front": "review",
     "meaning": "名）精査、吟味",
-    "ipa": "ɹɪˈvjuː"
+    "ipa": "riˈvjuː",
+    "sourceIpa": "ɹɪˈvjuː"
   },
   {
     "front": "extensive",
     "meaning": "形）広範囲にわたる",
-    "ipa": "ɪkˈstɛnsɪv"
+    "ipa": "ikˈstensiv",
+    "sourceIpa": "ɪkˈstɛnsɪv"
   },
   {
     "front": "solicit",
     "meaning": "動）～を求める、～を請う",
-    "ipa": "səˈlɪsɪt"
+    "ipa": "səˈlisit",
+    "sourceIpa": "səˈlɪsɪt"
   },
   {
     "front": "make a point of doing",
     "meaning": "必ず～するようにする、決まって～する",
-    "ipa": "meɪk ə pɔɪnt əv ˈduːɪŋ"
+    "ipa": "meik ə pɔint əv ˈduːiŋ",
+    "sourceIpa": "meɪk ə pɔɪnt əv ˈduːɪŋ"
   },
   {
     "front": "banking",
     "meaning": "名）銀行業",
-    "ipa": "ˈbæŋkɪŋ"
+    "ipa": "ˈbæŋkiŋ",
+    "sourceIpa": "ˈbæŋkɪŋ"
   },
   {
     "front": "organize",
     "meaning": "動）～を催す",
-    "ipa": "ˈɔːɹɡəˌnaɪz"
+    "ipa": "ˈɔːrgəˌnaiz",
+    "sourceIpa": "ˈɔːɹɡəˌnaɪz"
   },
   {
     "front": "so far",
     "meaning": "今までのところ",
-    "ipa": "soʊ fɑːɹ"
+    "ipa": "sou fɑːr",
+    "sourceIpa": "soʊ fɑːɹ"
   },
   {
     "front": "take a moment to do",
     "meaning": "時間を取って～する",
-    "ipa": "teɪk ə ˈmoʊmənt tə duː"
+    "ipa": "teik ə ˈmoumənt tə duː",
+    "sourceIpa": "teɪk ə ˈmoʊmənt tə duː"
   },
   {
     "front": "lengthen",
     "meaning": "動）～を延長する",
-    "ipa": "ˈlɛŋθən ｜ ˈlɛŋkθən"
+    "ipa": "ˈleŋθən ｜ ˈleŋkθən",
+    "sourceIpa": "ˈlɛŋθən ｜ ˈlɛŋkθən"
   },
   {
     "front": "year-round",
     "meaning": "副）一年中／形）一年中の",
-    "ipa": "jɪɹ ɹaʊnd"
+    "ipa": "jir raund",
+    "sourceIpa": "jɪɹ ɹaʊnd"
   },
   {
     "front": "webinar",
     "meaning": "名）オンラインセミナー",
-    "ipa": "ˈwɛbɪnɑːɹ"
+    "ipa": "ˈwebinɑːr",
+    "sourceIpa": "ˈwɛbɪnɑːɹ"
   },
   {
     "front": "stay up to date on ～",
     "meaning": "～の最新情報を把握している、～について遅れないようにする",
-    "ipa": "steɪ ʌp tə deɪt ɑːn …"
+    "ipa": "stei ʌp tə deit ɑːn …",
+    "sourceIpa": "steɪ ʌp tə deɪt ɑːn …"
   },
   {
     "front": "do business with ～",
     "meaning": "～と取引する",
-    "ipa": "duː ˈbɪznəs wɪð …"
+    "ipa": "duː ˈbiznəs wið …",
+    "sourceIpa": "duː ˈbɪznəs wɪð …"
   },
   {
     "front": "distributor",
     "meaning": "名）卸売業者",
-    "ipa": "dɪˈstɹɪbjətɚ"
+    "ipa": "diˈstribjətər",
+    "sourceIpa": "dɪˈstɹɪbjətɚ"
   },
   {
     "front": "as little as ～",
     "meaning": "たった～、わずか～",
-    "ipa": "əz ˈlɪtəl əz …"
+    "ipa": "əz ˈlitəl əz …",
+    "sourceIpa": "əz ˈlɪtəl əz …"
   },
   {
     "front": "name-brand",
     "meaning": "形）有名ブランドの",
-    "ipa": "neɪm bɹænd"
+    "ipa": "neim brænd",
+    "sourceIpa": "neɪm bɹænd"
   },
   {
     "front": "last",
     "meaning": "動）足りる、存続する",
-    "ipa": "læst ｜ læs"
+    "ipa": "læst ｜ læs",
+    "sourceIpa": "læst ｜ læs"
   },
   {
     "front": "dry goods",
     "meaning": "日用雑貨、繊維製品",
-    "ipa": "dɹaɪ ɡʊdz"
+    "ipa": "drai gudz",
+    "sourceIpa": "dɹaɪ ɡʊdz"
   },
   {
     "front": "deluxe",
     "meaning": "形）豪華な、デラックスな",
-    "ipa": "dəˈlʌks"
+    "ipa": "dəˈlʌks",
+    "sourceIpa": "dəˈlʌks"
   },
   {
     "front": "as long as ...",
     "meaning": "～である限り、～でありさえすれば",
-    "ipa": "əz lɔːŋ əz …"
+    "ipa": "əz lɔːŋ əz …",
+    "sourceIpa": "əz lɔːŋ əz …"
   },
   {
     "front": "power outage",
     "meaning": "停電",
-    "ipa": "ˈpaʊɚ ˈaʊtədʒ"
+    "ipa": "ˈpauər ˈautəʤ",
+    "sourceIpa": "ˈpaʊɚ ˈaʊtədʒ"
   },
   {
     "front": "gesture",
     "meaning": "名）意思表示",
-    "ipa": "ˈdʒɛstʃɚ"
+    "ipa": "ˈʤesʧər",
+    "sourceIpa": "ˈdʒɛstʃɚ"
   },
   {
     "front": "power source",
     "meaning": "エネルギー源",
-    "ipa": "ˈpaʊɚ sɔːɹs"
+    "ipa": "ˈpauər sɔːrs",
+    "sourceIpa": "ˈpaʊɚ sɔːɹs"
   },
   {
     "front": "power usage",
     "meaning": "電力使用量",
-    "ipa": "ˈpaʊɚ ˈjuːsədʒ"
+    "ipa": "ˈpauər ˈjuːsəʤ",
+    "sourceIpa": "ˈpaʊɚ ˈjuːsədʒ"
   },
   {
     "front": "residential customer",
     "meaning": "住宅顧客",
-    "ipa": "ˌɹɛzɪˈdɛnʃəl ˈkʌstəmɚ"
+    "ipa": "ˌreziˈdenʃəl ˈkʌstəmər",
+    "sourceIpa": "ˌɹɛzɪˈdɛnʃəl ˈkʌstəmɚ"
   },
   {
     "front": "functionality",
     "meaning": "名）コンピューターなどの機能性",
-    "ipa": "ˌfʌŋkʃəˈnælɪti"
+    "ipa": "ˌfʌŋkʃəˈnæliti",
+    "sourceIpa": "ˌfʌŋkʃəˈnælɪti"
   },
   {
     "front": "billing statement",
     "meaning": "請求明細書",
-    "ipa": "ˈbɪlɪŋ ˈsteɪtmənt"
+    "ipa": "ˈbiliŋ ˈsteitmənt",
+    "sourceIpa": "ˈbɪlɪŋ ˈsteɪtmənt"
   },
   {
     "front": "place A in B",
     "meaning": "AをB（仕事など）に就かせる",
-    "ipa": "pleɪs 〈A〉 ɪn 〈B〉"
+    "ipa": "pleis 〈A〉 in 〈B〉",
+    "sourceIpa": "pleɪs 〈A〉 ɪn 〈B〉"
   },
   {
     "front": "landscape",
     "meaning": "動）造園により景観を整備する",
-    "ipa": "ˈlændˌskeɪp ｜ ˈlænˌskeɪp"
+    "ipa": "ˈlændˌskeip ｜ ˈlænˌskeip",
+    "sourceIpa": "ˈlændˌskeɪp ｜ ˈlænˌskeɪp"
   },
   {
     "front": "in the past",
     "meaning": "これまで",
-    "ipa": "ɪn ðə pæst"
+    "ipa": "in ðə pæst",
+    "sourceIpa": "ɪn ðə pæst"
   },
   {
     "front": "show A around B",
     "meaning": "AにBを案内する",
-    "ipa": "ʃoʊ 〈A〉 ɚˈaʊnd 〈B〉"
+    "ipa": "ʃou 〈A〉 ərˈaund 〈B〉",
+    "sourceIpa": "ʃoʊ 〈A〉 ɚˈaʊnd 〈B〉"
   },
   {
     "front": "coach",
     "meaning": "動）～を指導する",
-    "ipa": "koʊtʃ"
+    "ipa": "kouʧ",
+    "sourceIpa": "koʊtʃ"
   },
   {
     "front": "track record",
     "meaning": "実績",
-    "ipa": "tɹæk ˈɹɛkɚd"
+    "ipa": "træk ˈrekərd",
+    "sourceIpa": "tɹæk ˈɹɛkɚd"
   },
   {
     "front": "be looking to do",
     "meaning": "～するつもりである",
-    "ipa": "biː ˈlʊkɪŋ tə duː"
+    "ipa": "biː ˈlukiŋ tə duː",
+    "sourceIpa": "biː ˈlʊkɪŋ tə duː"
   },
   {
     "front": "plus",
     "meaning": "名）利点、好条件",
-    "ipa": "plʌs"
+    "ipa": "plʌs",
+    "sourceIpa": "plʌs"
   },
   {
     "front": "good fit for ～",
     "meaning": "～にぴったり合う人・状態",
-    "ipa": "ɡʊd fɪt fɚ …"
+    "ipa": "gud fit fər …",
+    "sourceIpa": "ɡʊd fɪt fɚ …"
   },
   {
     "front": "placement",
     "meaning": "名）職業紹介",
-    "ipa": "ˈpleɪsmənt"
+    "ipa": "ˈpleismənt",
+    "sourceIpa": "ˈpleɪsmənt"
   },
   {
     "front": "cover letter",
     "meaning": "カバーレター、添え状",
-    "ipa": "ˈkʌvɚ ˈlɛtɚ"
+    "ipa": "ˈkʌvər ˈletər",
+    "sourceIpa": "ˈkʌvɚ ˈlɛtɚ"
   },
   {
     "front": "mentor",
     "meaning": "動）～に助言する、～の助言者となる",
-    "ipa": "ˈmɛnˌtɔːɹ ｜ ˈmɛntɚ"
+    "ipa": "ˈmenˌtɔːr ｜ ˈmentər",
+    "sourceIpa": "ˈmɛnˌtɔːɹ ｜ ˈmɛntɚ"
   },
   {
     "front": "guide",
     "meaning": "動）～を指導する",
-    "ipa": "ɡaɪd"
+    "ipa": "gaid",
+    "sourceIpa": "ɡaɪd"
   },
   {
     "front": "guidance",
     "meaning": "名）指導",
-    "ipa": "ˈɡaɪdəns"
+    "ipa": "ˈgaidəns",
+    "sourceIpa": "ˈɡaɪdəns"
   },
   {
     "front": "land",
     "meaning": "動）仕事などを獲得する",
-    "ipa": "lænd"
+    "ipa": "lænd",
+    "sourceIpa": "lænd"
   },
   {
     "front": "dream job",
     "meaning": "理想の仕事",
-    "ipa": "dɹiːm dʒɑːb"
+    "ipa": "driːm ʤɑːb",
+    "sourceIpa": "dɹiːm dʒɑːb"
   },
   {
     "front": "availability",
     "meaning": "名）都合のよい日時、都合がつくこと",
-    "ipa": "əˌveɪləˈbɪləti ｜ əˌveɪləˈbɪlɪti"
+    "ipa": "əˌveiləˈbiləti ｜ əˌveiləˈbiliti",
+    "sourceIpa": "əˌveɪləˈbɪləti ｜ əˌveɪləˈbɪlɪti"
   },
   {
     "front": "pricing",
     "meaning": "名）価格設定",
-    "ipa": "ˈpɹaɪsɪŋ"
+    "ipa": "ˈpraisiŋ",
+    "sourceIpa": "ˈpɹaɪsɪŋ"
   },
   {
     "front": "article",
     "meaning": "名）品物",
-    "ipa": "ˈɑːɹtəkəl ｜ ˈɑːɹtɪkəl"
+    "ipa": "ˈɑːrtəkəl ｜ ˈɑːrtikəl",
+    "sourceIpa": "ˈɑːɹtəkəl ｜ ˈɑːɹtɪkəl"
   },
   {
     "front": "behind",
     "meaning": "前）～に隠れた、～の裏にある",
-    "ipa": "bɪˈhaɪnd"
+    "ipa": "biˈhaind",
+    "sourceIpa": "bɪˈhaɪnd"
   },
   {
     "front": "across",
     "meaning": "前）～の至る所に",
-    "ipa": "əˈkɹɔːs"
+    "ipa": "əˈkrɔːs",
+    "sourceIpa": "əˈkɹɔːs"
   },
   {
     "front": "-minded",
     "meaning": "接尾）～に関心を持った",
-    "ipa": "ˈmaɪndɪd"
+    "ipa": "ˈmaindid",
+    "sourceIpa": "ˈmaɪndɪd"
   },
   {
     "front": "compete against ～",
     "meaning": "～と競う",
-    "ipa": "kəmˈpiːt əˈɡɛnst …"
+    "ipa": "kəmˈpiːt əˈgenst …",
+    "sourceIpa": "kəmˈpiːt əˈɡɛnst …"
   },
   {
     "front": "established",
     "meaning": "形）広く認められた、定評のある",
-    "ipa": "ɪˈstæblɪʃt"
+    "ipa": "iˈstæbliʃt",
+    "sourceIpa": "ɪˈstæblɪʃt"
   },
   {
     "front": "rely on ～",
     "meaning": "～に依存する",
-    "ipa": "ɹɪˈlaɪ ɑːn …"
+    "ipa": "riˈlai ɑːn …",
+    "sourceIpa": "ɹɪˈlaɪ ɑːn …"
   },
   {
     "front": "batch",
     "meaning": "名）一度分、ひとまとまり",
-    "ipa": "bætʃ"
+    "ipa": "bæʧ",
+    "sourceIpa": "bætʃ"
   },
   {
     "front": "full-scale",
     "meaning": "形）本格的な、完全な",
-    "ipa": "fʊl skeɪl"
+    "ipa": "ful skeil",
+    "sourceIpa": "fʊl skeɪl"
   },
   {
     "front": "offering",
     "meaning": "名）売り物",
-    "ipa": "ˈɔːfɚɪŋ ｜ ˈɔːfɹɪŋ"
+    "ipa": "ˈɔːfəriŋ ｜ ˈɔːfriŋ",
+    "sourceIpa": "ˈɔːfɚɪŋ ｜ ˈɔːfɹɪŋ"
   },
   {
     "front": "in-house",
     "meaning": "形）社内の",
-    "ipa": "ɪn haʊs"
+    "ipa": "in haus",
+    "sourceIpa": "ɪn haʊs"
   },
   {
     "front": "meet by video",
     "meaning": "ビデオ会議をする",
-    "ipa": "miːt baɪ ˈvɪdioʊ"
+    "ipa": "miːt bai ˈvidiou",
+    "sourceIpa": "miːt baɪ ˈvɪdioʊ"
   },
   {
     "front": "halt",
     "meaning": "動）～を停止させる",
-    "ipa": "hɔːlt"
+    "ipa": "hɔːlt",
+    "sourceIpa": "hɔːlt"
   },
   {
     "front": "send A back to B",
     "meaning": "AをBに送り返す",
-    "ipa": "sɛnd 〈A〉 bæk tə 〈B〉"
+    "ipa": "send 〈A〉 bæk tə 〈B〉",
+    "sourceIpa": "sɛnd 〈A〉 bæk tə 〈B〉"
   },
   {
     "front": "distribution center",
     "meaning": "流通センター",
-    "ipa": "ˌdɪstɹəˈbjuːʃən ˈsɛntɚ"
+    "ipa": "ˌdistrəˈbjuːʃən ˈsentər",
+    "sourceIpa": "ˌdɪstɹəˈbjuːʃən ˈsɛntɚ"
   },
   {
     "front": "store personnel",
     "meaning": "店員",
-    "ipa": "stɔːɹ ˌpɝːsəˈnɛl"
+    "ipa": "stɔːr ˌpəːrsəˈnel",
+    "sourceIpa": "stɔːɹ ˌpɝːsəˈnɛl"
   },
   {
     "front": "carry weight",
     "meaning": "重要性を持つ",
-    "ipa": "ˈkæɹi weɪt"
+    "ipa": "ˈkæri weit",
+    "sourceIpa": "ˈkæɹi weɪt"
   },
   {
     "front": "blouse",
     "meaning": "名）ブラウス",
-    "ipa": "blaʊs"
+    "ipa": "blaus",
+    "sourceIpa": "blaʊs"
   },
   {
     "front": "beyond",
     "meaning": "前）～を超えて",
-    "ipa": "bɪˈɑːnd ｜ ˌbiːˈɔːnd ｜ bɪˈɔːnd"
+    "ipa": "biˈɑːnd ｜ ˌbiːˈɔːnd ｜ biˈɔːnd",
+    "sourceIpa": "bɪˈɑːnd ｜ ˌbiːˈɔːnd ｜ bɪˈɔːnd"
   },
   {
     "front": "qualify to do",
     "meaning": "～する資格を得る",
-    "ipa": "ˈkwɑːləˌfaɪ tə duː"
+    "ipa": "ˈkwɑːləˌfai tə duː",
+    "sourceIpa": "ˈkwɑːləˌfaɪ tə duː"
   },
   {
     "front": "interest rate",
     "meaning": "金利",
-    "ipa": "ˈɪntɹəst ɹeɪt"
+    "ipa": "ˈintrəst reit",
+    "sourceIpa": "ˈɪntɹəst ɹeɪt"
   },
   {
     "front": "enroll in ～",
     "meaning": "～に入会する",
-    "ipa": "ɛnˈɹoʊl ɪn …"
+    "ipa": "enˈroul in …",
+    "sourceIpa": "ɛnˈɹoʊl ɪn …"
   },
   {
     "front": "credit card statement",
     "meaning": "クレジットカード明細書",
-    "ipa": "ˈkɹɛdət kɑːɹd ˈsteɪtmənt"
+    "ipa": "ˈkredət kɑːrd ˈsteitmənt",
+    "sourceIpa": "ˈkɹɛdət kɑːɹd ˈsteɪtmənt"
   },
   {
     "front": "terms",
     "meaning": "名）条件",
-    "ipa": "tɝːmz"
+    "ipa": "təːrmz",
+    "sourceIpa": "tɝːmz"
   },
   {
     "front": "annual percentage rate",
     "meaning": "年率",
-    "ipa": "ˈænjuəl pɚˈsɛntədʒ ɹeɪt"
+    "ipa": "ˈænjuəl pərˈsentəʤ reit",
+    "sourceIpa": "ˈænjuəl pɚˈsɛntədʒ ɹeɪt"
   },
   {
     "front": "transaction",
     "meaning": "名）取引",
-    "ipa": "tɹænˈzækʃən"
+    "ipa": "trænˈzækʃən",
+    "sourceIpa": "tɹænˈzækʃən"
   },
   {
     "front": "checking account",
     "meaning": "当座預金口座",
-    "ipa": "ˈtʃɛkɪŋ əˈkaʊnt"
+    "ipa": "ˈʧekiŋ əˈkaunt",
+    "sourceIpa": "ˈtʃɛkɪŋ əˈkaʊnt"
   },
   {
     "front": "rolling chair",
     "meaning": "キャスター付きの椅子",
-    "ipa": "ˈɹoʊlɪŋ tʃɛɹ"
+    "ipa": "ˈrouliŋ ʧer",
+    "sourceIpa": "ˈɹoʊlɪŋ tʃɛɹ"
   },
   {
     "front": "ream",
     "meaning": "名）連（用紙を数える単位）",
-    "ipa": "ɹiːm"
+    "ipa": "riːm",
+    "sourceIpa": "ɹiːm"
   },
   {
     "front": "charge A to B",
     "meaning": "AをB（クレジットカードなど）で支払う",
-    "ipa": "tʃɑːɹdʒ 〈A〉 tə 〈B〉"
+    "ipa": "ʧɑːrʤ 〈A〉 tə 〈B〉",
+    "sourceIpa": "tʃɑːɹdʒ 〈A〉 tə 〈B〉"
   },
   {
     "front": "account activity",
     "meaning": "口座の入出金",
-    "ipa": "əˈkaʊnt ækˈtɪvəti"
+    "ipa": "əˈkaunt ækˈtivəti",
+    "sourceIpa": "əˈkaʊnt ækˈtɪvəti"
   },
   {
     "front": "shack",
     "meaning": "名）小屋",
-    "ipa": "ʃæk"
+    "ipa": "ʃæk",
+    "sourceIpa": "ʃæk"
   },
   {
     "front": "corral",
     "meaning": "名）家畜などの囲い",
-    "ipa": "kəˈɹæl"
+    "ipa": "kəˈræl",
+    "sourceIpa": "kəˈɹæl"
   },
   {
     "front": "redeem",
     "meaning": "動）～を引き換える",
-    "ipa": "ɹɪˈdiːm"
+    "ipa": "riˈdiːm",
+    "sourceIpa": "ɹɪˈdiːm"
   },
   {
     "front": "O will be served following the ceremony.",
     "meaning": "Oは式典の後に提供される。",
-    "ipa": "〈O〉 wɪl biː sɝːvd ˈfɑːloʊɪŋ ðə ˈsɛɹəˌmoʊni"
+    "ipa": "〈O〉 wil biː səːrvd ˈfɑːlouiŋ ðə ˈserəˌmouni",
+    "sourceIpa": "〈O〉 wɪl biː sɝːvd ˈfɑːloʊɪŋ ðə ˈsɛɹəˌmoʊni"
   },
   {
     "front": "take over A's position",
     "meaning": "Aの職を引き継ぐ",
-    "ipa": "teɪk ˈoʊvɚ 〈A's〉 pəˈzɪʃən"
+    "ipa": "teik ˈouvər 〈A's〉 pəˈziʃən",
+    "sourceIpa": "teɪk ˈoʊvɚ 〈A's〉 pəˈzɪʃən"
   },
   {
     "front": "O has been extremely well-received",
     "meaning": "Oは非常に好評である。",
-    "ipa": "〈O〉 hæz bɪn ɛkˈstɹiːmli wɛl ɹəˈsiːvd"
+    "ipa": "〈O〉 hæz bin ekˈstriːmli wel rəˈsiːvd",
+    "sourceIpa": "〈O〉 hæz bɪn ɛkˈstɹiːmli wɛl ɹəˈsiːvd"
   },
   {
     "front": "existing user",
     "meaning": "既存のユーザー",
-    "ipa": "ɪɡˈzɪstɪŋ ˈjuːzɚ"
+    "ipa": "igˈzistiŋ ˈjuːzər",
+    "sourceIpa": "ɪɡˈzɪstɪŋ ˈjuːzɚ"
   },
   {
     "front": "upon presentation of",
     "meaning": "～の提示で／～を提示すると",
-    "ipa": "əˈpɑːn ˌpɹɛzənˈteɪʃən əv"
+    "ipa": "əˈpɑːn ˌprezənˈteiʃən əv",
+    "sourceIpa": "əˈpɑːn ˌpɹɛzənˈteɪʃən əv"
   },
   {
     "front": "the delivery notice and photo identification",
     "meaning": "不在配達通知と写真付き身分証明書",
-    "ipa": "ðə dɪˈlɪvɚi ˈnoʊtəs ənd ˈfoʊˌtoʊ aɪˌdɛntəfəˈkeɪʃən"
+    "ipa": "ðə diˈlivəri ˈnoutəs ənd ˈfouˌtou aiˌdentəfəˈkeiʃən",
+    "sourceIpa": "ðə dɪˈlɪvɚi ˈnoʊtəs ənd ˈfoʊˌtoʊ aɪˌdɛntəfəˈkeɪʃən"
   },
   {
     "front": "The facilities manager must ensure",
     "meaning": "施設管理責任者は～を確実にしなければならない。",
-    "ipa": "ðə fəˈsɪlətiz ˈmænədʒɚ mʌst ɛnˈʃʊɹ"
+    "ipa": "ðə fəˈsilətiz ˈmænəʤər mʌst enˈʃur",
+    "sourceIpa": "ðə fəˈsɪlətiz ˈmænədʒɚ mʌst ɛnˈʃʊɹ"
   },
   {
     "front": "that Health Department regulations are met",
     "meaning": "保健当局の規則が守られること",
-    "ipa": "ðæt hɛlθ dɪˈpɑːɹtmənt ˌɹɛɡjəˈleɪʃənz ɑːɹ mɛt"
+    "ipa": "ðæt helθ diˈpɑːrtmənt ˌregjəˈleiʃənz ɑːr met",
+    "sourceIpa": "ðæt hɛlθ dɪˈpɑːɹtmənt ˌɹɛɡjəˈleɪʃənz ɑːɹ mɛt"
   },
   {
     "front": "for regular customers",
     "meaning": "常連客のための／常連客向けの",
-    "ipa": "fɚ ˈɹɛɡjəlɚ ˈkʌstəmɚz"
+    "ipa": "fər ˈregjələr ˈkʌstəmərz",
+    "sourceIpa": "fɚ ˈɹɛɡjəlɚ ˈkʌstəmɚz"
   },
   {
     "front": "Lilly Fox was just the person",
     "meaning": "リリー・フォックスがまさに適任者だった。",
-    "ipa": "ˈlɪli fɑːks wɑːz dʒʌst ðə ˈpɝːsən"
+    "ipa": "ˈlili fɑːks wɑːz ʤʌst ðə ˈpəːrsən",
+    "sourceIpa": "ˈlɪli fɑːks wɑːz dʒʌst ðə ˈpɝːsən"
   },
   {
     "front": "(whom) we were looking for",
     "meaning": "私たちが探していた（人）",
-    "ipa": "(huːm) wiː wɝː ˈlʊkɪŋ fɚ"
+    "ipa": "(huːm) wiː wəːr ˈlukiŋ fər",
+    "sourceIpa": "(huːm) wiː wɝː ˈlʊkɪŋ fɚ"
   },
   {
     "front": "to see more for less!",
     "meaning": "より少ない出費で、より多くを見て回るために",
-    "ipa": "tə siː mɔːɹ fɚ lɛs"
+    "ipa": "tə siː mɔːr fər les",
+    "sourceIpa": "tə siː mɔːɹ fɚ lɛs"
   },
   {
     "front": "Calls should only be made",
     "meaning": "電話は～の場合に限ってかけるべきである。",
-    "ipa": "kɔːlz ʃʊd ˈoʊnli biː meɪd"
+    "ipa": "kɔːlz ʃud ˈounli biː meid",
+    "sourceIpa": "kɔːlz ʃʊd ˈoʊnli biː meɪd"
   },
   {
     "front": "aligning technology-related decisions",
     "meaning": "技術関連の決定を調整すること",
-    "ipa": "əˈlaɪnɪŋ tɛkˈnɑːlədʒi ɹɪˈleɪtɪd dɪˈsɪʒənz"
+    "ipa": "əˈlainiŋ tekˈnɑːləʤi riˈleitid diˈsiʒənz",
+    "sourceIpa": "əˈlaɪnɪŋ tɛkˈnɑːlədʒi ɹɪˈleɪtɪd dɪˈsɪʒənz"
   },
   {
     "front": "In order to successfully navigate",
     "meaning": "うまく対処するために",
-    "ipa": "ɪn ˈɔːɹdɚ tə səkˈsɛsfəli ˈnævəˌɡeɪt"
+    "ipa": "in ˈɔːrdər tə səkˈsesfəli ˈnævəˌgeit",
+    "sourceIpa": "ɪn ˈɔːɹdɚ tə səkˈsɛsfəli ˈnævəˌɡeɪt"
   },
   {
     "front": "through your first couple months",
     "meaning": "最初の2か月ほどにわたって",
-    "ipa": "θɹuː jɚ fɝːst ˈkʌpəl mʌnθs"
+    "ipa": "θruː jər fəːrst ˈkʌpəl mʌnθs",
+    "sourceIpa": "θɹuː jɚ fɝːst ˈkʌpəl mʌnθs"
   },
   {
     "front": "to be matched with an employee buddy",
     "meaning": "世話役の従業員と組ませてもらうために",
-    "ipa": "tə biː mætʃt wɪð æn ɛmˈplɔɪi ˈbʌdi"
+    "ipa": "tə biː mæʧt wið æn emˈplɔii ˈbʌdi",
+    "sourceIpa": "tə biː mætʃt wɪð æn ɛmˈplɔɪi ˈbʌdi"
   },
   {
     "front": "at your earliest convenience",
     "meaning": "ご都合がつき次第",
-    "ipa": "æt jɚ ˈɝːliəst kənˈviːnjəns"
+    "ipa": "æt jər ˈəːrliəst kənˈviːnjəns",
+    "sourceIpa": "æt jɚ ˈɝːliəst kənˈviːnjəns"
   },
   {
     "front": "action required",
     "meaning": "対応が必要／要対応",
-    "ipa": "ˈækʃən ɹiˈkwaɪɚd"
+    "ipa": "ˈækʃən riˈkwaiərd",
+    "sourceIpa": "ˈækʃən ɹiˈkwaɪɚd"
   },
   {
     "front": "a confectionery company",
     "meaning": "菓子メーカー／製菓会社",
-    "ipa": "ə kənˈfɛkʃəˌnɛɹi ˈkʌmpəˌniː"
+    "ipa": "ə kənˈfekʃəˌneri ˈkʌmpəˌniː",
+    "sourceIpa": "ə kənˈfɛkʃəˌnɛɹi ˈkʌmpəˌniː"
   },
   {
     "front": "Terms of the deal",
     "meaning": "契約条件／取引条件",
-    "ipa": "tɝːmz əv ðə diːl"
+    "ipa": "təːrmz əv ðə diːl",
+    "sourceIpa": "tɝːmz əv ðə diːl"
   },
   {
     "front": "will be disclosed at a joint press conference",
     "meaning": "共同記者会見で明らかにされる。",
-    "ipa": "wɪl biː dɪˈskloʊzd æt ə dʒɔɪnt pɹɛs ˈkɑːnfɚəns"
+    "ipa": "wil biː diˈsklouzd æt ə ʤɔint pres ˈkɑːnfərəns",
+    "sourceIpa": "wɪl biː dɪˈskloʊzd æt ə dʒɔɪnt pɹɛs ˈkɑːnfɚəns"
   },
   {
     "front": "Once again",
     "meaning": "重ねて（お礼やお願いを述べるとき）",
-    "ipa": "wʌns əˈɡɛn"
+    "ipa": "wʌns əˈgen",
+    "sourceIpa": "wʌns əˈɡɛn"
   },
   {
     "front": "by handing over your Cool ToGo",
     "meaning": "あなたのCool ToGoを手渡すことで",
-    "ipa": "baɪ ˈhændɪŋ ˈoʊvɚ jɚ kuːl tə ˈɡoʊ"
+    "ipa": "bai ˈhændiŋ ˈouvər jər kuːl tə ˈgou",
+    "sourceIpa": "baɪ ˈhændɪŋ ˈoʊvɚ jɚ kuːl tə ˈɡoʊ"
   },
   {
     "front": "can be used on most hard hats",
     "meaning": "ほとんどの安全ヘルメットで使える。",
-    "ipa": "kæn biː juːzd ɑːn moʊst hɑːɹd hæts"
+    "ipa": "kæn biː juːzd ɑːn moust hɑːrd hæts",
+    "sourceIpa": "kæn biː juːzd ɑːn moʊst hɑːɹd hæts"
   },
   {
     "front": "under low light conditions",
     "meaning": "照明が暗い状況下で／明かりが不足する環境で",
-    "ipa": "ˈʌndɚ loʊ laɪt kənˈdɪʃənz"
+    "ipa": "ˈʌndər lou lait kənˈdiʃənz",
+    "sourceIpa": "ˈʌndɚ loʊ laɪt kənˈdɪʃənz"
   },
   {
     "front": "lay it down carefully on the surface of your hard hat",
     "meaning": "それを安全ヘルメットの表面に慎重に置く",
-    "ipa": "leɪ ɪt daʊn ˈkɛɹfəli ɑːn ðə ˈsɝːfəs əv jɚ hɑːɹd hæt"
+    "ipa": "lei it daun ˈkerfəli ɑːn ðə ˈsəːrfəs əv jər hɑːrd hæt",
+    "sourceIpa": "leɪ ɪt daʊn ˈkɛɹfəli ɑːn ðə ˈsɝːfəs əv jɚ hɑːɹd hæt"
   },
   {
     "front": "apply gentle pressure",
     "meaning": "軽く押し付ける／やさしく圧力をかける",
-    "ipa": "əˈplaɪ ˈdʒɛntəl ˈpɹɛʃɚ"
+    "ipa": "əˈplai ˈʤentəl ˈpreʃər",
+    "sourceIpa": "əˈplaɪ ˈdʒɛntəl ˈpɹɛʃɚ"
   },
   {
     "front": "To whom it may concern",
     "meaning": "ご担当者様",
-    "ipa": "tə huːm ɪt meɪ kənˈsɝːn"
+    "ipa": "tə huːm it mei kənˈsəːrn",
+    "sourceIpa": "tə huːm ɪt meɪ kənˈsɝːn"
   },
   {
     "front": "the order confirmation form",
     "meaning": "注文確認フォーム／注文確認書",
-    "ipa": "ðə ˈɔːɹdɚ ˌkɑːnfɚˈmeɪʃən fɔːɹm"
+    "ipa": "ðə ˈɔːrdər ˌkɑːnfərˈmeiʃən fɔːrm",
+    "sourceIpa": "ðə ˈɔːɹdɚ ˌkɑːnfɚˈmeɪʃən fɔːɹm"
   },
   {
     "front": "as you can see",
     "meaning": "ご覧のとおり／お分かりのように",
-    "ipa": "əz juː kæn siː"
+    "ipa": "əz juː kæn siː",
+    "sourceIpa": "əz juː kæn siː"
   },
   {
     "front": "they are in the process",
     "meaning": "彼らは～している最中である。",
-    "ipa": "ðeɪ ɑːɹ ɪn ðə ˈpɹɑːˌsɛs"
+    "ipa": "ðei ɑːr in ðə ˈprɑːˌses",
+    "sourceIpa": "ðeɪ ɑːɹ ɪn ðə ˈpɹɑːˌsɛs"
   },
   {
     "front": "you may politely turn down",
     "meaning": "失礼にならずに断ることができる。",
-    "ipa": "juː meɪ pəˈlaɪtli tɝːn daʊn"
+    "ipa": "juː mei pəˈlaitli təːrn daun",
+    "sourceIpa": "juː meɪ pəˈlaɪtli tɝːn daʊn"
   },
   {
     "front": "successful and creative initiatives",
     "meaning": "成功を収めた創造的な取り組み",
-    "ipa": "səkˈsɛsfəl ənd kɹiˈeɪtɪv ˌɪˈnɪʃətɪvz"
+    "ipa": "səkˈsesfəl ənd kriˈeitiv ˌiˈniʃətivz",
+    "sourceIpa": "səkˈsɛsfəl ənd kɹiˈeɪtɪv ˌɪˈnɪʃətɪvz"
   },
   {
     "front": "the finest products",
     "meaning": "最高品質の製品",
-    "ipa": "ðə ˈfaɪnəst ˈpɹɑːdəkts"
+    "ipa": "ðə ˈfainəst ˈprɑːdəkts",
+    "sourceIpa": "ðə ˈfaɪnəst ˈpɹɑːdəkts"
   },
   {
     "front": "That being said",
     "meaning": "そうは言うものの／とはいえ",
-    "ipa": "ðæt ˈbiːɪŋ sɛd"
+    "ipa": "ðæt ˈbiːiŋ sed",
+    "sourceIpa": "ðæt ˈbiːɪŋ sɛd"
   },
   {
     "front": "followed by a ten-digit number",
     "meaning": "その後に10桁の番号が続く",
-    "ipa": "ˈfɑːloʊd baɪ ə tɛn ˈdɪdʒət ˈnʌmbɚ"
+    "ipa": "ˈfɑːloud bai ə ten ˈdiʤət ˈnʌmbər",
+    "sourceIpa": "ˈfɑːloʊd baɪ ə tɛn ˈdɪdʒət ˈnʌmbɚ"
   },
   {
     "front": "make sure to confirm",
     "meaning": "忘れずに確認する／必ず確認する",
-    "ipa": "meɪk ʃʊɹ tə kənˈfɝːm"
+    "ipa": "meik ʃur tə kənˈfəːrm",
+    "sourceIpa": "meɪk ʃʊɹ tə kənˈfɝːm"
   },
   {
     "front": "Last-minute arrangements can be made",
     "meaning": "直前の手配も可能である。",
-    "ipa": "læst ˈmɪnət ɚˈeɪndʒmənts kæn biː meɪd"
+    "ipa": "læst ˈminət ərˈeinʤmənts kæn biː meid",
+    "sourceIpa": "læst ˈmɪnət ɚˈeɪndʒmənts kæn biː meɪd"
   },
   {
     "front": "the qualified individual will ensure",
     "meaning": "適任者は～を確実にする。",
-    "ipa": "ðə ˈkwɑːləˌfaɪd ˌɪndəˈvɪdʒəwəl wɪl ɛnˈʃʊɹ"
+    "ipa": "ðə ˈkwɑːləˌfaid ˌindəˈviʤəwəl wil enˈʃur",
+    "sourceIpa": "ðə ˈkwɑːləˌfaɪd ˌɪndəˈvɪdʒəwəl wɪl ɛnˈʃʊɹ"
   },
   {
     "front": "industrial cleaning practices",
     "meaning": "産業現場の清掃の実務・方法",
-    "ipa": "ˌɪnˈdʌstɹiəl ˈkliːnɪŋ ˈpɹæktəsəz"
+    "ipa": "ˌinˈdʌstriəl ˈkliːniŋ ˈpræktəsəz",
+    "sourceIpa": "ˌɪnˈdʌstɹiəl ˈkliːnɪŋ ˈpɹæktəsəz"
   },
   {
     "front": "professional cleaning devices",
     "meaning": "業務用の清掃機器",
-    "ipa": "pɹəˈfɛʃənəl ˈkliːnɪŋ dɪˈvaɪsəz"
+    "ipa": "prəˈfeʃənəl ˈkliːniŋ diˈvaisəz",
+    "sourceIpa": "pɹəˈfɛʃənəl ˈkliːnɪŋ dɪˈvaɪsəz"
   },
   {
     "front": "along with interpersonal skills",
     "meaning": "対人スキルとともに",
-    "ipa": "əˈlɔːŋ wɪð ˌɪntɚˈpɝːsənəl skɪlz"
+    "ipa": "əˈlɔːŋ wið ˌintərˈpəːrsənəl skilz",
+    "sourceIpa": "əˈlɔːŋ wɪð ˌɪntɚˈpɝːsənəl skɪlz"
   },
   {
     "front": "applicants must be free of health issues",
     "meaning": "応募者は健康上の問題がない状態でなければならない。",
-    "ipa": "ˈæplɪkənts mʌst biː fɹiː əv hɛlθ ˈɪʃuz"
+    "ipa": "ˈæplikənts mʌst biː friː əv helθ ˈiʃuz",
+    "sourceIpa": "ˈæplɪkənts mʌst biː fɹiː əv hɛlθ ˈɪʃuz"
   },
   {
     "front": "for extended periods of time",
     "meaning": "長時間にわたって",
-    "ipa": "fɚ ɪkˈstɛndəd ˈpɪɹiədz əv taɪm"
+    "ipa": "fər ikˈstendəd ˈpiriədz əv taim",
+    "sourceIpa": "fɚ ɪkˈstɛndəd ˈpɪɹiədz əv taɪm"
   },
   {
     "front": "for those with frequent shopper membership cards",
     "meaning": "お得意様会員カードを持つ人向けの",
-    "ipa": "fɚ ðoʊz wɪð ˈfɹiːkwənt ˈʃɑːpɚ ˈmɛmbɚˌʃɪp kɑːɹdz"
+    "ipa": "fər ðouz wið ˈfriːkwənt ˈʃɑːpər ˈmembərˌʃip kɑːrdz",
+    "sourceIpa": "fɚ ðoʊz wɪð ˈfɹiːkwənt ˈʃɑːpɚ ˈmɛmbɚˌʃɪp kɑːɹdz"
   },
   {
     "front": "on behalf of the fundraising team",
     "meaning": "資金集めチームを代表して",
-    "ipa": "ɑːn bɪˈhæf əv ðə ˈfʌnˌdɹeɪsɪŋ tiːm"
+    "ipa": "ɑːn biˈhæf əv ðə ˈfʌnˌdreisiŋ tiːm",
+    "sourceIpa": "ɑːn bɪˈhæf əv ðə ˈfʌnˌdɹeɪsɪŋ tiːm"
   }
 ]

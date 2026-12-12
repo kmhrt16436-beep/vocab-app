@@ -15,11 +15,15 @@ with sync_playwright() as pw:
   if path.endswith('cmudict-ipa.json'):fetches.append(r.request.url);r.fulfill(json=full)
   else:r.fulfill(content_type='text/html',body=(ROOT/'index.html').read_text())
  ctx.route(BASE+'**',serve);p=ctx.new_page();p.on('pageerror',lambda e:errors.append(str(e)));p.goto(BASE)
- values=p.evaluate('rows=>rows.map(r=>({front:r[0],meaning:r[1],ipa:englishIpa(r[0],r[1])}))',rows)
+ values=p.evaluate('rows=>rows.map(r=>({front:r[0],meaning:r[1],ipa:englishPronunciation(r[0],r[1]),sourceIpa:englishIpa(r[0],r[1])}))',rows)
  assert len(values)==318 and all(r['ipa'] for r in values),[r for r in values if not r['ipa']]
  assert not fetches
+ assert all(not any(s in r['ipa'] for s in ['ɪ','ɛ','ʊ','ɹ','ɝ','ɚ','ɡ','tʃ','dʒ']) for r in values)
+ assert p.evaluate("linkagePronunciation('ɝː ɚ ɪ ɛ ʊ ɹ aɪ aʊ eɪ ɔɪ oʊ tʃ dʒ')")=='əːr ər i e u r ai au ei ɔi ou ʧ ʤ'
+ assert p.evaluate("englishPronunciation('accommodate')")=='əˈkɑːmədeit'
+ assert p.evaluate("englishPronunciation('transfer','動）送金する')")=='ˈtrænsfəːr'
  (ROOT/'study/english/pronunciation/card-pronunciations.json').write_text(json.dumps(values,ensure_ascii=False,indent=2)+'\n')
- for word,meaning,expected in [('buffet','名）ビュッフェ形式の食事','bəˈfeɪ'),('transfer','動）送金する','trænsˈfɝː'),('record','名）記録','ˈɹɛkɚd'),('record','動）記録する','ɹɪˈkɔːɹd'),('lead','名）鉛','lɛd'),('read','動）読んだ（過去形）','ɹɛd')]:
+ for word,meaning,expected in [('buffet','名）ビュッフェ形式の食事','bəˈfeɪ'),('transfer','動）送金する','ˈtrænsfɝː'),('record','名）記録','ˈɹɛkɚd'),('record','動）記録する','ɹɪˈkɔːɹd'),('lead','名）鉛','lɛd'),('read','動）読んだ（過去形）','ɹɛd')]:
   assert p.evaluate('x=>englishIpa(x[0],x[1])',[word,meaning])==expected
  assert '〈A〉' in p.evaluate("englishIpa('invite A to do')")
  assert '〈人〉' in p.evaluate("englishIpa('put 人 on hold')")

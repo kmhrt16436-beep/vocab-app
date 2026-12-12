@@ -1,6 +1,6 @@
 // Broad American IPA. Only a static dictionary is fetched; card text is never sent.
 const IPA_READINGS={
- 'implement':{noun:'ˈɪmpləmənt',verb:'ˈɪmplɪmɛnt'},'transfer':{noun:'ˈtrænsfɝː',verb:'trænsˈfɝː'},'record':{noun:'ˈɹɛkɚd',verb:'ɹɪˈkɔːɹd'},'present':{noun:'ˈpɹɛzənt',adjective:'ˈpɹɛzənt',verb:'pɹɪˈzɛnt'},
+ 'implement':{noun:'ˈɪmpləmənt',verb:'ˈɪmpləmɛnt'},'transfer':{noun:'ˈtrænsfɝː',verb:'ˈtrænsfɝː'},'record':{noun:'ˈɹɛkɚd',verb:'ɹɪˈkɔːɹd'},'present':{noun:'ˈpɹɛzənt',adjective:'ˈpɹɛzənt',verb:'pɹɪˈzɛnt'},
  'object':{noun:'ˈɑːbdʒɛkt',verb:'əbˈdʒɛkt'},'permit':{noun:'ˈpɝːmɪt',verb:'pɚˈmɪt'},'produce':{noun:'ˈpɹoʊduːs',verb:'pɹəˈduːs'},
  'conduct':{noun:'ˈkɑːndʌkt',verb:'kənˈdʌkt'},'content':{noun:'ˈkɑːntɛnt',adjective:'kənˈtɛnt'},'contract':{noun:'ˈkɑːntɹækt',verb:'kənˈtɹækt'},
  'project':{noun:'ˈpɹɑːdʒɛkt',verb:'pɹəˈdʒɛkt'},'progress':{noun:'ˈpɹɑːɡɹɛs',verb:'pɹəˈɡɹɛs'},'refuse':{noun:'ˈɹɛfjuːs',verb:'ɹɪˈfjuːz'},
@@ -22,7 +22,7 @@ function ipaWord(word,front,meaning,lexicon){
  }
  if(key==='record'&&/track record/i.test(front))return 'ˈɹɛkɚd';
  if(key==='close'&&/close to home/i.test(front))return 'kloʊs';
- const values=lexicon[key]||IPA_STARTER[key];return values?(single?[...new Set(values)].join(' ｜ '):values[0]):null;
+ const values=IPA_STARTER[key]||lexicon[key];return values?(single?[...new Set(values)].join(' ｜ '):values[0]):null;
 }
 function englishIpa(front,meaning='',lexicon=fullIpaDictionary||IPA_STARTER){
  const text=ipaKey(front);if(!/[A-Za-z]/.test(text)||/[0-9]/.test(text))return null;const tokens=text.match(/-ing\b|-minded\b|[A-Za-z]+(?:'[A-Za-z]+)?|\.{3}|…|[~～]|[^\x00-\x7F\s]+|[\/()[\]+]/g)||[];
@@ -36,9 +36,16 @@ function englishIpa(front,meaning='',lexicon=fullIpaDictionary||IPA_STARTER){
  });
  return missing||!parts.length?null:parts.join(' ').replace(/\( /g,'(').replace(/ \)/g,')').replace(/\[ /g,'[').replace(/ \]/g,']');
 }
+// Match the learning-symbol inventory at basic.linkage-club.com/hatuonkigo.
+// Keep American post-vocalic r: this changes notation, not the selected accent.
+function linkagePronunciation(ipa){
+ if(!ipa)return null;
+ return ipa.replace(/ɝː|ɝ|ɚ|aɪ|aʊ|eɪ|ɔɪ|oʊ|tʃ|dʒ|ɪ|ɛ|ʊ|ɹ|ɡ/g,s=>({'ɝː':'əːr','ɝ':'əːr','ɚ':'ər','aɪ':'ai','aʊ':'au','eɪ':'ei','ɔɪ':'ɔi','oʊ':'ou','tʃ':'ʧ','dʒ':'ʤ','ɪ':'i','ɛ':'e','ʊ':'u','ɹ':'r','ɡ':'g'}[s]));
+}
+function englishPronunciation(front,meaning='',lexicon=fullIpaDictionary||IPA_STARTER){return linkagePronunciation(englishIpa(front,meaning,lexicon))}
 function updatePronunciationNode(node){
- const value=englishIpa(node.dataset.front,node.dataset.meaning);
- node.textContent=value?'/'+value+'/':ipaDictionaryFailed?'発音記号を取得できません。再接続後に確認できます。':fullIpaDictionary?'発音辞書に未収録':'発音記号を読み込み中…';
+ const value=englishPronunciation(node.dataset.front,node.dataset.meaning);
+ node.textContent=value?'['+value+']':ipaDictionaryFailed?'発音記号を取得できません。再接続後に確認できます。':fullIpaDictionary?'発音辞書に未収録':'発音記号を読み込み中…';
  if(!value&&!fullIpaDictionary&&!ipaDictionaryFailed)loadIpaDictionary();
 }
 function loadIpaDictionary(){
@@ -52,7 +59,7 @@ function loadIpaDictionary(){
 function appendPronunciation(parent,c){
  if(folderInfo(c.folderId).kind!=='vocabulary')return;
  const node=el('span','pronunciation');node.lang='en-fonipa';node.dataset.front=c.fields[0];node.dataset.meaning=c.fields[1];
- node.title='米語のIPA。熟語は各語の基本発音をつなげた表記です。〈A〉などは構文記号で、読む音ではありません。';node.setAttribute('aria-label','発音記号');
+ node.title='参考サイトに合わせた学習用の発音記号。米語のrは残します。熟語は各語の基本発音です。〈A〉などは構文記号です。';node.setAttribute('aria-label','発音記号');
  const heading=parent.querySelector('.word,.back-word,strong');if(heading)heading.after(node);else parent.append(node);updatePronunciationNode(node);
 }
 window.addEventListener('online',()=>{if(ipaDictionaryFailed){ipaDictionaryFailed=false;ipaDictionaryRequest=null;document.querySelectorAll('.pronunciation').forEach(updatePronunciationNode)}});

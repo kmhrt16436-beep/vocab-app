@@ -5,5 +5,15 @@
   "entries": 126054,
   "starterEntries": 488,
   "publishedCards": 318,
-  "notation": "Broad American IPA; lexical stress, rhotic vowels; phrase citation forms, not connected-speech transcription."
+  "notation": "Broad American IPA; lexical stress, rhotic vowels; phrase citation forms, not connected-speech transcription.",
+  "displayReference": "https://basic.linkage-club.com/hatuonkigo",
+  "displayReferenceChecked": "2026-12-12",
+  "wordChecks": [
+    "https://dictionary.cambridge.org/dictionary/english/accommodate",
+    "https://dictionary.cambridge.org/dictionary/english/implement",
+    "https://dictionary.cambridge.org/dictionary/english/transfer",
+    "https://dictionary.cambridge.org/dictionary/english/wheelbarrow",
+    "https://dictionary.cambridge.org/dictionary/english/generator",
+    "https://dictionary.cambridge.org/dictionary/english/corral"
+  ]
 }
