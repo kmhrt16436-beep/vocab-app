@@ -1,0 +1,9 @@
+{
+  "source": "https://github.com/cmusphinx/cmudict",
+  "sourceFile": "cmudict.dict",
+  "sourceSha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+  "entries": 126054,
+  "starterEntries": 488,
+  "publishedCards": 318,
+  "notation": "Broad American IPA; lexical stress, rhotic vowels; phrase citation forms, not connected-speech transcription."
+}
