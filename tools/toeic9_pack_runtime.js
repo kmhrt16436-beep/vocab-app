@@ -35,6 +35,7 @@ function combineToeic9Pack(input,pack,targetFolder){
  return {state:validate(next),added,updated,kept};
 }
 async function installRequestedToeic9Pack(){
+ if(new URLSearchParams(location.search).get('pack')==='environment-b')return installRequestedEnvironmentBPack();
  if(new URLSearchParams(location.search).get('pack')==='part7-score-book')return installRequestedScorePack();
  if(new URLSearchParams(location.search).get('organize')==='shinsoku-listening')return organizeShinsokuListening();
  if(new URLSearchParams(location.search).get('pack')!=='toeic9-part7'||requestedPackBusy)return;
