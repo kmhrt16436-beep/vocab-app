@@ -126,7 +126,7 @@ select{font:inherit;max-width:100%;width:100%;min-height:48px;padding:10px;borde
 <section id="study"><div class="toolbar"><span class="eyebrow">TODAY'S PRACTICE</span><span id="sessionType" class="badge"></span></div><div id="studyContent"></div></section>
 <section id="history" hidden aria-label="日ごとの学習履歴"><div class="toolbar"><h2>学習履歴</h2></div><label for="historyMonth">表示する月</label><select id="historyMonth"></select><p id="historySummary" class="history-summary" role="status"></p><div id="historyDays"></div><p class="muted history-note">同じ単語は1日1語。別の日に復習すると、その日も1語です。英語は「語」、ほかの教科は「枚」で表示します。</p><p class="muted history-note">機能追加前の履歴は、最終学習日や残っている進捗から復元できた分です。「復元分を含む」の日は実際より少ない場合があります。表示のない日の件数は分かりません。</p></section>
 <section id="cards" hidden><div class="toolbar"><h2>カード管理</h2><button id="addCard" class="primary">＋ 追加</button></div><div id="editor" class="panel" hidden><h3 id="editorTitle">カードを追加</h3><form id="cardForm"><label for="cardFolder">保存先フォルダ</label><select id="cardFolder"></select><label for="cardTags">タグ（複数可）</label><input id="cardTags" list="tagSuggestions" placeholder="例：過去問, 重点復習"><p class="muted">カンマ・読点で区切ります。同じカードの復習履歴は、どのタグで開いても共通です。</p><div id="sharedFoldersNote" class="muted"></div><div id="formFields"></div><div class="actions"><button type="button" id="cancelEdit">キャンセル</button><button type="submit" id="saveCardButton" class="primary">保存する</button></div></form></div><label for="search">単語・意味で検索</label><input id="search" type="search" placeholder="例：submit ／ 提出"><details id="bulkTags" class="panel"><summary>表示中のカードにタグを付ける</summary><p>このフォルダ・タグ・検索条件で表示しているカードが対象です。コピーは作りません。</p><label for="bulkTagInput">追加するタグ</label><input id="bulkTagInput" list="tagSuggestions" placeholder="例：過去問, 苦手"><button id="applyBulkTags">表示中のカードに追加</button><p id="bulkTagStatus" role="status"></p></details><div id="cardList"></div></section>
-<section id="data" hidden><div id="environmentBPanel" class="panel"><h2>環境B · 95枚</h2><p>給水・給湯・排水・排水処理・衛生器具・消火の6分野を「環境B」タグでまとめます。最優先・復習の分類と添付の図6枚を含みます。</p><button id="environmentBAdd" class="primary">「環境B」を追加する</button><p id="environmentBStatus" role="status"></p><button id="environmentBStudy" class="primary" hidden>「環境B」を学習する</button><button id="environmentBBackup">追加前のデータをJSONで保存</button></div><div id="scorePackPanel" class="panel" hidden><h2>Part7を全部読んでスコアを稼ぐ本 · 47枚</h2><p>英語内に同名タグで追加します。重複する表現は1枚にまとめ、既存カードの内容・画像・復習履歴を引き継ぎます。</p><p id="scorePackStatus" role="status"></p><button id="scorePackStudy" class="primary" hidden>このタグを学習する</button><button id="scorePackBackup">追加前のデータをJSONで保存</button></div><div id="shinsokuPanel" class="panel" hidden><h2>神速リスニングのタグ付け</h2><p>英語フォルダの「公式問題集9」以外のカードをまとめます。</p><p id="shinsokuStatus" role="status"></p><button id="shinsokuStudy" class="primary" hidden>「神速リスニング」を学習する</button></div><div id="toeic9PackPanel" class="panel" hidden><h2>公式問題集9 · 画像付き145語</h2><p>今回の記録した意味を①として優先し、「公式問題集9」タグで追加します。既存の英語カードのタグは変更しません。対応する同じ語があれば履歴を引き継ぎます。</p><p id="toeic9PackStatus" role="status"></p><button id="toeic9PackStudy" class="primary" hidden>「公式問題集9」を学習する</button><button id="toeic9PackBackup">追加前のデータをJSONで保存</button></div><div id="mobileSettingsHost"></div><div class="panel" id="installPanel"><h2>アプリとして使う</h2><p id="pwaStatus" role="status"></p><p id="pwaInstallGuide" class="muted">ホーム画面のアイコンから、アドレスバーのない専用画面で起動できます。インストールは無料です。</p><button id="installApp" class="primary" hidden>アプリをインストール</button><p id="pwaOfflineStatus" class="muted">一度オンラインで開いて準備が完了すれば、保存済みのカードはオフラインでも学習できます。直接追加した画像は端末内から表示できます。配布済み英語イラストは表示して保存された直近32枚まで利用できます。その他のURL画像・同期・メールログインには通信が必要です。</p><p id="pwaUpdateNotice" hidden>新しいバージョンがあります。学習の区切りで更新できます。</p><button id="updateApp" hidden>更新して再読み込み</button></div><div class="panel" id="folderPanel"><h2>学習フォルダ</h2><p class="muted">教科ごとにカードを分けられます。今あるカードは「英語」に引き継いでいます。</p><form id="folderForm"><label for="folderName">新しいフォルダ名</label><input id="folderName" maxlength="60" required placeholder="例：世界史・生物・資格試験"><label for="folderKind">カードの種類</label><select id="folderKind"><option value="general">その他の学習（問題・答え）</option><option value="vocabulary">英単語（英語・日本語訳）</option></select><button type="submit" class="primary" style="margin-top:12px">フォルダを作る</button></form><div id="folderList"></div><p class="muted">フォルダを削除した場合、中のカードは最初のフォルダへ移動します。カードと復習履歴は残ります。</p></div><datalist id="tagSuggestions"></datalist><div class="panel" id="tagPanel"><h2>タグとカードの共有</h2><p>熱・空気の総復習セットは自動分類します。「熱分野」142枚、「空気分野」156枚、「テスト用」218枚（過去問直結＋解法の基礎）。テスト用は分野タグと重複します。問題・答え・復習履歴はそのままです。</p><p>1枚に複数のタグを付けられます。たとえば「熱」「過去問」「重点復習」のどこから開いても、答えた結果と次回復習日は共通です。通常の出題は1枚につき1回、×だけは最後にもう一度です。</p><p>既存の同じ内容のカードは自動で1枚にまとめます。元のフォルダ名をタグに残し、元のどのフォルダからも学習できます。履歴は直近の復習を優先して引き継ぎます。答え・補足が違うカードは分けて残します。</p><div id="tagList"></div><button id="downloadTagBackup">タグ対応前のデータをJSONで保存</button><p id="tagBackupStatus" class="muted" role="status"></p><p class="muted">カードの編集、CSV取り込み、またはカード管理の「表示中のカードにタグを付ける」から追加できます。タグを外してもカードと復習履歴は残ります。</p></div><div class="panel" id="cloudPanel">
+<section id="data" hidden><div id="environmentBPanel" class="panel"><h2>環境B · 95枚</h2><p>給水・給湯・排水・排水処理・衛生器具・消火の6単元を「環境B」フォルダにまとめ、単元タグで分類します。最優先・復習の分類と添付の図6枚を含みます。</p><button id="environmentBAdd" class="primary">「環境B」フォルダを追加する</button><p id="environmentBStatus" role="status"></p><button id="environmentBStudy" class="primary" hidden>「環境B」を学習する</button><button id="environmentBBackup">追加前のデータをJSONで保存</button></div><div id="scorePackPanel" class="panel" hidden><h2>Part7を全部読んでスコアを稼ぐ本 · 47枚</h2><p>英語内に同名タグで追加します。重複する表現は1枚にまとめ、既存カードの内容・画像・復習履歴を引き継ぎます。</p><p id="scorePackStatus" role="status"></p><button id="scorePackStudy" class="primary" hidden>このタグを学習する</button><button id="scorePackBackup">追加前のデータをJSONで保存</button></div><div id="shinsokuPanel" class="panel" hidden><h2>神速リスニングのタグ付け</h2><p>英語フォルダの「公式問題集9」以外のカードをまとめます。</p><p id="shinsokuStatus" role="status"></p><button id="shinsokuStudy" class="primary" hidden>「神速リスニング」を学習する</button></div><div id="toeic9PackPanel" class="panel" hidden><h2>公式問題集9 · 画像付き145語</h2><p>今回の記録した意味を①として優先し、「公式問題集9」タグで追加します。既存の英語カードのタグは変更しません。対応する同じ語があれば履歴を引き継ぎます。</p><p id="toeic9PackStatus" role="status"></p><button id="toeic9PackStudy" class="primary" hidden>「公式問題集9」を学習する</button><button id="toeic9PackBackup">追加前のデータをJSONで保存</button></div><div id="mobileSettingsHost"></div><div class="panel" id="installPanel"><h2>アプリとして使う</h2><p id="pwaStatus" role="status"></p><p id="pwaInstallGuide" class="muted">ホーム画面のアイコンから、アドレスバーのない専用画面で起動できます。インストールは無料です。</p><button id="installApp" class="primary" hidden>アプリをインストール</button><p id="pwaOfflineStatus" class="muted">一度オンラインで開いて準備が完了すれば、保存済みのカードはオフラインでも学習できます。直接追加した画像は端末内から表示できます。配布済み英語イラストは表示して保存された直近32枚まで利用できます。その他のURL画像・同期・メールログインには通信が必要です。</p><p id="pwaUpdateNotice" hidden>新しいバージョンがあります。学習の区切りで更新できます。</p><button id="updateApp" hidden>更新して再読み込み</button></div><div class="panel" id="folderPanel"><h2>学習フォルダ</h2><p class="muted">教科ごとにカードを分けられます。今あるカードは「英語」に引き継いでいます。</p><form id="folderForm"><label for="folderName">新しいフォルダ名</label><input id="folderName" maxlength="60" required placeholder="例：世界史・生物・資格試験"><label for="folderKind">カードの種類</label><select id="folderKind"><option value="general">その他の学習（問題・答え）</option><option value="vocabulary">英単語（英語・日本語訳）</option></select><button type="submit" class="primary" style="margin-top:12px">フォルダを作る</button></form><div id="folderList"></div><p class="muted">フォルダを削除した場合、中のカードは最初のフォルダへ移動します。カードと復習履歴は残ります。</p></div><datalist id="tagSuggestions"></datalist><div class="panel" id="tagPanel"><h2>タグとカードの共有</h2><p>熱・空気の総復習セットは自動分類します。「熱分野」142枚、「空気分野」156枚、「テスト用」218枚（過去問直結＋解法の基礎）。テスト用は分野タグと重複します。問題・答え・復習履歴はそのままです。</p><p>1枚に複数のタグを付けられます。たとえば「熱」「過去問」「重点復習」のどこから開いても、答えた結果と次回復習日は共通です。通常の出題は1枚につき1回、×だけは最後にもう一度です。</p><p>既存の同じ内容のカードは自動で1枚にまとめます。元のフォルダ名をタグに残し、元のどのフォルダからも学習できます。履歴は直近の復習を優先して引き継ぎます。答え・補足が違うカードは分けて残します。</p><div id="tagList"></div><button id="downloadTagBackup">タグ対応前のデータをJSONで保存</button><p id="tagBackupStatus" class="muted" role="status"></p><p class="muted">カードの編集、CSV取り込み、またはカード管理の「表示中のカードにタグを付ける」から追加できます。タグを外してもカードと復習履歴は残ります。</p></div><div class="panel" id="cloudPanel">
 <h2>メールでログイン・端末間同期</h2>
 <p class="muted">同じメールアドレスでログインすると、カード・復習予定・今日の進捗を共有できます。</p>
 <details id="cloudSettings"><summary>初回の接続設定</summary><p class="muted">管理者から案内されたSupabaseの接続情報を入力します。この端末に保存されます。</p><label for="cloudUrl">Project URL</label><input id="cloudUrl" type="url" placeholder="https://xxxxx.supabase.co" autocomplete="off"><label for="cloudKey">Publishable key（公開キー）</label><input id="cloudKey" type="text" placeholder="sb_publishable_… または anon キー" autocomplete="off"><p class="muted">公開用キーのみ使用してください。service_role・secretキーは入力しないでください。</p><button id="saveCloudConfig">接続設定を保存</button></details>
@@ -422,6 +422,7 @@ function applyStudyTagPreset(c){
 }
 function readStoredState(text,key){
  const raw=JSON.parse(text);
+ if(environmentBLayoutPending(raw)){try{const backupKey=key+':before-environment-b-layout';if(!localStorage.getItem(backupKey))localStorage.setItem(backupKey,text)}catch(e){throw Error('環境Bの整理前のバックアップを保存できません。')}}
  if(raw.version<4){try{const backupKey=key+':before-tags';if(!localStorage.getItem(backupKey))localStorage.setItem(backupKey,text)}catch(e){throw Error('タグ移行前のバックアップを保存できません。JSONを保存してから再度お試しください。')}}
  return validate(raw);
 }
@@ -540,6 +541,34 @@ function renderLearningHistory(){
 $('historyMonth').onchange=e=>{selectedHistoryMonth=e.target.value;renderLearningHistory()};
 
 // END LEARNING_HISTORY
+// BEGIN ENVIRONMENT_B_LAYOUT
+// Move the previously split Environment B set without creating or reviewing any cards.
+const ENV_B_LAYOUT_PRESET='environment-b-layout-v2';
+const ENV_B_UNIT_NAMES=['給水設備','給湯設備','排水設備','排水処理設備','衛生器具設備','消火設備'];
+function environmentBLayoutCards(input){
+ const folders=input.folders||[],general=new Set(folders.filter(f=>!f.deleted&&f.kind==='general').map(f=>f.id)),legacy=new Set(folders.filter(f=>!f.deleted&&f.kind==='general'&&ENV_B_UNIT_NAMES.some(n=>f.name==='環境B・'+n)).map(f=>f.id));
+ return {legacy,cards:(input.cards||[]).filter(c=>general.has(c.folderId)&&([c.folderId,...(c.sharedFolderIds||[])].some(id=>legacy.has(id))||(!(c.tagPresets||[]).includes(ENV_B_LAYOUT_PRESET)&&((c.tags||[]).includes('環境B')||(c.tagPresets||[]).includes('environment-b-v1')||[c.id,...(c.mergedIds||[])].some(id=>/^envb26-\d{3}$/.test(id))))))};
+}
+function environmentBLayoutPending(input){return environmentBLayoutCards(input||{}).cards.length>0}
+function environmentBSourceUnit(c){
+ const id=[c.id,...c.mergedIds].find(id=>/^envb26-\d{3}$/.test(id));if(!id)return '';
+ const n=Number(id.slice(-3));return n<26?ENV_B_UNIT_NAMES[0]:n<32?ENV_B_UNIT_NAMES[1]:n<55?ENV_B_UNIT_NAMES[2]:n<70?ENV_B_UNIT_NAMES[3]:n<78?ENV_B_UNIT_NAMES[4]:n<95?ENV_B_UNIT_NAMES[5]:'';
+}
+function applyEnvironmentBLayout(input,ensure=false){
+ const {legacy,cards}=environmentBLayoutCards(input);if(!cards.length&&!ensure)return null;
+ let target=input.folders.find(f=>!f.deleted&&f.kind==='general'&&f.name==='環境B');
+ if(!target){let id='environment-b',n=1;while(input.folders.some(f=>f.id===id))id='environment-b-'+n++;target={id,name:'環境B',kind:'general',deleted:false};input.folders.push(target)}
+ for(const c of cards){
+  const unitTags=[...new Set([environmentBSourceUnit(c),...[c.folderId,...c.sharedFolderIds].map(id=>input.folders.find(f=>f.id===id)).filter(f=>f&&legacy.has(f.id)).map(f=>f.name.slice(4))])].filter(Boolean);
+  const shared=c.sharedFolderIds.filter(id=>id!==target.id&&!legacy.has(id));if(c.folderId!==target.id&&!legacy.has(c.folderId))shared.push(c.folderId);
+  c.folderId=target.id;c.sharedFolderIds=validateStringSet(shared,'共有フォルダ');c.tags=validateTags([...c.tags.filter(t=>t!=='環境B'),...unitTags]);c.tagPresets=validateStringSet([...c.tagPresets,ENV_B_LAYOUT_PRESET],'分類の適用履歴');
+ }
+ for(const f of input.folders)if(legacy.has(f.id)&&!input.cards.some(c=>c.folderId===f.id||c.sharedFolderIds.includes(f.id)))f.deleted=true;
+ const oldDone=[...legacy].reduce((n,id)=>n+(input.session.doneByFolder?.[id]||0),0),reviewed=input.cards.filter(c=>c.folderId===target.id||c.sharedFolderIds.includes(target.id)).reduce((n,c)=>n+(input.session.reviewCounts?.[c.id]||0),0);
+ input.session.doneByFolder??={};input.session.doneByFolder[target.id]=Math.max(input.session.doneByFolder[target.id]||0,oldDone,reviewed);return target;
+}
+
+// END ENVIRONMENT_B_LAYOUT
 function validate(raw){
  if(!raw||![1,2,3,4].includes(raw.version)||!Array.isArray(raw.cards)||!raw.session||(raw.version>=3&&!Array.isArray(raw.folders)))throw Error('対応するJSON形式ではありません。');
  const folderIds=new Set(),folders=(raw.folders===undefined?[defaultFolder()]:raw.folders);
@@ -558,7 +587,7 @@ function validate(raw){
  if(raw.settings!==undefined&&(!raw.settings||!['adaptive','fixed'].includes(raw.settings.scheduler)||(raw.settings.order!==undefined&&!['random','memory'].includes(raw.settings.order))))throw Error('復習方式が不正です。');
  const reviewCounts=validateCounts(q.reviewCounts,'カード別の進捗');
  const result=coalesceCards({version:4,folders:normalizedFolders,settings:{scheduler:raw.settings?.scheduler||'adaptive',order:raw.settings?.order||'random'},cards,session:{date:q.date,queue,done:q.done,doneByFolder,reviewCounts}});
- for(const c of result.cards)applyStudyTagPreset(c);result.learningHistory=collectLearningHistory({...result,learningHistory:raw.learningHistory});return result;
+ for(const c of result.cards)applyStudyTagPreset(c);applyEnvironmentBLayout(result);result.learningHistory=collectLearningHistory({...result,learningHistory:raw.learningHistory});return result;
 }
 // R(t)=0.9^(t/S)。Sは推定記憶度が90%になる日数（個人内の目安）。
 const RETENTION_TARGET=0.9,MAX_REVIEW_DAYS=60;
@@ -647,6 +676,8 @@ function folderOptions(select,value,all=false){const actual=(all&&value===ALL_FO
 function selectFolder(id){activeFolder=id===ALL_FOLDERS||liveFolders().some(f=>f.id===id)?id:DEFAULT_FOLDER;try{localStorage.setItem(FOLDER_VIEW_KEY,activeFolder)}catch(e){}$('csvFolder').value=activeFolder===ALL_FOLDERS?DEFAULT_FOLDER:activeFolder;revealed=false;render()}
 function updateCsvLabels(){const id=$('csvFolder').value;$('csvColumnOrder').textContent=labelsFor(id).join(',');$('csvColumns').textContent=`「${folderInfo(id).name}」へ追加します。表面と①は必須です。`;$('csv').placeholder=folderInfo(id).kind==='general'?'フランス革命が始まった年は？,1789年,,関連：人権宣言,,,🏰 民衆が牢獄の前に集まっている。':'submit,動）提出する,動）従う,派）名）submission：提出,Please submit the report.,報告書を提出してください。,📄 書類を提出する。'}
 function renderFolders(){
+ const env=state.folders.find(f=>!f.deleted&&f.kind==='general'&&f.name==='環境B'),old=state.folders.find(f=>f.id===activeFolder&&f.kind==='general'&&ENV_B_UNIT_NAMES.some(n=>f.name==='環境B・'+n));
+ if(env&&(old||activeTag==='環境B')){activeFolder=env.id;if(activeTag==='環境B')activeTag='';localStorage.setItem(FOLDER_VIEW_KEY,activeFolder);localStorage.setItem(TAG_VIEW_KEY,activeTag)}
  if(activeFolder!==ALL_FOLDERS&&!liveFolders().some(f=>f.id===activeFolder))activeFolder=DEFAULT_FOLDER;
  folderOptions($('folderSelect'),activeFolder,true);$('sidebarAdd').textContent=activeFolder!==ALL_FOLDERS&&folderInfo(activeFolder).kind==='general'?'＋ カードを登録':'＋ 単語を登録';$('search').placeholder=activeFolder!==ALL_FOLDERS&&folderInfo(activeFolder).kind==='general'?'例：フランス革命 ／ 1789':'例：submit ／ 提出';
  folderOptions($('csvFolder'),$('csvFolder').value||activeFolder);updateCsvLabels();
@@ -966,7 +997,7 @@ async function readCloud(preferCached=false){
   if(!rows.length)return null;
   if(!Number.isSafeInteger(rows[0].revision)||rows[0].revision<1)throw Error('クラウドの版番号が不正です。');
   const epoch=cloudEpoch,owner=cloudLocalKey(cloudAuth.user.id),payload=await importCardImages(rows[0].payload,owner);if(epoch!==cloudEpoch)throw Error('接続状態が変更されました。');
-  return {revision:rows[0].revision,needsUpgrade:rows[0].payload?.version!==4||!rows[0].payload?.learningHistory||studyTagPresetPending(rows[0].payload)||relatedWordPosPending(rows[0].payload)||englishSceneExamplesPending(rows[0].payload),payload:readStoredState(JSON.stringify(payload),owner)};
+  return {revision:rows[0].revision,needsUpgrade:rows[0].payload?.version!==4||!rows[0].payload?.learningHistory||environmentBLayoutPending(rows[0].payload)||studyTagPresetPending(rows[0].payload)||relatedWordPosPending(rows[0].payload)||englishSceneExamplesPending(rows[0].payload),payload:readStoredState(JSON.stringify(payload),owner)};
 }
 async function writeCloud(revision,snapshot){
   const epoch=cloudEpoch,owner=imageOwner(),payload=await exportCardImages(JSON.parse(snapshot),owner);if(epoch!==cloudEpoch||owner!==imageOwner())throw Error('接続状態が変更されました。');
@@ -1201,23 +1232,19 @@ function validateEnvironmentBPack(pack){
  return pack;
 }
 function combineEnvironmentBPack(input,pack){
- validateEnvironmentBPack(pack);const next=validate(JSON.parse(JSON.stringify(input))),folders=new Map();let added=0,reused=0,kept=0;
- for(const source of pack.folders){
-  let target=next.folders.find(f=>!f.deleted&&f.kind==='general'&&f.id===source.id&&f.name===source.name)||next.folders.find(f=>!f.deleted&&f.kind==='general'&&f.name===source.name);
-  if(!target){target={...source,id:next.folders.some(f=>f.id===source.id)?uid():source.id};next.folders.push(target)}folders.set(source.id,target.id);
- }
+ validateEnvironmentBPack(pack);const next=validate(JSON.parse(JSON.stringify(input))),folder=applyEnvironmentBLayout(next,true);let added=0,reused=0,kept=0;
  const norm=s=>s.normalize('NFKC').trim();
  for(const row of pack.cards){
-  const target=folders.get(row.folderId);let existing=next.cards.find(c=>c.id===row.id||c.mergedIds.includes(row.id));
+  const target=folder.id;let existing=next.cards.find(c=>c.id===row.id||c.mergedIds.includes(row.id));
   if(existing&&next.folders.find(f=>f.id===existing.folderId)?.kind!=='general')throw Error('同じIDが別の教科で使われているため、追加を停止しました。');
   if(!existing)existing=next.cards.filter(c=>next.folders.find(f=>f.id===c.folderId)?.kind==='general'&&norm(c.fields[0])===norm(row.fields[0])&&norm(c.fields[1])===norm(row.fields[1])).sort((a,b)=>Number(b.folderId===target)-Number(a.folderId===target)||b.memory.reviews-a.memory.reviews||a.id.localeCompare(b.id))[0];
   if(existing){
    if(existing.id!==row.id)existing.mergedIds=validateStringSet([...existing.mergedIds,row.id],'統合元ID');
-   existing.tags=validateTags([...existing.tags,...row.tags,ENV_B_PACK_TAG]);if(existing.folderId!==target)existing.sharedFolderIds=validateStringSet([...existing.sharedFolderIds,target],'共有フォルダ');
+   existing.tags=validateTags([...existing.tags,...row.tags.filter(t=>t!==ENV_B_PACK_TAG)]);if(existing.folderId!==target)existing.sharedFolderIds=validateStringSet([...existing.sharedFolderIds,target],'共有フォルダ');
    if(existing.tagPresets.includes(ENV_B_PACK_ID)){kept++;continue}
-   if(!existing.fields[6]&&row.fields[6])existing.fields[6]=row.fields[6];existing.tagPresets=validateStringSet([...existing.tagPresets,ENV_B_PACK_ID],'セットの適用履歴');reused++;
+   if(!existing.fields[6]&&row.fields[6])existing.fields[6]=row.fields[6];existing.tagPresets=validateStringSet([...existing.tagPresets,ENV_B_PACK_ID,ENV_B_LAYOUT_PRESET],'セットの適用履歴');reused++;
   }else{
-   const c=card([...row.fields],target);c.id=row.id;c.tags=validateTags([...row.tags,ENV_B_PACK_TAG]);c.tagPresets=[ENV_B_PACK_ID];next.cards.push(c);next.session.queue.push({id:c.id,retry:false});added++;
+   const c=card([...row.fields],target);c.id=row.id;c.tags=validateTags([...row.tags.filter(t=>t!==ENV_B_PACK_TAG)]);c.tagPresets=[ENV_B_PACK_ID,ENV_B_LAYOUT_PRESET];next.cards.push(c);next.session.queue.push({id:c.id,retry:false});added++;
   }
  }
  return {state:validate(next),added,reused,kept};
@@ -1234,14 +1261,14 @@ async function installRequestedEnvironmentBPack(){
   try{const response=await fetch('./study/environment-b/cards.json',{cache:'no-cache',signal:controller.signal});if(!response.ok)throw Error('セットを取得できませんでした。');pack=validateEnvironmentBPack(await response.json())}finally{clearTimeout(timeout)}
   if(owner!==activeStorageKey||epoch!==cloudEpoch)throw Error('アカウントが変わったため追加を停止しました。');
   syncDay();const before=JSON.stringify(state),backup=owner+':before-pack:'+ENV_B_PACK_ID;if(!localStorage.getItem(backup))localStorage.setItem(backup,before);
-  const result=combineEnvironmentBPack(state,pack);localStorage.setItem(owner,JSON.stringify(result.state));state=result.state;activeFolder=ALL_FOLDERS;activeTag=ENV_B_PACK_TAG;localStorage.setItem(FOLDER_VIEW_KEY,activeFolder);localStorage.setItem(TAG_VIEW_KEY,activeTag);revealed=false;orderStudyQueue();persist();render();
+  const result=combineEnvironmentBPack(state,pack);localStorage.setItem(owner,JSON.stringify(result.state));state=result.state;activeFolder=state.folders.find(f=>!f.deleted&&f.kind==='general'&&f.name==='環境B').id;activeTag='';localStorage.setItem(FOLDER_VIEW_KEY,activeFolder);localStorage.setItem(TAG_VIEW_KEY,activeTag);revealed=false;orderStudyQueue();persist();render();
   const url=new URL(location.href);url.searchParams.delete('pack');history.replaceState(null,'',url.pathname+url.search+url.hash);
-  environmentBMessage(`「環境B」タグに追加しました。新規${result.added}枚・既存カードを再利用${result.reused}枚・登録済み${result.kept}枚。`);$('environmentBStudy').hidden=false;if(cloudReady)await syncCloud();
+  environmentBMessage(`「環境B」フォルダに追加しました。新規${result.added}枚・既存カードを再利用${result.reused}枚・登録済み${result.kept}枚。`);$('environmentBStudy').hidden=false;if(cloudReady)await syncCloud();
  }catch(e){environmentBMessage('追加できませんでした：'+e.message+' 接続後にもう一度追加してください。',true)}
  finally{environmentBPackBusy=false}
 }
 $('environmentBAdd').onclick=()=>{const url=new URL(location.href);url.searchParams.set('pack','environment-b');history.replaceState(null,'',url.pathname+url.search+url.hash);installRequestedEnvironmentBPack()};
-$('environmentBStudy').onclick=()=>{activeFolder=ALL_FOLDERS;activeTag=ENV_B_PACK_TAG;localStorage.setItem(FOLDER_VIEW_KEY,activeFolder);localStorage.setItem(TAG_VIEW_KEY,activeTag);tab('study')};
+$('environmentBStudy').onclick=()=>{const folder=state.folders.find(f=>!f.deleted&&f.kind==='general'&&f.name==='環境B');if(folder){activeTag='';localStorage.setItem(TAG_VIEW_KEY,'');selectFolder(folder.id);tab('study')}};
 $('environmentBBackup').onclick=async()=>{const raw=localStorage.getItem(activeStorageKey+':before-pack:'+ENV_B_PACK_ID);if(!raw){environmentBMessage('この端末には追加前のバックアップがありません。',true);return}try{const payload=await exportCardImages(JSON.parse(raw),activeStorageKey),blob=new Blob([JSON.stringify(payload)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='before-environment-b.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}catch(e){environmentBMessage('バックアップを保存できません：'+e.message,true)}};
 window.addEventListener('online',installRequestedEnvironmentBPack);
 

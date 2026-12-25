@@ -31,15 +31,15 @@ with sync_playwright() as pw:
  p.goto(BASE+'?pack=environment-b');p.wait_for_function("!environmentBPackBusy&&!location.search.includes('pack=')&&state.cards.length===97")
  result=p.evaluate('state');c=next(c for c in result['cards'] if c['id']=='my-water' or 'my-water' in c['mergedIds']);old=before['cards'][0]
  for key in ['fields','memory','stage','due']:assert c[key]==old[key],key
- assert set(c['tags'])=={'環境B','最優先','給水設備','大切'} and 'envb26-000' in [c['id'],*c['mergedIds']]
+ assert set(c['tags'])=={'最優先','給水設備','大切'} and 'envb26-000' in [c['id'],*c['mergedIds']]
  assert [c for c in result['cards'] if c['id'] in ['english-same-front','other']]==before['cards'][1:]
  assert result['learningHistory']==p.evaluate('x=>normalizeLearningHistory(x,state.cards)',before['learningHistory'])
- assert len([c for c in result['cards'] if '環境B' in c['tags']])==95
+ assert len([c for c in result['cards'] if 'environment-b-v1' in c['tagPresets']])==95
  assert all(c['due']==p.evaluate('today()') for c in result['cards'] if c['id'].startswith('envb26-') and 'my-water' not in c['mergedIds'])
  assert len(result['session']['queue'])==94
- assert sum(f['kind']=='general' and f['name'].startswith('環境B・') for f in result['folders'])==6
+ assert sum(not f['deleted'] and f['kind']=='general' and f['name']=='環境B' for f in result['folders'])==1
  assert next(f for f in result['folders'] if f['id']=='envb2')['name']=='既存の別教科'
- assert p.locator('#tagSelect').input_value()=='環境B' and p.locator('#folderSelect').input_value()=='*'
+ assert p.locator('#tagSelect').input_value()=='' and p.locator('#folderSelect').input_value()==next(f['id'] for f in result['folders'] if f['name']=='環境B')
  assert p.evaluate("JSON.parse(localStorage.getItem(activeStorageKey+':before-pack:'+ENV_B_PACK_ID))")==before
  p.locator('#environmentBStudy').click();assert p.evaluate('selectedCards().length')==95
  assert p.locator('#studyContent .pronunciation').count()==0
@@ -59,7 +59,7 @@ with sync_playwright() as pw:
  remote=copy.deepcopy(before);remote['cards'][0]['fields'][6]='自分の図';backend.update(revision=3,payload=remote)
  p2=page();p2.add_init_script("localStorage.setItem('daily-words-v1:cloud-config',JSON.stringify({url:'https://test.supabase.co',key:'sb_publishable_test_public_key_12345'}));localStorage.setItem('daily-words-v1:cloud-auth',JSON.stringify({access_token:'user-a',refresh_token:'refresh-a',user:{id:'user-a',email:'test@example.com'}}));")
  p2.goto(BASE+'?pack=environment-b');p2.wait_for_function("cloudReady&&!cloudBusy&&!environmentBPackBusy&&!location.search.includes('pack=')&&state.cards.length===97")
- assert sum('環境B' in c['tags'] for c in backend['payload']['cards'])==95
+ assert sum('environment-b-v1' in c['tagPresets'] for c in backend['payload']['cards'])==95
  assert next(c for c in backend['payload']['cards'] if c['id']=='my-water' or 'my-water' in c['mergedIds'])['memory']==old['memory']
  count=len(writes);p2.evaluate('clearTimeout(cloudTimer);syncCloud()');assert len(writes)==count
  # Account switch during download must stop safely without copying data.
@@ -68,4 +68,4 @@ with sync_playwright() as pw:
  assert p3.evaluate('state.cards.length')==5
  assert 'アカウントが変わった' in p3.locator('#environmentBStatus').inner_text()
  assert not errors,errors;b.close()
- print('PASS: 95 original cards, six image hashes/folders, category/priority tags, today scheduling, existing notes/photos/history retained, no English changes, ID conflicts safe, repeat/Add idempotence, cloud save once, account isolation, mobile/desktop images.')
+ print('PASS: 95 original cards, six image hashes, single folder/unit tags, category/priority tags, today scheduling, existing notes/photos/history retained, no English changes, ID conflicts safe, repeat/Add idempotence, cloud save once, account isolation, mobile/desktop images.')
