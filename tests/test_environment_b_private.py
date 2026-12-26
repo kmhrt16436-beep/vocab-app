@@ -13,6 +13,7 @@ from playwright.sync_api import sync_playwright
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 'https://private-envb.test/'
 backend, writes, errors, material_requests = {}, [], [], []
+sync_control = {'hold_next_read': False, 'held': None, 'offline': set()}
 pack = {'version': 1, 'type': 'environment-b-private-pack',
         'id': 'environment-b-private-textbook-v1', 'title': '環境B',
         'cards': [], 'images': {}}
@@ -51,6 +52,12 @@ def cloud(route):
     owner = route.request.headers.get('authorization', '').removeprefix('Bearer ')
     path = urlsplit(route.request.url).path
     if path == '/rest/v1/word_progress':
+        if sync_control['hold_next_read']:
+            sync_control.update(hold_next_read=False, held=route)
+            return
+        if owner in sync_control['offline']:
+            route.abort('failed')
+            return
         route.fulfill(json=[backend[owner]] if owner in backend else [])
     elif path == '/rest/v1/rpc/save_word_progress':
         body = route.request.post_data_json
@@ -102,7 +109,19 @@ with sync_playwright() as pw:
       state.cards.find(c=>c.id==='envb26-001').fields[6]=await putCardImage(await new Promise(r=>canvas.toBlob(r)),imageOwner());
       persist();await syncCloud();return JSON.parse(JSON.stringify(state))
     }""")
+    # A mobile file picker may trigger foreground auto-sync before its change event.
+    # Keep that sync pending while selecting the file, then continue without reselecting.
+    sync_control['hold_next_read'] = True
+    p.evaluate('void syncCloud()')
+    p.wait_for_function('cloudBusy')
+    assert sync_control['held'] is not None
     p.locator('#environmentBFile').set_input_files({'name': 'private.json', 'mimeType': 'application/json', 'buffer': json.dumps(pack, ensure_ascii=False).encode()})
+    assert '同期の完了を待っています' in p.locator('#environmentBStatus').inner_text(), p.locator('#environmentBStatus').inner_text()
+    assert p.evaluate('privateEnvironmentBBusy')
+    assert p.locator('#environmentBChoose').is_disabled()
+    assert len(p.evaluate('state.cards')) == len(before['cards'])
+    sync_control['held'].fulfill(json=[backend['user-a']])
+    sync_control['held'] = None
     p.wait_for_function('!privateEnvironmentBBusy')
     assert '画像まで同期しました' in p.locator('#environmentBStatus').inner_text(), p.locator('#environmentBStatus').inner_text()
     result = p.evaluate('state')
@@ -169,6 +188,39 @@ with sync_playwright() as pw:
     snap = other.evaluate('syncString(state)')
     assert other.evaluate("async x=>{try{await importPrivateEnvironmentBFile(new File([JSON.stringify(x)],'bad.json'));return false}catch(e){return e.message.includes('破損')}}", bad)
     assert other.evaluate('syncString(state)') == snap
+    # A failed pending sync still permits account-local import, with honest sync status.
+    offline_page = page('offline-user')
+    sync_control['hold_next_read'] = True
+    offline_page.evaluate('void syncCloud()')
+    offline_page.wait_for_function('cloudBusy')
+    offline_page.locator('#environmentBFile').set_input_files({'name': 'private.json', 'mimeType': 'application/json', 'buffer': json.dumps(pack, ensure_ascii=False).encode()})
+    assert '同期の完了を待っています' in offline_page.locator('#environmentBStatus').inner_text()
+    sync_control['offline'].add('offline-user')
+    sync_control['held'].abort('failed')
+    sync_control['held'] = None
+    offline_page.wait_for_function('!privateEnvironmentBBusy')
+    assert '端末への保存は完了' in offline_page.locator('#environmentBStatus').inner_text()
+    assert 'クラウドは未同期' in offline_page.locator('#environmentBStatus').inner_text()
+    assert len(offline_page.evaluate('state.cards')) == 100
+    assert len(backend['offline-user']['payload']['cards']) == 5
+    sync_control['offline'].remove('offline-user')
+    offline_page.evaluate('syncCloud(true)')
+    assert len(backend['offline-user']['payload']['cards']) == 100
+    # Changing accounts during the wait must stop before even reading the selected file.
+    waiting_page = page('waiting-user')
+    waiting_before = waiting_page.evaluate('syncString(state)')
+    sync_control['hold_next_read'] = True
+    waiting_page.evaluate('void syncCloud()')
+    waiting_page.wait_for_function('cloudBusy')
+    waiting_page.evaluate("window.waitError=null;void importPrivateEnvironmentBFile({size:1,text:()=>{throw Error('file must not be read')}}).catch(e=>window.waitError=e.message)")
+    assert '同期の完了を待っています' in waiting_page.locator('#environmentBStatus').inner_text()
+    waiting_page.evaluate("cloudEpoch++;cloudAuth.user.id='another-user';activeStorageKey=cloudLocalKey('another-user')")
+    sync_control['held'].fulfill(json=[backend['waiting-user']])
+    sync_control['held'] = None
+    waiting_page.wait_for_function('!privateEnvironmentBBusy')
+    assert 'アカウントが変わった' in waiting_page.evaluate('waitError')
+    assert waiting_page.evaluate('syncString(state)') == waiting_before
+    assert not waiting_page.evaluate("localStorage.getItem(cloudLocalKey('another-user'))")
     # Switching accounts while the selected file is being read cannot apply its contents.
     other.evaluate("window.importResult=null;void importPrivateEnvironmentBFile({size:1,text:()=>new Promise(r=>window.releasePrivate=r)}).catch(e=>window.importResult=e.message)")
     other.evaluate("cloudEpoch++;cloudAuth.user.id='user-c';activeStorageKey=cloudLocalKey('user-c')")
@@ -181,4 +233,4 @@ with sync_playwright() as pw:
     assert p.evaluate("()=>{const base=structuredClone(state),l=structuredClone(base),r=structuredClone(base);l.cards.find(c=>c.id==='envb26-000').fields[3]='new note';r.cards.find(c=>c.id==='envb26-000').tags.push('remote');return mergeStudyData(l,r,base).cards.find(c=>c.id==='envb26-000').imageSource.text}") == pack['cards'][0]['caption']
     assert not errors, errors
     browser.close()
-print('PASS: anonymous gate; owner isolation; 95-card private import; original notes/photos/reviews preserved; private images and sources sync to same-account device; idempotence; corrupt input and account-switch safety; no public material requests.')
+print('PASS: selected file waits for in-flight auto-sync and imports automatically; failed sync keeps account-local import and reconnect sync; account changes during wait stop safely; anonymous gate and owner isolation; 95-card private import; notes/photos/reviews preserved; same-account image sync; idempotence and corrupt-input protection; no public material requests.')

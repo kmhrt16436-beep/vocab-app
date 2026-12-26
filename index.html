@@ -919,6 +919,7 @@ setInterval(()=>{if(syncDay())render()},30000);document.addEventListener('visibi
 const CONFIG_KEY=KEY+':cloud-config', AUTH_KEY=KEY+':cloud-auth';
 let cloudConfig=null, cloudAuth=null, cloudReady=false, cloudRevision=0, cloudBase='', cloudTimer;
 let cloudBusy=false, cloudEpoch=0, cloudRefresh=null, cloudRequestBusy=false;
+let cloudSyncFinished=Promise.resolve();
 let cloudDataUrl='';
 let activeStorageKey=KEY, pendingCloudLink=null;
 const CLOUD_SAVE_DELAY=10000,CLOUD_POLL_INTERVAL=60000;
@@ -1163,6 +1164,7 @@ function guestForSync(input,remoteExists){
 async function syncCloud(force=false){
   if(!cloudAuth?.user?.id||!cloudReady||cloudBusy||(cloudRequestBusy&&!force))return;
   clearTimeout(cloudTimer);cloudTimer=null;cloudBusy=true;const epoch=cloudEpoch;
+  let finishCloudSync;cloudSyncFinished=new Promise(resolve=>{finishCloudSync=resolve});
   try{
     for(let attempt=0;attempt<4;attempt++){
       const remote=await readCloud(!force);if(epoch!==cloudEpoch)return;
@@ -1182,7 +1184,7 @@ async function syncCloud(force=false){
     }
     cloudMessage('未同期：別の端末の更新と調整しています。自動で再試行します。');clearTimeout(cloudTimer);cloudTimer=setTimeout(()=>{cloudTimer=null;syncCloud()},CLOUD_SAVE_DELAY);
   }catch(e){if(epoch===cloudEpoch)cloudMessage('未同期：'+e.message+' 変更は端末に保存しています。接続が戻ると再試行します。')}
-  finally{cloudBusy=false;renderPrivateEnvironmentBAccount()}
+  finally{cloudBusy=false;finishCloudSync();renderPrivateEnvironmentBAccount()}
 }
 // 以下は復旧用。通常の保存・読み込みは自動同期が行う。
 async function chooseCloud(mode){
@@ -1262,20 +1264,28 @@ function combinePrivateEnvironmentBPack(input,pack,refs){
  }
  return {state:validate(next),added,updated,kept,folderId:folder.id};
 }
+async function waitPrivateEnvironmentBSync(sameOwner){
+ while(cloudBusy){
+  environmentBMessage('同期の完了を待っています。終わり次第、選択したファイルを自動で追加します。');
+  await cloudSyncFinished;sameOwner();
+ }
+ sameOwner();
+}
 async function importPrivateEnvironmentBFile(file){
  if(privateEnvironmentBBusy)return;
- const owner=privateEnvironmentBOwner(),epoch=cloudEpoch;if(cloudBusy)throw Error('同期が終わってから追加してください。');
+ const owner=privateEnvironmentBOwner(),epoch=cloudEpoch;
  if(!file||file.size>20*1024*1024)throw Error('20MB以下の非公開追加用JSONファイルを選んでください。');
  privateEnvironmentBBusy=true;renderPrivateEnvironmentBAccount();environmentBMessage('非公開ファイルの画像を保存しています。');
  const sameOwner=()=>{if(owner!==activeStorageKey||epoch!==cloudEpoch||cloudLocalKey(cloudAuth?.user?.id)!==owner)throw Error('アカウントが変わったため追加を停止しました。')};
  try{
+  await waitPrivateEnvironmentBSync(sameOwner);sameOwner();environmentBMessage('非公開ファイルの画像を保存しています。');
   const pack=validatePrivateEnvironmentBPack(JSON.parse(await file.text()));sameOwner();const refs=new Map();
   for(const [key,img] of Object.entries(pack.images)){
    const blob=inlineImageBlob('data:'+img.mime+';base64,'+img.base64),header=new Uint8Array(await blob.slice(0,12).arrayBuffer());sameOwner();
    if(String.fromCharCode(...header.slice(0,4))!=='RIFF'||String.fromCharCode(...header.slice(8,12))!=='WEBP')throw Error('画像データを読み込めません。');
    const ref=await putCardImage(blob,owner);sameOwner();if(ref!=='card-image:'+key)throw Error('画像データが破損しています。');refs.set(key,ref);
   }
-  sameOwner();syncDay();const backup=owner+':before-environment-b-private-images';if(!localStorage.getItem(backup))localStorage.setItem(backup,JSON.stringify(state));
+  await waitPrivateEnvironmentBSync(sameOwner);sameOwner();syncDay();const backup=owner+':before-environment-b-private-images';if(!localStorage.getItem(backup))localStorage.setItem(backup,JSON.stringify(state));
   const result=combinePrivateEnvironmentBPack(state,pack,refs);localStorage.setItem(owner,JSON.stringify(result.state));state=result.state;activeFolder=result.folderId;activeTag='';localStorage.setItem(FOLDER_VIEW_KEY,activeFolder);localStorage.setItem(TAG_VIEW_KEY,'');revealed=false;orderStudyQueue();persist();render();$('environmentBStudy').hidden=false;
   environmentBMessage(`「環境B」をアカウント内に保存しました。新規${result.added}枚・既存カード${result.updated}枚・登録済み${result.kept}枚。画像を同期しています。`);
   await syncCloud();sameOwner();environmentBMessage(cloudBase===syncString(state)?'「環境B」の画像まで同期しました。同じアカウントのスマホ・PCで使えます。':'端末への保存は完了しました。クラウドは未同期です。接続後に「今すぐ同期」を押してください。');
