@@ -4,7 +4,7 @@ Fixtures are synthetic. An optional ENVIRONMENT_B_PRIVATE_PACK path checks a loc
 private artifact without copying its contents into the repository or deployment.
 """
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, parse_qs
 from io import BytesIO
 import base64, copy, hashlib, json, os, shutil
 from PIL import Image
@@ -58,7 +58,10 @@ def cloud(route):
         if owner in sync_control['offline']:
             route.abort('failed')
             return
-        route.fulfill(json=[backend[owner]] if owner in backend else [])
+        rows = [backend[owner]] if owner in backend else []
+        if parse_qs(urlsplit(route.request.url).query).get('select') == ['revision']:
+            rows = [{'revision': row['revision']} for row in rows]
+        route.fulfill(json=rows)
     elif path == '/rest/v1/rpc/save_word_progress':
         body = route.request.post_data_json
         revision = backend.get(owner, {}).get('revision', 0)
@@ -82,6 +85,8 @@ with sync_playwright() as pw:
         context.route('https://test.supabase.co/**', cloud)
         context.route('https://kmhrt16436-beep.github.io/vocab-app/study/environment-b/**', app)
         p = context.new_page()
+        if os.environ.get('ENVIRONMENT_B_HIGH_RES_PACK'):
+            p.set_default_timeout(120000)
         p.on('pageerror', lambda e: errors.append(str(e)))
         if owner:
             auth = {'access_token': owner, 'refresh_token': owner,
@@ -123,7 +128,7 @@ with sync_playwright() as pw:
     sync_control['held'].fulfill(json=[backend['user-a']])
     sync_control['held'] = None
     p.wait_for_function('!privateEnvironmentBBusy')
-    assert '画像まで同期しました' in p.locator('#environmentBStatus').inner_text(), p.locator('#environmentBStatus').inner_text()
+    assert '画像まで同期しました' in p.locator('#environmentBStatus').inner_text(), (p.locator('#environmentBStatus').inner_text(), p.locator('#cloudStatus').inner_text())
     result = p.evaluate('state')
     assert len(result['cards']) == 100
     originals = {c['id']: c for c in before['cards']}
@@ -231,6 +236,84 @@ with sync_playwright() as pw:
     # Source notes survive image-inclusive JSON backup and a genuine three-way merge.
     assert p.evaluate("async()=>{const out=await exportCardImages(state,imageOwner());return syncString(validate(await importCardImages(out,imageOwner())))===syncString(state)}")
     assert p.evaluate("()=>{const base=structuredClone(state),l=structuredClone(base),r=structuredClone(base);l.cards.find(c=>c.id==='envb26-000').fields[3]='new note';r.cards.find(c=>c.id==='envb26-000').tags.push('remote');return mergeStudyData(l,r,base).cards.find(c=>c.id==='envb26-000').imageSource.text}") == pack['cards'][0]['caption']
+    # A higher-resolution revision replaces only the exact previous textbook image.
+    high = copy.deepcopy(pack)
+    high['imageRevision'] = 2
+    high['images'] = {}
+    replacements = {}
+    for key, color in zip(pack['images'], ['green', 'purple']*48):
+        data = BytesIO()
+        Image.new('RGB', (96, 128), color).save(data, format='WEBP', lossless=True)
+        blob = data.getvalue()
+        image_key = hashlib.sha256(blob).hexdigest()
+        replacements[key] = image_key
+        high['images'][image_key] = {'mime': 'image/webp', 'base64': base64.b64encode(blob).decode()}
+    for row in high['cards']:
+        row['previousImageKey'] = row['imageKey']
+        row['imageKey'] = replacements[row['imageKey']]
+        row['caption'] += '（高画質）'
+    if os.environ.get('ENVIRONMENT_B_HIGH_RES_PACK'):
+        high = json.loads(Path(os.environ['ENVIRONMENT_B_HIGH_RES_PACK']).read_text())
+    p.evaluate("const c=state.cards.find(c=>c.id==='envb26-003');c.fields[3]='追加後の自分のメモ';c.tags=['自分の単元'];persist()")
+    old_state = p.evaluate('state')
+    old_cards = {c['id']: c for c in old_state['cards']}
+    p.evaluate("()=>{window.highFixture=null;window.validateHighFixture=validatePrivateEnvironmentBPack;validatePrivateEnvironmentBPack=function(pack){const out=validateHighFixture(pack);if(pack.imageRevision===2)highFixture=pack;return out}}")
+    p.locator('#environmentBFile').set_input_files({'name': 'high.json', 'mimeType': 'application/json', 'buffer': json.dumps(high, ensure_ascii=False).encode()})
+    p.wait_for_function('!privateEnvironmentBBusy')
+    assert '画像まで同期しました' in p.locator('#environmentBStatus').inner_text(), (p.locator('#environmentBStatus').inner_text(), p.locator('#cloudStatus').inner_text())
+    high_state = p.evaluate('state')
+    assert len(high_state['cards']) == len(old_state['cards'])
+    assert high_state['learningHistory'] == old_state['learningHistory']
+    for c in high_state['cards']:
+        old = old_cards[c['id']]
+        assert c['fields'][:6] == old['fields'][:6]
+        for key in ['tags', 'folderId', 'sharedFolderIds', 'mergedIds', 'memory', 'due', 'stage']:
+            assert c[key] == old[key], (c['id'], key)
+        if not c['id'].startswith('envb26-'):
+            assert c == old
+    for row in high['cards']:
+        c = next(c for c in high_state['cards'] if c['id'] == row['id'])
+        old = old_cards[row['id']]
+        expected = 'card-image:'+row['imageKey'] if old['fields'][6] == 'card-image:'+row['previousImageKey'] else old['fields'][6]
+        assert c['fields'][6] == expected
+    assert next(c for c in high_state['cards'] if c['id'] == 'envb26-002')['fields'][6] == ''
+    assert next(c for c in high_state['cards'] if c['id'] == 'envb26-001')['fields'][6] == originals['envb26-001']['fields'][6]
+    # An account with the earlier public pack also retains its edited unit tags.
+    legacy = copy.deepcopy(old_state)
+    for c in legacy['cards']:
+        c['tagPresets'] = [t for t in c['tagPresets'] if not t.startswith('environment-b-private-')]
+        if c['id'] == 'envb26-000':
+            c['tags'] = ['編集した単元']
+            c['fields'][6] = 'https://kmhrt16436-beep.github.io/vocab-app/study/environment-b/images/envb26-010.webp'
+    legacy_result = p.evaluate("x=>combinePrivateEnvironmentBPack(x,highFixture,new Map(Object.keys(highFixture.images).map(k=>[k,'card-image:'+k]))).state", legacy)
+    legacy_card = next(c for c in legacy_result['cards'] if c['id'] == 'envb26-000')
+    assert legacy_card['tags'] == ['編集した単元']
+    assert legacy_card['fields'][6] == 'card-image:'+high['cards'][0]['imageKey']
+    p.evaluate("state.cards.find(c=>c.id==='envb26-003').fields[6]='';persist()")
+    high_snapshot = p.evaluate('syncString(state)')
+    p.evaluate("async()=>{await importPrivateEnvironmentBFile(new File([JSON.stringify(highFixture)],'repeat-high.json'))}")
+    assert p.evaluate('syncString(state)') == high_snapshot
+    p.evaluate("async()=>{await importPrivateEnvironmentBFile(new File([JSON.stringify(testPack)],'old.json'))}")
+    assert p.evaluate('syncString(state)') == high_snapshot
+    # A clean account can import the new file directly, with no old pack needed.
+    fresh = page('high-new-user')
+    fresh.locator('#environmentBFile').set_input_files({'name': 'high.json', 'mimeType': 'application/json', 'buffer': json.dumps(high, ensure_ascii=False).encode()})
+    fresh.wait_for_function('!privateEnvironmentBBusy')
+    assert '画像まで同期しました' in fresh.locator('#environmentBStatus').inner_text()
+    assert len(fresh.evaluate('state.cards')) == 100
+    assert fresh.evaluate('''async()=>{for(const c of state.cards.filter(c=>c.id.startsWith('envb26-'))){const bitmap=await createImageBitmap(await cardImageBlob(c.fields[6],imageOwner()));if(!bitmap.width||!bitmap.height)return false;bitmap.close()}return true}''')
+    high_phone = page('user-a')
+    assert high_phone.evaluate("state.cards.find(c=>c.id==='envb26-000').fields[6]") == 'card-image:'+high['cards'][0]['imageKey']
+    assert high_phone.evaluate("state.cards.find(c=>c.id==='envb26-000').imageSource.text") == high['cards'][0]['caption']
+    high_phone.evaluate("const c=state.cards.find(c=>c.id==='envb26-034');activeFolder=c.folderId;activeTag='';state.session.queue=[{id:c.id,retry:false}];revealed=true;tab('study');render()")
+    high_phone.wait_for_function("document.querySelector('#studyContent .illustration')?.naturalWidth>0")
+    capture = Path(os.environ.get('ENVIRONMENT_B_REVIEW_DIR', '/tmp'))
+    capture.mkdir(parents=True, exist_ok=True)
+    high_phone.screenshot(path=str(capture/'app-mobile.png'))
+    high_phone.locator('#studyContent .illustration').click()
+    high_phone.screenshot(path=str(capture/'app-fullscreen.png'))
+    assert p.evaluate("()=>{try{validatePrivateEnvironmentBPack({...highFixture,imageRevision:3});return false}catch(e){return true}}")
+    assert p.evaluate("()=>{const invalid={...highFixture,cards:highFixture.cards.map(c=>({...c}))};delete invalid.cards[0].previousImageKey;try{validatePrivateEnvironmentBPack(invalid);return false}catch(e){return true}}")
     assert not errors, errors
     browser.close()
-print('PASS: selected file waits for in-flight auto-sync and imports automatically; failed sync keeps account-local import and reconnect sync; account changes during wait stop safely; anonymous gate and owner isolation; 95-card private import; notes/photos/reviews preserved; same-account image sync; idempotence and corrupt-input protection; no public material requests.')
+print('PASS: selected file waits for auto-sync; failed sync permits local import and reconnect sync; account changes stop safely; anonymous gate and owner isolation; 95-card private import; high-resolution upgrade replaces only old textbook images; custom photos/removals/text/tags/reviews/history preserved; direct v2 import and same-account image sync; repeat and older-pack imports preserve edits; malformed revisions rejected; no public material requests.')
