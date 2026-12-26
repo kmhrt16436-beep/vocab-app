@@ -3,7 +3,7 @@
 const CACHE_PREFIX='study-cards:'+self.registration.scope+':';
 const SHELL_CACHE=CACHE_PREFIX+'shell-v2',IMAGE_CACHE=CACHE_PREFIX+'images-v1';
 const APP_URL=new URL('index.html',self.registration.scope).href;
-const STATIC_PATHS=['index.html','manifest.webmanifest','icons/icon-192.png','icons/icon-512.png','study/english/pronunciation/cmudict-ipa.json','study/environment-b/cards.json','study/environment-b/images/envb26-010.webp','study/environment-b/images/envb26-020.webp','study/environment-b/images/envb26-032.webp','study/environment-b/images/envb26-041.webp','study/environment-b/images/envb26-055.webp','study/environment-b/images/envb26-082.webp'];
+const STATIC_PATHS=['index.html','manifest.webmanifest','icons/icon-192.png','icons/icon-512.png','study/english/pronunciation/cmudict-ipa.json'];
 const STATIC_URLS=new Set(STATIC_PATHS.map(path=>new URL(path,self.registration.scope).href));
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(SHELL_CACHE);
@@ -11,6 +11,7 @@ self.addEventListener('install',event=>event.waitUntil((async()=>{
 })()));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{
  for(const name of await caches.keys())if(name.startsWith(CACHE_PREFIX)&&![SHELL_CACHE,IMAGE_CACHE].includes(name))await caches.delete(name);
+ const shell=await caches.open(SHELL_CACHE);for(const request of await shell.keys())if(new URL(request.url).pathname.startsWith(new URL('study/environment-b/',self.registration.scope).pathname))await shell.delete(request);
  await self.clients.claim();
 })()));
 self.addEventListener('message',event=>{if(event.data?.type==='SKIP_WAITING')self.skipWaiting()});

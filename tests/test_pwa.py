@@ -39,6 +39,10 @@ try:
   assert p.locator('#todayLearned').inner_text()=='今日の学習：1枚'
   assert not p.get_by_role('button',name='コラム',exact=True).count()
   p.locator('#folderSelect').select_option('history');context.set_offline(False)
+  # Upgrade removes the old public Environment B pre-cache without touching app data.
+  p.evaluate("""async()=>{const name=(await caches.keys()).find(n=>n.endsWith('shell-v2')),cache=await caches.open(name);await cache.put(new URL('study/environment-b/cards.json',location.href),new Response('legacy'));await (await navigator.serviceWorker.getRegistration()).unregister()}""")
+  p.reload();p.wait_for_function('navigator.serviceWorker.controller!==null')
+  assert p.evaluate("""async()=>{const name=(await caches.keys()).find(n=>n.endsWith('shell-v2'));return !(await(await caches.open(name)).keys()).some(r=>r.url.includes('/study/environment-b/'))}""")
   # Browser install prompt wiring, cancellation and installed-state display.
   p.locator('[data-tab=data]').click();p.evaluate("(()=>{const e=new Event('beforeinstallprompt',{cancelable:true});e.prompt=async()=>{window.promptCalls=(window.promptCalls||0)+1};e.userChoice=Promise.resolve({outcome:'dismissed'});window.dispatchEvent(e)})()");assert p.locator('#installApp').is_visible();p.locator('#installApp').click();assert p.evaluate('window.promptCalls')==1;assert not p.locator('#installApp').is_visible()
   p.evaluate("Object.defineProperty(navigator,'standalone',{value:true,configurable:true});renderInstall()");assert '起動しています' in p.locator('#pwaStatus').inner_text();assert not p.locator('#pwaInstallGuide').is_visible()

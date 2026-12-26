@@ -1,53 +1,68 @@
-// Explicit installation; ordinary visits never change an account's cards.
-const ENV_B_PACK_ID='environment-b-v1',ENV_B_PACK_TAG='環境B';
-let environmentBPackBusy=false;
+// Environment B material is imported from a local file into the signed-in account only.
+const ENV_B_PACK_ID='environment-b-v1',ENV_B_PRIVATE_ID='environment-b-private-textbook-v1';
+let privateEnvironmentBBusy=false;
 function environmentBMessage(text,error=false){$('environmentBStatus').textContent=text;$('environmentBStatus').setAttribute('role',error?'alert':'status')}
-function validateEnvironmentBPack(pack){
- if(pack?.version!==1||pack.id!==ENV_B_PACK_ID||pack.tag!==ENV_B_PACK_TAG||pack.count!==95||!Array.isArray(pack.cards)||pack.cards.length!==95||!Array.isArray(pack.folders)||pack.folders.length!==6)throw Error('環境Bのセット形式が正しくありません。');
- const folders=new Set();for(const [i,f] of pack.folders.entries()){if(f?.id!=='envb'+(i+1)||f.kind!=='general'||f.deleted!==false||typeof f.name!=='string'||!f.name.startsWith('環境B・'))throw Error('環境Bの分野が不正です。');folders.add(f.id)}
+function privateEnvironmentBOwner(){
+ if(storageBlocked)throw Error('保存データを読み込めていないため追加を停止しました。');
+ if(!cloudAuth?.user?.id||!cloudReady||!cloudBase||activeStorageKey!==cloudLocalKey(cloudAuth.user.id))throw Error('普段使っているアカウントでログインし、同期が終わってから追加してください。');
+ return activeStorageKey;
+}
+function renderPrivateEnvironmentBAccount(){
+ const logged=!!cloudAuth?.user?.id&&cloudReady&&!!cloudBase&&activeStorageKey===cloudLocalKey(cloudAuth.user.id);
+ $('environmentBIdentity').textContent=logged?'保存先：'+(cloudAuth.user.email||'ログイン中のアカウント'):'同じアカウントでログインすると、非公開ファイルから追加できます。';
+ $('environmentBChoose').disabled=!logged||privateEnvironmentBBusy;
+}
+function validatePrivateEnvironmentBPack(pack){
+ if(pack?.version!==1||pack.type!=='environment-b-private-pack'||pack.id!==ENV_B_PRIVATE_ID||pack.title!=='環境B'||!Array.isArray(pack.cards)||pack.cards.length!==95||!pack.images||typeof pack.images!=='object'||Array.isArray(pack.images))throw Error('環境Bの非公開追加ファイルではありません。');
+ const keys=Object.keys(pack.images);if(!keys.length||keys.length>95)throw Error('画像データの数が不正です。');let total=0;
+ for(const key of keys){const img=pack.images[key];if(!/^[a-f0-9]{64}$/.test(key)||img?.mime!=='image/webp'||typeof img.base64!=='string'||!img.base64||img.base64.length>3*1024*1024||!/^[A-Za-z0-9+/]+={0,2}$/.test(img.base64))throw Error('画像データの形式が不正です。');total+=img.base64.length}
+ if(total>16*1024*1024)throw Error('画像データが大きすぎます。');
  for(const [i,c] of pack.cards.entries()){
-  if(c.id!=='envb26-'+String(i).padStart(3,'0')||!folders.has(c.folderId)||!Array.isArray(c.fields)||c.fields.length!==7||c.fields.some(f=>typeof f!=='string')||!c.fields[0].trim()||!c.fields[1].trim()||!Array.isArray(c.tags)||!c.tags.includes(ENV_B_PACK_TAG))throw Error('環境Bのカードが不正です。');
-  validateTags(c.tags);if(c.fields[6]&&c.fields[6]!=='https://kmhrt16436-beep.github.io/vocab-app/study/environment-b/images/'+c.id+'.webp')throw Error('環境Bの図の参照が不正です。');
+  if(c?.id!=='envb26-'+String(i).padStart(3,'0')||!Array.isArray(c.fields)||c.fields.length!==7||c.fields.some(f=>typeof f!=='string')||!c.fields[0].trim()||!c.fields[1].trim()||c.fields[6]!==''||!keys.includes(c.imageKey)||typeof c.caption!=='string'||!c.caption||c.caption.length>400)throw Error('カードの形式が不正です。');validateTags(c.tags);
  }
  return pack;
 }
-function combineEnvironmentBPack(input,pack){
- validateEnvironmentBPack(pack);const next=validate(JSON.parse(JSON.stringify(input))),folder=applyEnvironmentBLayout(next,true);let added=0,reused=0,kept=0;
+function combinePrivateEnvironmentBPack(input,pack,refs){
+ validatePrivateEnvironmentBPack(pack);const next=validate(JSON.parse(JSON.stringify(input))),folder=applyEnvironmentBLayout(next,true);let added=0,updated=0,kept=0;
  const norm=s=>s.normalize('NFKC').trim();
  for(const row of pack.cards){
-  const target=folder.id;let existing=next.cards.find(c=>c.id===row.id||c.mergedIds.includes(row.id));
-  if(existing&&next.folders.find(f=>f.id===existing.folderId)?.kind!=='general')throw Error('同じIDが別の教科で使われているため、追加を停止しました。');
-  if(!existing)existing=next.cards.filter(c=>next.folders.find(f=>f.id===c.folderId)?.kind==='general'&&norm(c.fields[0])===norm(row.fields[0])&&norm(c.fields[1])===norm(row.fields[1])).sort((a,b)=>Number(b.folderId===target)-Number(a.folderId===target)||b.memory.reviews-a.memory.reviews||a.id.localeCompare(b.id))[0];
-  if(existing){
-   if(existing.id!==row.id)existing.mergedIds=validateStringSet([...existing.mergedIds,row.id],'統合元ID');
-   existing.tags=validateTags([...existing.tags,...row.tags.filter(t=>t!==ENV_B_PACK_TAG)]);if(existing.folderId!==target)existing.sharedFolderIds=validateStringSet([...existing.sharedFolderIds,target],'共有フォルダ');
-   if(existing.tagPresets.includes(ENV_B_PACK_ID)){kept++;continue}
-   if(!existing.fields[6]&&row.fields[6])existing.fields[6]=row.fields[6];existing.tagPresets=validateStringSet([...existing.tagPresets,ENV_B_PACK_ID,ENV_B_LAYOUT_PRESET],'セットの適用履歴');reused++;
-  }else{
-   const c=card([...row.fields],target);c.id=row.id;c.tags=validateTags([...row.tags.filter(t=>t!==ENV_B_PACK_TAG)]);c.tagPresets=[ENV_B_PACK_ID,ENV_B_LAYOUT_PRESET];next.cards.push(c);next.session.queue.push({id:c.id,retry:false});added++;
-  }
+  const ref=refs.get(row.imageKey);if(!CARD_IMAGE_REF.test(ref||''))throw Error('画像を保存できていません。');
+  let c=next.cards.find(c=>c.id===row.id||c.mergedIds.includes(row.id));
+  if(c&&next.folders.find(f=>f.id===c.folderId)?.kind!=='general')throw Error('同じIDがほかの教科で使われています。');
+  if(!c)c=next.cards.filter(c=>next.folders.find(f=>f.id===c.folderId)?.kind==='general'&&norm(c.fields[0])===norm(row.fields[0])&&norm(c.fields[1])===norm(row.fields[1])).sort((a,b)=>b.memory.reviews-a.memory.reviews||a.id.localeCompare(b.id))[0];
+  if(c?.tagPresets.includes(ENV_B_PRIVATE_ID)){kept++;continue}
+  if(!c){c=card([...row.fields],folder.id);c.id=row.id;next.cards.push(c);next.session.queue.push({id:c.id,retry:false});added++}else{if(c.id!==row.id)c.mergedIds=validateStringSet([...c.mergedIds,row.id],'統合元ID');if(c.folderId!==folder.id)c.sharedFolderIds=validateStringSet([...c.sharedFolderIds,folder.id],'共有フォルダ');updated++}
+  c.tags=validateTags([...c.tags,...row.tags.filter(t=>t!=='環境B')]);
+  if(!c.fields[6].trim()||c.fields[6].startsWith('https://kmhrt16436-beep.github.io/vocab-app/study/environment-b/')){c.fields[6]=ref;c.imageSource={image:ref,text:row.caption}}
+  c.tagPresets=validateStringSet([...c.tagPresets,ENV_B_PACK_ID,ENV_B_LAYOUT_PRESET,ENV_B_PRIVATE_ID],'適用履歴');
  }
- return {state:validate(next),added,reused,kept};
+ return {state:validate(next),added,updated,kept,folderId:folder.id};
+}
+async function importPrivateEnvironmentBFile(file){
+ if(privateEnvironmentBBusy)return;
+ const owner=privateEnvironmentBOwner(),epoch=cloudEpoch;if(cloudBusy)throw Error('同期が終わってから追加してください。');
+ if(!file||file.size>20*1024*1024)throw Error('20MB以下の非公開追加用JSONファイルを選んでください。');
+ privateEnvironmentBBusy=true;renderPrivateEnvironmentBAccount();environmentBMessage('非公開ファイルの画像を保存しています。');
+ const sameOwner=()=>{if(owner!==activeStorageKey||epoch!==cloudEpoch||cloudLocalKey(cloudAuth?.user?.id)!==owner)throw Error('アカウントが変わったため追加を停止しました。')};
+ try{
+  const pack=validatePrivateEnvironmentBPack(JSON.parse(await file.text()));sameOwner();const refs=new Map();
+  for(const [key,img] of Object.entries(pack.images)){
+   const blob=inlineImageBlob('data:'+img.mime+';base64,'+img.base64),header=new Uint8Array(await blob.slice(0,12).arrayBuffer());sameOwner();
+   if(String.fromCharCode(...header.slice(0,4))!=='RIFF'||String.fromCharCode(...header.slice(8,12))!=='WEBP')throw Error('画像データを読み込めません。');
+   const ref=await putCardImage(blob,owner);sameOwner();if(ref!=='card-image:'+key)throw Error('画像データが破損しています。');refs.set(key,ref);
+  }
+  sameOwner();syncDay();const backup=owner+':before-environment-b-private-images';if(!localStorage.getItem(backup))localStorage.setItem(backup,JSON.stringify(state));
+  const result=combinePrivateEnvironmentBPack(state,pack,refs);localStorage.setItem(owner,JSON.stringify(result.state));state=result.state;activeFolder=result.folderId;activeTag='';localStorage.setItem(FOLDER_VIEW_KEY,activeFolder);localStorage.setItem(TAG_VIEW_KEY,'');revealed=false;orderStudyQueue();persist();render();$('environmentBStudy').hidden=false;
+  environmentBMessage(`「環境B」をアカウント内に保存しました。新規${result.added}枚・既存カード${result.updated}枚・登録済み${result.kept}枚。画像を同期しています。`);
+  await syncCloud();sameOwner();environmentBMessage(cloudBase===syncString(state)?'「環境B」の画像まで同期しました。同じアカウントのスマホ・PCで使えます。':'端末への保存は完了しました。クラウドは未同期です。接続後に「今すぐ同期」を押してください。');
+ }finally{privateEnvironmentBBusy=false;renderPrivateEnvironmentBAccount()}
 }
 async function installRequestedEnvironmentBPack(){
- if(new URLSearchParams(location.search).get('pack')!=='environment-b'||environmentBPackBusy)return;
- tab('data');$('environmentBPanel').scrollIntoView({block:'start'});
- if(storageBlocked){environmentBMessage('保存データを読み込めていないため追加を停止しました。',true);return}
- if(localStorage.getItem(AUTH_KEY)&&(!cloudAuth?.user?.id||!cloudReady||!cloudBase)){environmentBMessage('ログインと同期が完了すると「環境B」を追加します。接続状態を確認してください。');return}
- if(cloudBusy){setTimeout(installRequestedEnvironmentBPack,1200);return}
- environmentBPackBusy=true;const owner=activeStorageKey,epoch=cloudEpoch;environmentBMessage('「環境B」95枚と図6枚を読み込んでいます。');
- try{
-  const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),20000);let pack;
-  try{const response=await fetch('./study/environment-b/cards.json',{cache:'no-cache',signal:controller.signal});if(!response.ok)throw Error('セットを取得できませんでした。');pack=validateEnvironmentBPack(await response.json())}finally{clearTimeout(timeout)}
-  if(owner!==activeStorageKey||epoch!==cloudEpoch)throw Error('アカウントが変わったため追加を停止しました。');
-  syncDay();const before=JSON.stringify(state),backup=owner+':before-pack:'+ENV_B_PACK_ID;if(!localStorage.getItem(backup))localStorage.setItem(backup,before);
-  const result=combineEnvironmentBPack(state,pack);localStorage.setItem(owner,JSON.stringify(result.state));state=result.state;activeFolder=state.folders.find(f=>!f.deleted&&f.kind==='general'&&f.name==='環境B').id;activeTag='';localStorage.setItem(FOLDER_VIEW_KEY,activeFolder);localStorage.setItem(TAG_VIEW_KEY,activeTag);revealed=false;orderStudyQueue();persist();render();
-  const url=new URL(location.href);url.searchParams.delete('pack');history.replaceState(null,'',url.pathname+url.search+url.hash);
-  environmentBMessage(`「環境B」フォルダに追加しました。新規${result.added}枚・既存カードを再利用${result.reused}枚・登録済み${result.kept}枚。`);$('environmentBStudy').hidden=false;if(cloudReady)await syncCloud();
- }catch(e){environmentBMessage('追加できませんでした：'+e.message+' 接続後にもう一度追加してください。',true)}
- finally{environmentBPackBusy=false}
+ if(new URLSearchParams(location.search).get('pack')!=='environment-b')return;
+ tab('data');$('environmentBPanel').scrollIntoView({block:'start'});renderPrivateEnvironmentBAccount();environmentBMessage('環境Bは非公開ファイルから追加します。ログイン後に「非公開ファイルを選ぶ」を押してください。');
+ const url=new URL(location.href);url.searchParams.delete('pack');history.replaceState(null,'',url.pathname+url.search+url.hash);
 }
-$('environmentBAdd').onclick=()=>{const url=new URL(location.href);url.searchParams.set('pack','environment-b');history.replaceState(null,'',url.pathname+url.search+url.hash);installRequestedEnvironmentBPack()};
-$('environmentBStudy').onclick=()=>{const folder=state.folders.find(f=>!f.deleted&&f.kind==='general'&&f.name==='環境B');if(folder){activeTag='';localStorage.setItem(TAG_VIEW_KEY,'');selectFolder(folder.id);tab('study')}};
-$('environmentBBackup').onclick=async()=>{const raw=localStorage.getItem(activeStorageKey+':before-pack:'+ENV_B_PACK_ID);if(!raw){environmentBMessage('この端末には追加前のバックアップがありません。',true);return}try{const payload=await exportCardImages(JSON.parse(raw),activeStorageKey),blob=new Blob([JSON.stringify(payload)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='before-environment-b.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}catch(e){environmentBMessage('バックアップを保存できません：'+e.message,true)}};
-window.addEventListener('online',installRequestedEnvironmentBPack);
+$('environmentBChoose').onclick=()=>{try{privateEnvironmentBOwner();$('environmentBFile').click()}catch(e){environmentBMessage(e.message,true)}};
+$('environmentBFile').onchange=async()=>{const file=$('environmentBFile').files[0];try{if(file)await importPrivateEnvironmentBFile(file)}catch(e){environmentBMessage('追加できませんでした：'+e.message,true)}finally{$('environmentBFile').value=''}};
+$('environmentBStudy').onclick=()=>{const f=state.folders.find(f=>!f.deleted&&f.kind==='general'&&f.name==='環境B');if(f){activeTag='';localStorage.setItem(TAG_VIEW_KEY,'');selectFolder(f.id);tab('study')}};
+window.addEventListener('online',renderPrivateEnvironmentBAccount);

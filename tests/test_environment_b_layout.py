@@ -2,7 +2,12 @@
 from pathlib import Path
 import json,copy,os,shutil
 from playwright.sync_api import sync_playwright
-ROOT=Path(__file__).resolve().parents[1];BASE='https://envb-layout.test/';pack=json.loads((ROOT/'study/environment-b/cards.json').read_text());errors=[]
+ROOT=Path(__file__).resolve().parents[1];BASE='https://envb-layout.test/';pack={'folders':[], 'cards':[]};errors=[]
+# Synthetic fixtures: user-supplied textbook material is never committed.
+for n,(unit,count) in enumerate([('給水設備',26),('給湯設備',6),('排水設備',23),('排水処理設備',15),('衛生器具設備',8),('消火設備',17)],1):
+ folder='envb'+str(n);pack['folders'].append({'id':folder,'name':'環境B・'+unit,'kind':'general','deleted':False})
+ for _ in range(count):
+  i=len(pack['cards']);pack['cards'].append({'id':f'envb26-{i:03}','folderId':folder,'tags':['環境B',unit],'fields':[f'確認問題 {i}',f'答え {i}','','','','','']})
 with sync_playwright() as pw:
  b=pw.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH') or shutil.which('chromium'),headless=True,args=['--no-sandbox']);ctx=b.new_context(viewport={'width':390,'height':744});ctx.route(BASE+'**',lambda r:r.fulfill(content_type='text/html',body=(ROOT/'index.html').read_text()));p=ctx.new_page();p.on('pageerror',lambda e:errors.append(str(e)));p.goto(BASE)
  p.evaluate('window.sourcePack='+json.dumps(pack,ensure_ascii=False))
