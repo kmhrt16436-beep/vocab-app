@@ -114,8 +114,7 @@
       ],
       "illustration": "h004-wall",
       "tags": [
-        "熱分野",
-        "テスト用"
+        "熱分野"
       ]
     },
     {
@@ -134,8 +133,7 @@
       ],
       "illustration": "h006-series",
       "tags": [
-        "熱分野",
-        "テスト用"
+        "熱分野"
       ]
     },
     {
@@ -154,8 +152,7 @@
       ],
       "illustration": "h019-resistance",
       "tags": [
-        "熱分野",
-        "テスト用"
+        "熱分野"
       ]
     },
     {
@@ -174,8 +171,7 @@
       ],
       "illustration": "h006-series",
       "tags": [
-        "熱分野",
-        "テスト用"
+        "熱分野"
       ]
     },
     {
@@ -194,8 +190,7 @@
       ],
       "illustration": "h006-series",
       "tags": [
-        "熱分野",
-        "テスト用"
+        "熱分野"
       ]
     },
     {
@@ -214,8 +209,7 @@
       ],
       "illustration": "h019-resistance",
       "tags": [
-        "熱分野",
-        "テスト用"
+        "熱分野"
       ]
     },
     {
@@ -234,8 +228,7 @@
       ],
       "illustration": "h006-series",
       "tags": [
-        "熱分野",
-        "テスト用"
+        "熱分野"
       ]
     },
     {
@@ -254,8 +247,7 @@
       ],
       "illustration": "h005-surface",
       "tags": [
-        "熱分野",
-        "テスト用"
+        "熱分野"
       ]
     },
     {
@@ -274,8 +266,7 @@
       ],
       "illustration": "h004-mrt",
       "tags": [
-        "熱分野",
-        "テスト用"
+        "熱分野"
       ]
     },
     {
@@ -294,8 +285,7 @@
       ],
       "illustration": "h005-surface",
       "tags": [
-        "熱分野",
-        "テスト用"
+        "熱分野"
       ]
     },
     {
@@ -314,8 +304,7 @@
       ],
       "illustration": "h069-ventilation",
       "tags": [
-        "熱分野",
-        "テスト用"
+        "熱分野"
       ]
     },
     {
@@ -334,8 +323,7 @@
       ],
       "illustration": "h069-ventilation",
       "tags": [
-        "熱分野",
-        "テスト用"
+        "熱分野"
       ]
     },
     {
@@ -354,8 +342,7 @@
       ],
       "illustration": "h069-ventilation",
       "tags": [
-        "熱分野",
-        "テスト用"
+        "熱分野"
       ]
     },
     {
@@ -374,8 +361,7 @@
       ],
       "illustration": "h014-total",
       "tags": [
-        "熱分野",
-        "テスト用"
+        "熱分野"
       ]
     },
     {
@@ -394,8 +380,7 @@
       ],
       "illustration": "h014-total",
       "tags": [
-        "熱分野",
-        "テスト用"
+        "熱分野"
       ]
     },
     {
@@ -414,8 +399,7 @@
       ],
       "illustration": "h014-total",
       "tags": [
-        "熱分野",
-        "テスト用"
+        "熱分野"
       ]
     },
     {
@@ -434,8 +418,7 @@
       ],
       "illustration": "h015-balance",
       "tags": [
-        "熱分野",
-        "テスト用"
+        "熱分野"
       ]
     },
     {
@@ -454,8 +437,7 @@
       ],
       "illustration": "h015-balance",
       "tags": [
-        "熱分野",
-        "テスト用"
+        "熱分野"
       ]
     },
     {
@@ -474,8 +456,7 @@
       ],
       "illustration": "h015-balance",
       "tags": [
-        "熱分野",
-        "テスト用"
+        "熱分野"
       ]
     },
     {
@@ -494,8 +475,7 @@
       ],
       "illustration": "h022-airlayer",
       "tags": [
-        "熱分野",
-        "テスト用"
+        "熱分野"
       ]
     },
     {
@@ -514,8 +494,7 @@
       ],
       "illustration": "h025-airtight",
       "tags": [
-        "熱分野",
-        "テスト用"
+        "熱分野"
       ]
     },
     {
@@ -534,8 +513,7 @@
       ],
       "illustration": "h038-natural",
       "tags": [
-        "熱分野",
-        "テスト用"
+        "熱分野"
       ]
     },
     {
@@ -554,8 +532,7 @@
       ],
       "illustration": "h029-interroom",
       "tags": [
-        "熱分野",
-        "テスト用"
+        "熱分野"
       ]
     },
     {
@@ -574,8 +551,7 @@
       ],
       "illustration": "h035-airflow",
       "tags": [
-        "熱分野",
-        "テスト用"
+        "熱分野"
       ]
     },
     {
@@ -594,8 +570,7 @@
       ],
       "illustration": "h035-airflow",
       "tags": [
-        "熱分野",
-        "テスト用"
+        "熱分野"
       ]
     },
     {
@@ -614,8 +589,7 @@
       ],
       "illustration": "h030-upstream",
       "tags": [
-        "熱分野",
-        "テスト用"
+        "熱分野"
       ]
     },
     {
@@ -634,8 +608,7 @@
       ],
       "illustration": "h038-natural",
       "tags": [
-        "熱分野",
-        "テスト用"
+        "熱分野"
       ]
     },
     {
@@ -654,8 +627,7 @@
       ],
       "illustration": "h038-natural",
       "tags": [
-        "熱分野",
-        "テスト用"
+        "熱分野"
       ]
     },
     {
@@ -5983,7 +5955,7 @@
     "all": 298,
     "heat": 142,
     "air": 156,
-    "priority": 218,
+    "priority": 190,
     "H1": 28,
     "H2": 34,
     "H3": 19,
